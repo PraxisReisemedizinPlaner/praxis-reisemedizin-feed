@@ -34,6 +34,12 @@ class CountryPackageTests(unittest.TestCase):
             self.assertEqual(southern[code]["clinicalStatus"], "source_conflict")
             self.assertNotIn("malaria", southern[code])
         self.assertEqual(self.row("TH-USM")["approvalScope"],"country_package")
+        current = self.out(date(2026, 11, 30))
+        komoren = {r["id"]: r for r in current["regions"] if r["country"] == "KM"}
+        self.assertEqual(komoren["KM-GRANDE-COMORE"]["malaria"]["preventionType"], "chemoprophylaxis_consider")
+        for code in ("KM-MOHELI", "KM-ANJOUAN"):
+            self.assertEqual(komoren[code]["clinicalStatus"], "source_conflict")
+            self.assertNotIn("malaria", komoren[code])
     def test_conflict_never_becomes_low_risk(self):
         r=self.row("TH-BKK")
         self.assertEqual(r["clinicalStatus"],"source_conflict")
