@@ -17,8 +17,8 @@ class SixthCountryBatchTests(unittest.TestCase):
         self.s=read("region_source_packages_v2.json")
     def test_approved_batch_and_review_preview(self):
         out=build_public(self.c,date(2026,11,30))
-        self.assertEqual(out["coverageCount"],194)
-        self.assertEqual(out["approvedCount"],190)
+        self.assertEqual(out["coverageCount"],198)
+        self.assertEqual(out["approvedCount"],194)
         for code in CODES:
             self.assertIn(code,out["countries"])
             self.assertEqual(self.c["countries"][code]["medicalReview"]["reviewedAt"],"2026-11-18")
@@ -87,12 +87,18 @@ class SixthCountryBatchTests(unittest.TestCase):
             self.assertIn("<article id='" + code + "'>", belt_preview)
             self.assertIn(code, out["countries"])
         self.assertIn("e-Yellow Card", belt_preview)
+        east_codes = ("UG", "BI", "AO", "CD")
+        east_preview = render(self.c, codes=east_codes)
+        for code in east_codes:
+            self.assertIn("<article id='" + code + "'>", east_preview)
+            self.assertIn(code, out["countries"])
+        self.assertIn("Kinshasa", east_preview)
         next_preview = render(self.c)
-        for code in ("UG", "BI", "AO", "CD"):
+        for code in ("MW", "RW", "MZ", "SS"):
             self.assertIn("<article id='" + code + "'>", next_preview)
             self.assertNotIn(code, out["countries"])
-        self.assertIn("keine Gelbfieberimpfung mehr vorgeschrieben", next_preview)
-        self.assertIn("Kinshasa", next_preview)
+        self.assertIn("Weiterreise aus Uganda nach Ruanda", next_preview)
+        self.assertIn("Mindestalter neun Monate", next_preview)
         bhutan_south = next(row for row in self.s["regions"] if row["id"] == "BT-SOUTH")
         self.assertEqual(bhutan_south["status"], "source_conflict")
         self.assertNotIn("preventionType", bhutan_south)
@@ -116,7 +122,7 @@ class SixthCountryBatchTests(unittest.TestCase):
                 self.assertNotIn("malaria",r)
                 self.assertNotIn("sourceNotice",r)
     def test_routes_and_evidence_are_complete(self):
-        self.assertEqual(validate_all(self.c,self.g,self.s),194)
+        self.assertEqual(validate_all(self.c,self.g,self.s),198)
         self.assertEqual(sum(r["country"] in CODES for r in self.g["regions"]),12)
         for code in ("NA","BW"):
             self.assertTrue(self.c["countries"][code]["routeAssessment"]["regionalSelectionRequired"])
@@ -132,7 +138,7 @@ class SixthCountryBatchTests(unittest.TestCase):
         for code in CODES:self.assertIn(self.c["countries"][code]["name"],html)
         self.assertIn("2026-11-18",html)
     def test_release_keeps_seasonal_conflicts_unclassified(self):
-        self.assertEqual(build_public(self.c,date(2026,11,30))["approvedCount"],190)
+        self.assertEqual(build_public(self.c,date(2026,11,30))["approvedCount"],194)
         rows={r["id"]:r for r in build_public_regions(self.g,self.c,self.s,date(2026,11,21))["regions"]}
         for rid in ("NA-ETOSHA","NA-KUNENE","BW-OKAVANGO","BW-GABORONE"):
             self.assertEqual(rows[rid]["clinicalStatus"],"source_conflict")
