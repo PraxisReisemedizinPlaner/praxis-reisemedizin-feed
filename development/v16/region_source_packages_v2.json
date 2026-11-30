@@ -4815,6 +4815,53 @@
       ],
       "reuseRightsChecked": true,
       "summary": "Auswärtiges Amt und DTG stufen beide Städte ganzjährig als mittleres Risiko ein. Die CDC empfehlen medikamentöse Prophylaxe landesweit. Mückenschutz und individuelle reisemedizinische Beratung bleiben wichtig."
+    },
+    {
+      "id": "KM-GRANDE-COMORE",
+      "country": "KM",
+      "status": "supported",
+      "scope": "Grande Comore (Ngazidja)",
+      "checkedAt": "2026-11-30",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/komorensicherheit-226660",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Comoros",
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Auswärtiges Amt und DTG stufen das Risiko das ganze Jahr als hoch ein. Eine medikamentöse Prophylaxe wird auch von den CDC empfohlen.",
+      "riskLevel": "high",
+      "preventionType": "chemoprophylaxis_consider"
+    },
+    {
+      "id": "KM-MOHELI",
+      "country": "KM",
+      "status": "source_conflict",
+      "scope": "Mohéli (Mwali)",
+      "checkedAt": "2026-11-30",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/komorensicherheit-226660",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Comoros",
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Auswärtiges Amt und DTG stufen die Insel ganzjährig als mittleres Risiko ein. Die CDC empfehlen für die Komoren landesweit medikamentöse Prophylaxe. Aufenthaltsdauer und Zugang zu Diagnostik individuell bewerten."
+    },
+    {
+      "id": "KM-ANJOUAN",
+      "country": "KM",
+      "status": "source_conflict",
+      "scope": "Anjouan (Nzwani)",
+      "checkedAt": "2026-11-30",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/komorensicherheit-226660",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Comoros",
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Auswärtiges Amt und DTG stufen die Insel ganzjährig als mittleres Risiko ein. Die CDC empfehlen für die Komoren landesweit medikamentöse Prophylaxe. Aufenthaltsdauer und Zugang zu Diagnostik individuell bewerten."
     }
   ]
 }

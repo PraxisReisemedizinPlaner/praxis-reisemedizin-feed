@@ -3,7 +3,7 @@
   "dataset": "praxis-dr-muenster-reisecheck-country-profiles",
   "edition": "v16-development-2026-11-11",
   "mode": "DRAFT_ONLY_NOT_CONNECTED_TO_LIVE_WEBSITE",
-  "countryCount": 198,
+  "countryCount": 202,
   "policy": {
     "approvedProfilesOnly": true,
     "legacySuggestionsMustNeverBePublished": true,
@@ -35409,11 +35409,42 @@
     "MW": {
       "name": "Malawi",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-11-30",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/malawisicherheit-208508",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/malawi-node/malawi-208494",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -35421,7 +35452,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Hepatitis A",
           "Polio"
@@ -35443,7 +35474,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "present",
         "preventionType": "chemoprophylaxis_consider",
         "regions": [
@@ -35465,7 +35496,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Botschaft Lilongwe",
@@ -35480,7 +35511,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-11-30",
-        "reviewedAt": null,
+        "reviewedAt": "2026-11-30",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/malawisicherheit-208508",
         "evidenceLinks": [
@@ -35526,7 +35557,7 @@
           "Die WHO führt Malawi im November 2026 unter den Ländern mit Nachweis von cVDPV2 auf. Die im WHO-Bericht genannten Maßnahmen hängen von der Einordnung der Übertragung ab."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "regionalReview": [],
         "regionalReviewUntil": "2027-01-15",
         "vaccinationBasis": {
@@ -35535,7 +35566,7 @@
           "checkedAt": "2026-11-30"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-11-30",
         "regionalSelectionRequired": false,
@@ -35560,11 +35591,48 @@
     "RW": {
       "name": "Ruanda",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-11-30",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit/212026",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://kigali.diplo.de/rw-de/ueber-uns/1440952-1440952",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Rwanda",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/ugandasicherheit-208752",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -35572,7 +35640,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Hepatitis A"
         ],
@@ -35594,7 +35662,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "present",
         "preventionType": "chemoprophylaxis_consider",
         "regions": [
@@ -35616,7 +35684,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Botschaft Kigali",
@@ -35631,7 +35699,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-11-30",
-        "reviewedAt": null,
+        "reviewedAt": "2026-11-30",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit/212026",
         "evidenceLinks": [
@@ -35684,7 +35752,7 @@
           "Die CDC empfehlen eine Gelbfieberimpfung zum Eigenschutz bei Reisen ausschließlich nach Ruanda im Allgemeinen nicht. Die Einreiseauflage nach Voraufenthalt im Risikogebiet separat prüfen."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "regionalReview": [],
         "regionalReviewUntil": "2027-01-15",
         "vaccinationBasis": {
@@ -35693,7 +35761,7 @@
           "checkedAt": "2026-11-30"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-11-30",
         "regionalSelectionRequired": false,
@@ -35719,11 +35787,36 @@
     "MZ": {
       "name": "Mosambik",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-11-30",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/mosambiksicherheit-221782",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://maputo.diplo.de/mz-de/ueber-uns",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -35731,7 +35824,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Hepatitis A"
         ],
@@ -35752,7 +35845,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "present",
         "preventionType": "chemoprophylaxis_consider",
         "regions": [
@@ -35774,7 +35867,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Botschaft Maputo",
@@ -35789,7 +35882,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-11-30",
-        "reviewedAt": null,
+        "reviewedAt": "2026-11-30",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/mosambiksicherheit-221782",
         "evidenceLinks": [
@@ -35828,7 +35921,7 @@
           "Mosambik selbst ist laut Auswärtigem Amt kein Gelbfieberinfektionsgebiet. Das Auswärtige Amt nennt ACWY bei Langzeitaufenthalt oder besonderer Exposition. Die STIKO-DTG-Ländertabelle führt ACWY für Mosambik nicht als länderspezifische Reiseindikation auf."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "regionalReview": [],
         "regionalReviewUntil": "2027-01-15",
         "vaccinationBasis": {
@@ -35837,7 +35930,7 @@
           "checkedAt": "2026-11-30"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-11-30",
         "regionalSelectionRequired": false,
@@ -35861,11 +35954,42 @@
     "SS": {
       "name": "Südsudan",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-11-30",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/suedsudansicherheit-244250",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dschuba.diplo.de/ss-de/2011332-2011332",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -35873,7 +35997,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Hepatitis A",
           "Gelbfieber",
@@ -35897,7 +36021,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "present",
         "preventionType": "chemoprophylaxis_consider",
         "regions": [
@@ -35919,7 +36043,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Botschaft Dschuba",
@@ -35934,7 +36058,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-11-30",
-        "reviewedAt": null,
+        "reviewedAt": "2026-11-30",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/suedsudansicherheit-244250",
         "evidenceLinks": [
@@ -35981,6 +36105,319 @@
           "Die WHO dokumentiert im November-Bericht fortbestehende Poliovirus-Nachweise."
         ],
         "proposedNextReviewDate": "2027-01-15",
+        "warning": "Länderpaket ärztlich freigegeben.",
+        "regionalReview": [],
+        "regionalReviewUntil": "2027-01-15",
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "checkedAt": "2026-11-30"
+        }
+      },
+      "publicationAllowed": true,
+      "routeAssessment": {
+        "assessedAt": "2026-11-30",
+        "regionalSelectionRequired": false,
+        "topics": [
+          "yellow_fever",
+          "malaria"
+        ],
+        "regionIds": [],
+        "reason": "Die Malariabewertung gilt landesweit. Anreise, weitere Etappen und Aufenthaltsdauer sind für Ein- und Ausreiseauflagen gesondert zu prüfen.",
+        "sourceUrls": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/suedsudansicherheit-244250",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee"
+        ],
+        "otherRegionalFactors": [
+          "Für Aufenthalte über vier Wochen nennt die STIKO-DTG eine dokumentierte Polio-Impfung vier Wochen bis zwölf Monate vor der Ausreise. Das Auswärtige Amt berichtet, dass der Nachweis derzeit bei der Ausreise nicht kontrolliert wird. Die aktuellen Vorgaben vor Abreise prüfen.",
+          "Für Meningokokken ACWY Reisesaison, Aufenthaltsdauer und enge Kontakte bei der individuellen Impfindikation berücksichtigen.",
+          "Das Auswärtige Amt warnt vor Reisen nach Südsudan."
+        ]
+      }
+    },
+    "KM": {
+      "name": "Komoren",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-11-30",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [
+          "Hepatitis A"
+        ],
+        "riskBased": [
+          "Hepatitis B",
+          "Tollwut",
+          "Typhus",
+          "Dengue",
+          "Chikungunya"
+        ],
+        "entryRequirements": [
+          "Bei direkter Einreise aus Deutschland sind keine Pflichtimpfungen vorgesehen.",
+          "Die STIKO-DTG-Tabelle und die CDC nennen für die Komoren keine Gelbfieber-Nachweispflicht."
+        ],
+        "routeDependent": [
+          "Alle besuchten Inseln angeben. Bei Weiterreise in andere Staaten deren Einreiseauflagen getrennt prüfen."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "regional",
+        "preventionType": "regional_assessment_required",
+        "regions": [
+          "Grande Comore (Ngazidja): Auswärtiges Amt und DTG stufen das Risiko das ganze Jahr als hoch ein. Eine medikamentöse Prophylaxe wird auch von den CDC empfohlen.",
+          "Mohéli (Mwali): Auswärtiges Amt und DTG stufen die Insel ganzjährig als mittleres Risiko ein. Die CDC empfehlen für die Komoren landesweit medikamentöse Prophylaxe. Aufenthaltsdauer und Zugang zu Diagnostik individuell bewerten.",
+          "Anjouan (Nzwani): Auswärtiges Amt und DTG stufen die Insel ganzjährig als mittleres Risiko ein. Die CDC empfehlen für die Komoren landesweit medikamentöse Prophylaxe. Aufenthaltsdauer und Zugang zu Diagnostik individuell bewerten."
+        ],
+        "medicationName": null,
+        "clinicalRecommendation": "Das Malariarisiko und die Empfehlungen zur Prophylaxe hängen von der besuchten Insel ab. Mückenschutz und bei unbekannter Insel oder Quellenabweichungen eine individuelle Beratung einplanen.",
+        "sourceLinks": [
+          {
+            "label": "Auswärtiges Amt",
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/komorensicherheit-226660",
+            "use": "external_link_only"
+          },
+          {
+            "label": "DTG-Länderinformationen",
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "use": "external_link_only"
+          },
+          {
+            "label": "CDC",
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Comoros",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Deutsche Botschaft Daressalam",
+            "address": "Umoja House, Ecke Hamburg Avenue und Mirambo Street, 2. Etage, Daressalam, Tansania",
+            "phone": "+255 22 221 23 00",
+            "emergency": "+255 786 971 692",
+            "scope": "Die Deutsche Botschaft in Tansania ist auch für die Komoren zuständig.",
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/komoren-node/komoren-226666"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-11-30",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/komorensicherheit-226660",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/komorensicherheit-226660",
+          "https://www.auswaertiges-amt.de/de/service/laender/komoren-node/komoren-226666",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Comoros"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/komorensicherheit-226660",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/komoren-node/komoren-226666",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Comoros",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Auf Mohéli und Anjouan unterscheiden sich die Empfehlungen zur medikamentösen Malariaprophylaxe. Die individuelle Beratung berücksichtigt auch den Zugang zu medizinischer Hilfe."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "regionalReview": [
+          "Grande Comore (Ngazidja): Auswärtiges Amt und DTG stufen das Risiko das ganze Jahr als hoch ein. Eine medikamentöse Prophylaxe wird auch von den CDC empfohlen.",
+          "Mohéli (Mwali): Auswärtiges Amt und DTG stufen die Insel ganzjährig als mittleres Risiko ein. Die CDC empfehlen für die Komoren landesweit medikamentöse Prophylaxe. Aufenthaltsdauer und Zugang zu Diagnostik individuell bewerten.",
+          "Anjouan (Nzwani): Auswärtiges Amt und DTG stufen die Insel ganzjährig als mittleres Risiko ein. Die CDC empfehlen für die Komoren landesweit medikamentöse Prophylaxe. Aufenthaltsdauer und Zugang zu Diagnostik individuell bewerten."
+        ],
+        "regionalReviewUntil": "2027-01-15",
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "checkedAt": "2026-11-30"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-11-30",
+        "regionalSelectionRequired": true,
+        "topics": [
+          "yellow_fever",
+          "malaria"
+        ],
+        "regionIds": [
+          "KM-GRANDE-COMORE",
+          "KM-MOHELI",
+          "KM-ANJOUAN"
+        ],
+        "reason": "Malariarisiko und Schutzstrategie unterscheiden sich zwischen den besuchten Inseln.",
+        "sourceUrls": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/komorensicherheit-226660",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Comoros"
+        ],
+        "otherRegionalFactors": [
+          "Alle besuchten Inseln angeben. Bei Weiterreise in andere Staaten deren Einreiseauflagen getrennt prüfen."
+        ]
+      }
+    },
+    "DJ": {
+      "name": "Dschibuti",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-11-30",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [
+          "Hepatitis A",
+          "Polio"
+        ],
+        "riskBased": [
+          "Hepatitis B",
+          "Typhus",
+          "Dengue",
+          "Chikungunya"
+        ],
+        "entryRequirements": [
+          "Bei direkter Einreise aus Deutschland sind keine Pflichtimpfungen vorgesehen.",
+          "Gelbfieber-Impfnachweis ab einem Jahr nach Einreise aus einem Gelbfiebergebiet oder nach mehr als zwölf Stunden Flughafentransit dort."
+        ],
+        "routeDependent": [
+          "Für Aufenthalte über vier Wochen nennt die STIKO-DTG eine dokumentierte Polio-Impfung vier Wochen bis zwölf Monate vor der Ausreise. Laut Auswärtigem Amt wird der Impfnachweis nach aktuellem Kenntnisstand bei Ausreise nicht kontrolliert. Der WHO-Bericht vom November 2026 führt Dschibuti als nicht mehr infiziert. Nationale Nachweisregel für die konkrete Reise prüfen."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "present",
+        "preventionType": "chemoprophylaxis_consider",
+        "regions": [
+          "Ganzjährig landesweit, einschließlich Dschibuti-Stadt."
+        ],
+        "medicationName": null,
+        "clinicalRecommendation": "Das Malariarisiko ist ganzjährig hoch, auch bei reinen Stadtaufenthalten. Mückenschutz und eine individuell abgestimmte medikamentöse Prophylaxe sind angezeigt.",
+        "sourceLinks": [
+          {
+            "label": "Auswärtiges Amt",
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/dschibutisicherheit-212168",
+            "use": "external_link_only"
+          },
+          {
+            "label": "DTG-Länderinformationen",
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Deutsche Botschaft Dschibuti",
+            "address": "Stadtviertel Haramous, Dschibuti",
+            "phone": "+253 21 34 40 24",
+            "emergency": "+251 911 204 020",
+            "scope": "Nothilfe vor Ort. Bereitschaftsdienst außerhalb der Öffnungszeiten über Addis Abeba.",
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/dschibuti-node/dschibuti-212172"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-11-30",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/dschibutisicherheit-212168",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/dschibutisicherheit-212168",
+          "https://www.auswaertiges-amt.de/de/service/laender/dschibuti-node/dschibuti-212172",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/dschibutisicherheit-212168",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/dschibuti-node/dschibuti-212172",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Das Auswärtige Amt nennt ACWY und Tollwut bei individueller Indikation. Die STIKO-DTG-Ländertabelle führt diese für Dschibuti nicht als routinemäßige Reiseimpfungen auf."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
         "warning": "Ärztliche Länderfreigabe steht aus.",
         "regionalReview": [],
         "regionalReviewUntil": "2027-01-15",
@@ -36002,14 +36439,304 @@
         "reason": "Die Malariabewertung gilt landesweit. Anreise, weitere Etappen und Aufenthaltsdauer sind für Ein- und Ausreiseauflagen gesondert zu prüfen.",
         "sourceUrls": [
           "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
-          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/suedsudansicherheit-244250",
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/dschibutisicherheit-212168",
           "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
           "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee"
         ],
         "otherRegionalFactors": [
-          "Für Aufenthalte über vier Wochen nennt die STIKO-DTG eine dokumentierte Polio-Impfung vier Wochen bis zwölf Monate vor der Ausreise. Das Auswärtige Amt berichtet, dass der Nachweis derzeit bei der Ausreise nicht kontrolliert wird. Die aktuellen Vorgaben vor Abreise prüfen.",
-          "Für Meningokokken ACWY Reisesaison, Aufenthaltsdauer und enge Kontakte bei der individuellen Impfindikation berücksichtigen.",
-          "Das Auswärtige Amt warnt vor Reisen nach Südsudan."
+          "Für Aufenthalte über vier Wochen nennt die STIKO-DTG eine dokumentierte Polio-Impfung vier Wochen bis zwölf Monate vor der Ausreise. Laut Auswärtigem Amt wird der Impfnachweis nach aktuellem Kenntnisstand bei Ausreise nicht kontrolliert. Der WHO-Bericht vom November 2026 führt Dschibuti als nicht mehr infiziert. Nationale Nachweisregel für die konkrete Reise prüfen."
+        ]
+      }
+    },
+    "SO": {
+      "name": "Somalia",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-11-30",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [
+          "Hepatitis A",
+          "Polio"
+        ],
+        "riskBased": [
+          "Hepatitis B",
+          "Tollwut",
+          "Typhus",
+          "Dengue",
+          "Chikungunya"
+        ],
+        "entryRequirements": [
+          "Bei direkter Einreise aus Deutschland sind keine Pflichtimpfungen vorgesehen."
+        ],
+        "routeDependent": [
+          "Für Aufenthalte über vier Wochen nennt die STIKO-DTG eine dokumentierte Polio-Impfung vier Wochen bis zwölf Monate vor der Ausreise. Aktuelle Vorgaben für die konkrete Reiseroute prüfen.",
+          "Das Auswärtige Amt warnt vor Reisen nach Somalia und in die Gewässer vor Somalia.",
+          "Bei Aufenthalten in Banaadir, Bakool, Bay, Gado, Galgadud, Hiran oder in den zentralen und südlichen Juba- und Shabelle-Gebieten die Gelbfieber-Impfung in der reisemedizinischen Beratung individuell prüfen."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "present",
+        "preventionType": "chemoprophylaxis_consider",
+        "regions": [
+          "Ganzjährig landesweit, einschließlich Mogadischu."
+        ],
+        "medicationName": null,
+        "clinicalRecommendation": "Das Malariarisiko ist ganzjährig hoch, auch bei reinen Stadtaufenthalten. Mückenschutz und eine individuell abgestimmte medikamentöse Prophylaxe sind angezeigt.",
+        "sourceLinks": [
+          {
+            "label": "Auswärtiges Amt",
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/somalia-node/somaliasicherheit-203132",
+            "use": "external_link_only"
+          },
+          {
+            "label": "DTG-Länderinformationen",
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Deutsche Botschaft Nairobi",
+            "address": "Ludwig Krapf House, Riverside Drive 113, Nairobi, Kenia",
+            "phone": "+254 20 426 21 00",
+            "emergency": "+254 721 322 443",
+            "scope": "Die Deutsche Botschaft in Kenia ist für Somalia zuständig. Konsularische Unterstützung vor Ort ist begrenzt.",
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/somalia-node/somalia-203136"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-11-30",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.auswaertiges-amt.de/de/service/laender/somalia-node/somaliasicherheit-203132",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/service/laender/somalia-node/somaliasicherheit-203132",
+          "https://www.auswaertiges-amt.de/de/service/laender/somalia-node/somalia-203136",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/somalia-node/somaliasicherheit-203132",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/somalia-node/somalia-203136",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Das Auswärtige Amt empfiehlt die Gelbfieberimpfung nur für ausgewählte Reisende in den genannten Gebieten mit geringem Risiko. Für Weiterreisen die Nachweispflicht des nächsten Landes separat prüfen."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "regionalReview": [],
+        "regionalReviewUntil": "2027-01-15",
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "checkedAt": "2026-11-30"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-11-30",
+        "regionalSelectionRequired": false,
+        "topics": [
+          "yellow_fever",
+          "malaria"
+        ],
+        "regionIds": [],
+        "reason": "Die Malariabewertung gilt landesweit. Anreise, weitere Etappen und Aufenthaltsdauer sind für Ein- und Ausreiseauflagen gesondert zu prüfen.",
+        "sourceUrls": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/service/laender/somalia-node/somaliasicherheit-203132",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee"
+        ],
+        "otherRegionalFactors": [
+          "Für Aufenthalte über vier Wochen nennt die STIKO-DTG eine dokumentierte Polio-Impfung vier Wochen bis zwölf Monate vor der Ausreise. Aktuelle Vorgaben für die konkrete Reiseroute prüfen.",
+          "Das Auswärtige Amt warnt vor Reisen nach Somalia und in die Gewässer vor Somalia.",
+          "Bei Aufenthalten in Banaadir, Bakool, Bay, Gado, Galgadud, Hiran oder in den zentralen und südlichen Juba- und Shabelle-Gebieten die Gelbfieber-Impfung in der reisemedizinischen Beratung individuell prüfen."
+        ]
+      }
+    },
+    "ST": {
+      "name": "São Tomé und Príncipe",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-11-30",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [
+          "Hepatitis A"
+        ],
+        "riskBased": [
+          "Hepatitis B",
+          "Tollwut",
+          "Typhus",
+          "Dengue",
+          "Chikungunya"
+        ],
+        "entryRequirements": [
+          "Bei direkter Einreise aus Deutschland sind keine Pflichtimpfungen vorgesehen.",
+          "Bei Einreise aus einem Gelbfiebergebiet ist ab einem Jahr ein Nachweis erforderlich. Das Auswärtige Amt nennt für Flughafentransits in Risikogebieten mehr als zwölf Stunden. Die STIKO-DTG-Tabelle nennt keine Mindestdauer."
+        ],
+        "routeDependent": [
+          "Auch kurze Umstiege in Gelbfiebergebieten bei der zuständigen Behörde vorab klären."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "present",
+        "preventionType": "chemoprophylaxis_consider",
+        "regions": [
+          "Ganzjährig landesweit, einschließlich São Tomé und Príncipe."
+        ],
+        "medicationName": null,
+        "clinicalRecommendation": "Das Malariarisiko ist ganzjährig hoch, auch bei reinen Stadtaufenthalten. Mückenschutz und eine individuell abgestimmte medikamentöse Prophylaxe sind angezeigt.",
+        "sourceLinks": [
+          {
+            "label": "Auswärtiges Amt",
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/saotomeundprincipesicherheit-220434",
+            "use": "external_link_only"
+          },
+          {
+            "label": "DTG-Länderinformationen",
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Deutscher Honorarkonsul in São Tomé",
+            "address": "Campo do Milho, Bairro Maria Emília, Haus 321, São Tomé",
+            "phone": "+239 985 3182",
+            "emergency": null,
+            "scope": "Konsularische Anlaufstelle vor Ort. Die zuständige deutsche Botschaft befindet sich in Libreville.",
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/deutsche-auslandsvertretungen/saotomeprincipe-220436"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-11-30",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/saotomeundprincipesicherheit-220434",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/saotomeundprincipesicherheit-220434",
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/deutsche-auslandsvertretungen/saotomeprincipe-220436",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/saotomeundprincipesicherheit-220434",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/deutsche-auslandsvertretungen/saotomeprincipe-220436",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Für den Gelbfieber-Nachweis die vollständige Anreiseroute berücksichtigen."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "regionalReview": [],
+        "regionalReviewUntil": "2027-01-15",
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "checkedAt": "2026-11-30"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-11-30",
+        "regionalSelectionRequired": false,
+        "topics": [
+          "yellow_fever",
+          "malaria"
+        ],
+        "regionIds": [],
+        "reason": "Die Malariabewertung gilt landesweit. Anreise, weitere Etappen und Aufenthaltsdauer sind für Ein- und Ausreiseauflagen gesondert zu prüfen.",
+        "sourceUrls": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/saotomeundprincipesicherheit-220434",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html"
+        ],
+        "otherRegionalFactors": [
+          "Auch kurze Umstiege in Gelbfiebergebieten bei der zuständigen Behörde vorab klären."
         ]
       }
     }
