@@ -3,7 +3,7 @@
   "dataset": "praxis-dr-muenster-reisecheck-country-profiles",
   "edition": "v16-development-2026-11-11",
   "mode": "DRAFT_ONLY_NOT_CONNECTED_TO_LIVE_WEBSITE",
-  "countryCount": 246,
+  "countryCount": 250,
   "policy": {
     "approvedProfilesOnly": true,
     "legacySuggestionsMustNeverBePublished": true,
@@ -44461,11 +44461,42 @@
     "AQ": {
       "name": "Antarktis",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.umweltbundesamt.de/themen/nachhaltigkeit-strategien-internationales/antarktis/antarktisreisende",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/antarctique/conseils-aux-voyageurs-sante",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Antarctica",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/fragenkatalog-node/15-notrufnummer-606090",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -44473,7 +44504,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [],
         "riskBased": [],
         "entryRequirements": [
@@ -44486,7 +44517,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "uncertain",
         "preventionType": "regional_assessment_required",
         "regions": [],
@@ -44501,7 +44532,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Auswärtiges Amt – zentrale Anlaufstelle",
@@ -44516,7 +44547,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-12-02",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.umweltbundesamt.de/themen/nachhaltigkeit-strategien-internationales/antarktis/antarktisreisende",
         "evidenceLinks": [
@@ -44562,14 +44593,14 @@
           "Medizinische Evakuierung und Versorgung hängen von Standort, Wetter und Expeditionslogistik ab. Den Notfallweg vor Abreise klären."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "vaccinationBasis": {
           "authority": "CDC",
           "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Antarctica",
           "checkedAt": "2026-12-02"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-12-02",
         "regionalSelectionRequired": false,
@@ -44594,11 +44625,48 @@
     "GS": {
       "name": "Südgeorgien und die Südlichen Sandwichinseln",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://gov.gs/how-to-visit/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.gov.uk/foreign-travel-advice/south-georgia-and-south-sandwich-islands/health",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/south-georgia-south-sandwich-islands",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.cdc.gov/malaria/travelers/country_table/f.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://gov.gs/contactus/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -44606,7 +44674,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Hepatitis A"
         ],
@@ -44621,7 +44689,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "none",
         "preventionType": "none",
         "regions": [],
@@ -44636,7 +44704,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Gebietsverwaltung Südgeorgien und Südliche Sandwichinseln",
@@ -44651,7 +44719,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-12-02",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://gov.gs/how-to-visit/",
         "evidenceLinks": [
@@ -44704,14 +44772,14 @@
           "Südgeorgien und die Südlichen Sandwichinseln sind ein eigenes Reiseziel. Die konkrete Anlandung und die dazugehörigen Genehmigungen beim Veranstalter abgleichen."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "vaccinationBasis": {
           "authority": "CDC",
           "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/south-georgia-south-sandwich-islands",
           "checkedAt": "2026-12-02"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-12-02",
         "regionalSelectionRequired": false,
@@ -44736,11 +44804,60 @@
     "TF": {
       "name": "Französische Süd- und Antarktisgebiete",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.outre-mer.gouv.fr/territoires/terres-australes-et-antarctiques-francaises",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/antarctique/conseils-aux-voyageurs-sante",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://sante.gouv.fr/prevention-en-sante/sante-des-populations/article/recommandations-sanitaires-pour-les-voyageurs",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://taaf.fr/acceder-aux-territoires/demandes-dactivites-et-dacces/acces-et-mouillage-dans-les-australes/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://taaf.fr/acceder-aux-territoires/demandes-dactivites-et-dacces/acces-et-mouillage-dans-les-eparses/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://taaf.fr/acceder-aux-territoires/demandes-dactivites-et-dacces/acces-et-mouillage-en-antarctique/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://allemagneenfrance.diplo.de/fr-de/vertretungen",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -44748,7 +44865,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [],
         "riskBased": [],
         "entryRequirements": [
@@ -44761,7 +44878,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "uncertain",
         "preventionType": "regional_assessment_required",
         "regions": [],
@@ -44776,7 +44893,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Botschaft Paris – Rechts- und Konsularabteilung",
@@ -44791,7 +44908,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-12-02",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.outre-mer.gouv.fr/territoires/terres-australes-et-antarctiques-francaises",
         "evidenceLinks": [
@@ -44858,14 +44975,14 @@
           "Die französischen Verwaltungshinweise beschreiben den Zugang nach Distrikt. Die geprüften Gesundheitsquellen liefern keine einheitliche, für alle Distrikte anwendbare Malariabewertung."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "vaccinationBasis": {
           "authority": "HCSP",
           "url": "https://sante.gouv.fr/prevention-en-sante/sante-des-populations/article/recommandations-sanitaires-pour-les-voyageurs",
           "checkedAt": "2026-12-02"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-12-02",
         "regionalSelectionRequired": false,
@@ -44893,11 +45010,42 @@
     "HM": {
       "name": "Heard- und McDonaldinseln",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/permits/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Reiseimpfungen/reiseimpfung_inhalt.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://australien.diplo.de/au-de/ueber-uns/botschaft",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -44905,7 +45053,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [],
         "riskBased": [],
         "entryRequirements": [
@@ -44917,7 +45065,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "uncertain",
         "preventionType": "regional_assessment_required",
         "regions": [],
@@ -44932,7 +45080,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Botschaft Canberra – konsularische Anlaufstelle in Australien",
@@ -44947,7 +45095,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-12-02",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/permits/",
         "evidenceLinks": [
@@ -44993,14 +45141,14 @@
           "Abgelegenes subantarktisches Schutzgebiet. Für die medizinische Vorbereitung sind die konkreten Expeditionsbedingungen und die Entfernung zur Versorgung entscheidend."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "vaccinationBasis": {
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Reiseimpfungen/reiseimpfung_inhalt.html",
           "checkedAt": "2026-12-02"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-12-02",
         "regionalSelectionRequired": false,
@@ -45018,6 +45166,579 @@
         ],
         "otherRegionalFactors": [
           "Für eine genehmigte Expedition Kälteschutz, medizinische Eignung, Bordversorgung und Evakuierung im Vorfeld mit der Expeditionsleitung klären."
+        ]
+      }
+    },
+    "DE": {
+      "name": "Deutschland",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [],
+        "riskBased": [
+          "FSME"
+        ],
+        "entryRequirements": [
+          "Bei Reisen innerhalb Deutschlands den STIKO-Standardimpfschutz prüfen. Deutschland verlangt laut CDC für die Einreise keinen Gelbfiebernachweis. Bei einer Mehrländerreise die Vorgaben der weiteren Reiseziele gesondert prüfen."
+        ],
+        "routeDependent": [
+          "Die STIKO empfiehlt die FSME-Impfung bei möglichem Zeckenkontakt in ausgewiesenen FSME-Risikogebieten. Maßgeblich sind der konkrete Aufenthaltsort und die Aktivität. Für die Einordnung die aktuelle RKI-Karte nutzen."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "none",
+        "preventionType": "none",
+        "regions": [],
+        "medicationName": null,
+        "clinicalRecommendation": "Für Deutschland weist die CDC-Ländertabelle keine Malariaübertragung aus. Vorherige Aufenthalte in Malariagebieten gesondert berücksichtigen.",
+        "sourceLinks": [
+          {
+            "label": "CDC · Malariatabelle",
+            "url": "https://www.cdc.gov/malaria/travelers/country_table/g.html",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Ärztlicher Bereitschaftsdienst in Deutschland",
+            "address": "Deutschlandweit",
+            "phone": "116117",
+            "emergency": "112",
+            "scope": "116117 bei dringenden, nicht lebensbedrohlichen Beschwerden außerhalb regulärer Sprechzeiten. 112 bei lebensbedrohlichen Notfällen.",
+            "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Infektionskrankheiten-A-Z/F/FSME/Karte.html?nn=16911350",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.rki.de/DE/Themen/Infektionskrankheiten/Infektionskrankheiten-A-Z/F/FSME/Karte.html?nn=16911350",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Germany",
+          "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/FSME-Impfung/FSME-Impfung.html?nn=16911350",
+          "https://www.cdc.gov/malaria/travelers/country_table/g.html",
+          "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Infektionskrankheiten-A-Z/F/FSME/Karte.html?nn=16911350",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Germany",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/FSME-Impfung/FSME-Impfung.html?nn=16911350",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.cdc.gov/malaria/travelers/country_table/g.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "FSME-Risikogebiete ändern sich. Verlinkt ist die RKI-Karte. Ob eine Impfempfehlung besteht, hängt zusätzlich von der möglichen Zeckenexposition ab."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/FSME-Impfung/FSME-Impfung.html?nn=16911350",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": false,
+        "topics": [
+          "tick_borne",
+          "other"
+        ],
+        "regionIds": [],
+        "reason": "FSME-Impfberatung richtet sich nach der aktuellen RKI-Karte und der erwarteten Zeckenexposition. Es gibt keine regionalen Malariaunterschiede.",
+        "sourceUrls": [
+          "https://www.rki.de/DE/Themen/Infektionskrankheiten/Infektionskrankheiten-A-Z/F/FSME/Karte.html?nn=16911350",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Germany",
+          "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/FSME-Impfung/FSME-Impfung.html?nn=16911350"
+        ],
+        "otherRegionalFactors": [
+          "Die STIKO empfiehlt die FSME-Impfung bei möglichem Zeckenkontakt in ausgewiesenen FSME-Risikogebieten. Maßgeblich sind der konkrete Aufenthaltsort und die Aktivität. Für die Einordnung die aktuelle RKI-Karte nutzen."
+        ]
+      }
+    },
+    "BV": {
+      "name": "Bouvetinsel",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [],
+        "riskBased": [],
+        "entryRequirements": [
+          "Für die Anlandung oder den Aufenthalt auf der Bouvetinsel ist nach Angaben des Norwegischen Polarinstituts grundsätzlich keine Genehmigung nötig. Für eine Hubschrauberlandung ist eine Ausnahmegenehmigung erforderlich.",
+          "Im Bereich Nyrøysa ist der Zugang vom 1. November bis 15. März auf genehmigte Umweltbeobachtung beschränkt. Weitere Auflagen und die konkrete Anlandung beim Polarinstitut prüfen."
+        ],
+        "routeDependent": [
+          "Für die Expedition Kälte- und Wetterschutz, Bordversorgung und Evakuierung vorab klären. Es gibt keinen lokalen Rettungsdienst.",
+          "Den Standardimpfschutz und die Impfanforderungen der An- und Abreisehäfen gesondert prüfen."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "uncertain",
+        "preventionType": "regional_assessment_required",
+        "regions": [],
+        "medicationName": null,
+        "clinicalRecommendation": "Für die Bouvetinsel liegen in den geprüften Quellen keine spezifischen reisemedizinischen Malariadaten vor. Eine Prophylaxe anhand der tatsächlichen Zwischenziele beurteilen.",
+        "sourceLinks": [
+          {
+            "label": "Gebietsinformationen",
+            "url": "https://npolar.no/en/regulations-bouvetoya-nature-reserve/",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Norwegisches Polarinstitut",
+            "address": "Fram Centre, Tromsø, Norwegen",
+            "phone": "+47 77 75 05 00",
+            "emergency": null,
+            "scope": "Anlaufstelle für Naturschutz- und Genehmigungsfragen. Medizinische Notfälle über die Expeditionsleitung koordinieren.",
+            "url": "https://npolar.no/en/get-in-touch/"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://npolar.no/en/regulations-bouvetoya-nature-reserve/",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://npolar.no/en/regulations-bouvetoya-nature-reserve/",
+          "https://npolar.no/en/themes/bouvetoya/",
+          "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Reiseimpfungen/reiseimpfung_inhalt.html",
+          "https://npolar.no/en/get-in-touch/"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://npolar.no/en/regulations-bouvetoya-nature-reserve/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://npolar.no/en/themes/bouvetoya/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Reiseimpfungen/reiseimpfung_inhalt.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://npolar.no/en/get-in-touch/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Norwegisches Naturreservat im Südatlantik. Die Regeln unterscheiden nach Anlandungsart, Schutzbereich und Saison."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Reiseimpfungen/reiseimpfung_inhalt.html",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": false,
+        "topics": [
+          "malaria",
+          "yellow_fever",
+          "other"
+        ],
+        "regionIds": [],
+        "reason": "Bei diesen abgelegenen Reisezielen bestimmen Zugangsart, konkrete Anlandung und Transitziele die Beratung.",
+        "sourceUrls": [
+          "https://npolar.no/en/regulations-bouvetoya-nature-reserve/",
+          "https://npolar.no/en/themes/bouvetoya/",
+          "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Reiseimpfungen/reiseimpfung_inhalt.html"
+        ],
+        "otherRegionalFactors": [
+          "Für die Expedition Kälte- und Wetterschutz, Bordversorgung und Evakuierung vorab klären. Es gibt keinen lokalen Rettungsdienst.",
+          "Den Standardimpfschutz und die Impfanforderungen der An- und Abreisehäfen gesondert prüfen."
+        ]
+      }
+    },
+    "IO": {
+      "name": "Britisches Territorium im Indischen Ozean",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [],
+        "riskBased": [],
+        "entryRequirements": [
+          "Das Gebiet ist laut Gebietsverwaltung kein touristisches Reiseziel. Zugang zu Diego Garcia ist nur für vorab autorisierte Personen im offiziellen Einsatz vorgesehen.",
+          "Für die Außeninseln kommt ein vorher beantragter Ankerplatz nur unter den Bedingungen der Gebietsverwaltung infrage, etwa wenn er für die sichere Passage erforderlich ist. Schutzgebiete und aktuelle Vorgaben vor Abfahrt prüfen."
+        ],
+        "routeDependent": [
+          "Standardimpfschutz, Versorgungs- und Evakuierungsplan sowie mögliche Impfanforderungen der An- und Abreisehäfen anhand der konkreten Route prüfen."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "none",
+        "preventionType": "none",
+        "regions": [],
+        "medicationName": null,
+        "clinicalRecommendation": "Die CDC weisen für das Gebiet einschließlich Diego Garcia keine Malariaübertragung aus. Zwischenstopps in anderen Ländern gesondert bewerten.",
+        "sourceLinks": [
+          {
+            "label": "CDC · Malariatabelle",
+            "url": "https://www.cdc.gov/malaria/travelers/country_table/b.html",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Verwaltung des Britischen Territoriums im Indischen Ozean",
+            "address": "Kontakt über die offizielle Verwaltungsseite",
+            "phone": "Schriftlicher Kontakt über die Verwaltungsseite",
+            "emergency": null,
+            "scope": "Anlaufstelle für Genehmigungen und zugelassene Aufenthalte. Die Einsatz- oder Schiffsleitung koordiniert medizinische Notfälle.",
+            "url": "https://www.biot.gov.io/contacts/"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.biot.gov.io/visiting/permits/",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.biot.gov.io/visiting/permits/",
+          "https://www.gov.uk/foreign-travel-advice/british-indian-ocean-territory",
+          "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Reiseimpfungen/reiseimpfung_inhalt.html",
+          "https://www.biot.gov.io/visiting/current-travel-advice/",
+          "https://www.cdc.gov/malaria/travelers/country_table/b.html",
+          "https://www.biot.gov.io/contacts/"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.biot.gov.io/visiting/permits/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.gov.uk/foreign-travel-advice/british-indian-ocean-territory",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Reiseimpfungen/reiseimpfung_inhalt.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.biot.gov.io/visiting/current-travel-advice/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.cdc.gov/malaria/travelers/country_table/b.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.biot.gov.io/contacts/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Zugangsregeln können sich ändern. Für Diego Garcia und die Außeninseln gelten unterschiedliche Voraussetzungen."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Reiseimpfungen/reiseimpfung_inhalt.html",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": false,
+        "topics": [
+          "malaria",
+          "yellow_fever",
+          "other"
+        ],
+        "regionIds": [],
+        "reason": "Bei diesen abgelegenen Reisezielen bestimmen Zugangsart, konkrete Anlandung und Transitziele die Beratung.",
+        "sourceUrls": [
+          "https://www.biot.gov.io/visiting/permits/",
+          "https://www.gov.uk/foreign-travel-advice/british-indian-ocean-territory",
+          "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Reiseimpfungen/reiseimpfung_inhalt.html",
+          "https://www.biot.gov.io/visiting/current-travel-advice/"
+        ],
+        "otherRegionalFactors": [
+          "Standardimpfschutz, Versorgungs- und Evakuierungsplan sowie mögliche Impfanforderungen der An- und Abreisehäfen anhand der konkreten Route prüfen."
+        ]
+      }
+    },
+    "UM": {
+      "name": "Amerikanische Überseeinseln",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [],
+        "riskBased": [],
+        "entryRequirements": [
+          "Es gibt keine einheitliche Zugangsregel für alle Inseln. Viele Schutzgebiete sind für die Öffentlichkeit geschlossen. Für das Palmyra-Atoll kommen begrenzte Besuche nach Sondergenehmigung oder über anerkannte Partnerschaften infrage.",
+          "Für Midway, Wake und Navassa gelten eigene Vorgaben. Die konkrete Insel und die zuständige Behörde vor der Abfahrt klären."
+        ],
+        "routeDependent": [
+          "Standardimpfschutz und weitere Impfungen für die konkreten Zwischenziele prüfen. Für einen genehmigten Aufenthalt medizinische Bordversorgung und Evakuierung einplanen."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "uncertain",
+        "preventionType": "regional_assessment_required",
+        "regions": [],
+        "medicationName": null,
+        "clinicalRecommendation": "Für diese Gruppe abgelegener Inseln liegen keine einheitlichen reisemedizinischen Malariadaten vor. Maßgeblich sind die konkrete Insel und die tatsächlichen Transitziele.",
+        "sourceLinks": [
+          {
+            "label": "Gebietsinformationen",
+            "url": "https://www.fws.gov/locations/pacific-islands-heritage-marine-national-monument",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "U.S. Fish & Wildlife Service – Genehmigungen für Schutzgebiete",
+            "address": "Honolulu, Hawaii, USA",
+            "phone": "Kontakt über die offizielle Behördenwebsite",
+            "emergency": null,
+            "scope": "Kontakt für Schutzgebiete des Pacific Islands Heritage Marine National Monument. Für andere Inseln den dort zuständigen Betreiber erfragen.",
+            "url": "https://www.fws.gov/locations/pacific-islands-heritage-marine-national-monument"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.fws.gov/locations/pacific-islands-heritage-marine-national-monument",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.fws.gov/locations/pacific-islands-heritage-marine-national-monument",
+          "https://www.fws.gov/services/permits/special-use-permits",
+          "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Reiseimpfungen/reiseimpfung_inhalt.html",
+          "https://www.fws.gov/locations/palmyra-atoll-national-wildlife-refuge",
+          "https://www.fws.gov/locations/midway-atoll-national-wildlife-refuge",
+          "https://www.fws.gov/locations/wake-atoll-national-wildlife-refuge",
+          "https://www.fws.gov/locations/navassa-island-national-wildlife-refuge"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.fws.gov/locations/pacific-islands-heritage-marine-national-monument",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.fws.gov/services/permits/special-use-permits",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Reiseimpfungen/reiseimpfung_inhalt.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.fws.gov/locations/palmyra-atoll-national-wildlife-refuge",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.fws.gov/locations/midway-atoll-national-wildlife-refuge",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.fws.gov/locations/wake-atoll-national-wildlife-refuge",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.fws.gov/locations/navassa-island-national-wildlife-refuge",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Die Sammelbezeichnung umfasst unterschiedliche Inseln im Pazifik und in der Karibik. Die Bestimmungen eines Atolls lassen sich nicht auf ein anderes übertragen."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Reiseimpfungen/reiseimpfung_inhalt.html",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": false,
+        "topics": [
+          "malaria",
+          "yellow_fever",
+          "other"
+        ],
+        "regionIds": [],
+        "reason": "Bei diesen abgelegenen Reisezielen bestimmen Zugangsart, konkrete Anlandung und Transitziele die Beratung.",
+        "sourceUrls": [
+          "https://www.fws.gov/locations/pacific-islands-heritage-marine-national-monument",
+          "https://www.fws.gov/services/permits/special-use-permits",
+          "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Reiseimpfungen/reiseimpfung_inhalt.html",
+          "https://www.fws.gov/locations/palmyra-atoll-national-wildlife-refuge",
+          "https://www.fws.gov/locations/midway-atoll-national-wildlife-refuge",
+          "https://www.fws.gov/locations/wake-atoll-national-wildlife-refuge",
+          "https://www.fws.gov/locations/navassa-island-national-wildlife-refuge"
+        ],
+        "otherRegionalFactors": [
+          "Standardimpfschutz und weitere Impfungen für die konkreten Zwischenziele prüfen. Für einen genehmigten Aufenthalt medizinische Bordversorgung und Evakuierung einplanen."
         ]
       }
     }

@@ -17,7 +17,7 @@ PACKAGES=json.loads((HERE/"region_source_packages_v2.json").read_text(encoding="
 regions=build_public_regions(REGION,COUNTRIES,PACKAGES,date(2026,11,30))
 countries=build_countries(COUNTRIES,date(2026,12,2))
 assert regions["sourceBasedCount"] == 67
-assert countries["approvedCount"] == 242
+assert countries["approvedCount"] == 246
 
 def intercept(route):
     url=route.request.url
@@ -286,6 +286,29 @@ def smoke(browser,device,stripped=False):
     selected_country(page,"Kolumbien")
     page.locator("#rm-check").click()
     assert route_warning.inner_text() == ""
+    if device == "desktop" and not stripped:
+        page.locator("#rm-reset").click()
+        access_profiles = [countries["countries"][code] for code in ("AQ", "GS", "TF", "HM")]
+        for profile in access_profiles:
+            selected_country(page, profile["name"])
+        page.locator("#rm-check").click()
+        for profile in access_profiles:
+            card = page.locator(".rm-result").filter(
+                has=page.get_by_role("heading", name=profile["name"], exact=True)
+            )
+            entry_box = card.locator(".rm-entry-note")
+            assert entry_box.is_visible(), profile["name"]
+            assert "Einreise & Impfnachweise" in entry_box.inner_text()
+            for note in profile["vaccinations"]["entryRequirements"]:
+                assert note in entry_box.inner_text(), profile["name"]
+        with page.expect_popup() as access_print_window:
+            page.locator("#rm-print").click()
+        access_print = access_print_window.value
+        for profile in access_profiles:
+            for note in profile["vaccinations"]["entryRequirements"]:
+                assert access_print.get_by_text(note, exact=False).is_visible(), profile["name"]
+        access_print.close()
+        print("Polar access requirements visible in all four result cards and print output.")
     assert not errors, "Runtime JS errors: "+"; ".join(errors)
     ctx.close()
     print(f"Browser V24 OK ({device}) – country, ambiguous island, multi-city, missing-risk, unknown text, reset.")

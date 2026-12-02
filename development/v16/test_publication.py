@@ -10,9 +10,9 @@ from export_public_v16 import build_public
 
 HERE = Path(__file__).resolve().parent
 TODAY = date(2026, 12, 2)
-APPROVED = {"MA", "AT", "TH", "ID", "EG", "TR", "TZ", "KE", "VN", "IN", "ES", "IT", "GR", "PT", "LK", "NP", "MY", "PH", "KH", "LA", "ZA", "BR", "MX", "CR", "DO", "PE", "NA", "BW", "MU", "SC", "JP", "KR", "TW", "SG", "TN", "JO", "OM", "AE", "AU", "NZ", "CA", "US", "HR", "SI", "CH", "CZ", "FR", "SE", "NO", "FI", "DK", "PL", "EE", "LV", "LT", "SK", "HU", "RO", "GB", "IE", "NL", "BE", "AL", "ME", "RS", "BA", "BG", "MK", "MD", "CY", "MT", "IS", "LU", "GE", "AM", "AZ", "UZ", "KZ", "KG", "TJ", "MN", "BT", "AR", "CL", "UY", "PY", "CO", "EC", "BO", "VE", "PA", "GT", "HN", "SV", "NI", "BZ", "CU", "JM", "BS", "BB", "DM", "GD", "AG", "LC", "KN", "VC", "AD", "MC", "SM", "LI", "FJ", "WS", "TO", "TV", "CK", "NU", "NR", "KI", "MH", "FM", "PW", "GU", "MP", "AS", "PF", "NC", "WF", "GP", "MQ", "RE", "MF", "BL", "PM", "BM", "AI", "VG", "KY", "TC", "MS", "SX", "AW", "CW", "PR", "VI", "TT", "FK", "BQ", "SH", "GG", "JE", "IM", "GI", "GL", "FO", "AX", "HK", "MO", "CX", "CC", "NF", "TK", "PN", "BH", "QA", "KW", "SA", "DZ", "LY", "LB", "IL", "LS", "SZ", "ZW", "ZM", "GH", "GM", "GN", "SL", "GW", "LR", "TG", "BJ", "CI", "GA", "GQ", "CG", "BF", "NG", "CM", "CF", "UG", "BI", "AO", "CD", "MW", "RW", "MZ", "SS", "KM", "DJ", "SO", "ST", "XK", "VA", "UA", "BY", "MV", "BN", "TL", "SR", "CN", "TM", "RU", "SJ", "CV", "YT", "IQ", "KP", "IR", "SY", "PS", "HT", "AF", "BD", "PK", "YE", "ET", "ER", "SD", "TD", "ML", "MR", "NE", "SN", "MM", "PG", "SB", "VU", "GF", "GY", "MG", "EH"}
+APPROVED = {"MA", "AT", "TH", "ID", "EG", "TR", "TZ", "KE", "VN", "IN", "ES", "IT", "GR", "PT", "LK", "NP", "MY", "PH", "KH", "LA", "ZA", "BR", "MX", "CR", "DO", "PE", "NA", "BW", "MU", "SC", "JP", "KR", "TW", "SG", "TN", "JO", "OM", "AE", "AU", "NZ", "CA", "US", "HR", "SI", "CH", "CZ", "FR", "SE", "NO", "FI", "DK", "PL", "EE", "LV", "LT", "SK", "HU", "RO", "GB", "IE", "NL", "BE", "AL", "ME", "RS", "BA", "BG", "MK", "MD", "CY", "MT", "IS", "LU", "GE", "AM", "AZ", "UZ", "KZ", "KG", "TJ", "MN", "BT", "AR", "CL", "UY", "PY", "CO", "EC", "BO", "VE", "PA", "GT", "HN", "SV", "NI", "BZ", "CU", "JM", "BS", "BB", "DM", "GD", "AG", "LC", "KN", "VC", "AD", "MC", "SM", "LI", "FJ", "WS", "TO", "TV", "CK", "NU", "NR", "KI", "MH", "FM", "PW", "GU", "MP", "AS", "PF", "NC", "WF", "GP", "MQ", "RE", "MF", "BL", "PM", "BM", "AI", "VG", "KY", "TC", "MS", "SX", "AW", "CW", "PR", "VI", "TT", "FK", "BQ", "SH", "GG", "JE", "IM", "GI", "GL", "FO", "AX", "HK", "MO", "CX", "CC", "NF", "TK", "PN", "BH", "QA", "KW", "SA", "DZ", "LY", "LB", "IL", "LS", "SZ", "ZW", "ZM", "GH", "GM", "GN", "SL", "GW", "LR", "TG", "BJ", "CI", "GA", "GQ", "CG", "BF", "NG", "CM", "CF", "UG", "BI", "AO", "CD", "MW", "RW", "MZ", "SS", "KM", "DJ", "SO", "ST", "XK", "VA", "UA", "BY", "MV", "BN", "TL", "SR", "CN", "TM", "RU", "SJ", "CV", "YT", "IQ", "KP", "IR", "SY", "PS", "HT", "AF", "BD", "PK", "YE", "ET", "ER", "SD", "TD", "ML", "MR", "NE", "SN", "MM", "PG", "SB", "VU", "GF", "GY", "MG", "EH", "AQ", "GS", "TF", "HM"}
 
-PENDING = {"AQ", "GS", "TF", "HM"}
+PENDING = {"DE", "BV", "IO", "UM"}
 
 
 class PublishingSafetyTests(unittest.TestCase):
@@ -23,8 +23,8 @@ class PublishingSafetyTests(unittest.TestCase):
 
     def test_only_reviewed_countries_are_exported(self):
         out = build_public(copy.deepcopy(self.draft), TODAY)
-        self.assertEqual(out["coverageCount"], 246)
-        self.assertEqual(out["approvedCount"], 242)
+        self.assertEqual(out["coverageCount"], 250)
+        self.assertEqual(out["approvedCount"], 246)
         self.assertEqual(set(out["countries"]), APPROVED)
         self.assertEqual(set(out["coverage"]), APPROVED | PENDING)
         self.assertTrue(all(out["coverage"][code]["status"] == "medical_review_required" for code in PENDING))
