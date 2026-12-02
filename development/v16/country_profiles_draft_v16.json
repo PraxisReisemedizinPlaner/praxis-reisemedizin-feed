@@ -3,7 +3,7 @@
   "dataset": "praxis-dr-muenster-reisecheck-country-profiles",
   "edition": "v16-development-2026-11-11",
   "mode": "DRAFT_ONLY_NOT_CONNECTED_TO_LIVE_WEBSITE",
-  "countryCount": 238,
+  "countryCount": 242,
   "policy": {
     "approvedProfilesOnly": true,
     "legacySuggestionsMustNeverBePublished": true,
@@ -42885,11 +42885,42 @@
     "MM": {
       "name": "Myanmar",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/myanmarsicherheit-212100",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/burma",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/myanmar-node/myanmar-212104",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -42897,7 +42928,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Hepatitis A"
         ],
@@ -42918,7 +42949,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "regional",
         "preventionType": "regional_assessment_required",
         "regions": [
@@ -42952,7 +42983,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Botschaft Rangun (Yangon)",
@@ -42967,7 +42998,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-12-02",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/myanmarsicherheit-212100",
         "evidenceLinks": [
@@ -43013,7 +43044,7 @@
           "Die CDC empfehlen eine medikamentöse Malariavorsorge landesweit. Das Auswärtige Amt stuft das Risiko regional ein und weist auf Unsicherheit durch die eingeschränkte Versorgung hin."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "regionalReview": [
           "Ausgewiesene Hochrisikogebiete in Teilen des Nordens, in Grenzräumen und südlich von Pathein: Das Auswärtige Amt beschreibt ein hohes Risiko in Teilen der genannten Gebiete. Beide Quellen sprechen dort für eine Prüfung medikamentöser Prophylaxe. Für die Zuordnung genaue Reiseorte angeben.",
           "Rangun (Yangon) und weitere Städte außerhalb ausgewiesener Hochrisikogebiete: Das Auswärtige Amt bewertet die übrigen Landesteile als mittleres Risiko mit erhöhter Unsicherheit. Die CDC schließen Stadtaufenthalte in ihre landesweite Prophylaxeempfehlung ein.",
@@ -43025,7 +43056,7 @@
           "checkedAt": "2026-12-02"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-12-02",
         "regionalSelectionRequired": true,
@@ -43054,11 +43085,42 @@
     "PG": {
       "name": "Papua-Neuguinea",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/papuaneuguineasicherheit-220698",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/papua-new-guinea/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/papuaneuguinea-node/papuaneuguinea-220700",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -43066,7 +43128,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Hepatitis A",
           "Polio"
@@ -43087,7 +43149,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "regional",
         "preventionType": "regional_assessment_required",
         "regions": [
@@ -43120,7 +43182,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutscher Honorarkonsul Port Moresby",
@@ -43135,7 +43197,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-12-02",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/papuaneuguineasicherheit-220698",
         "evidenceLinks": [
@@ -43181,7 +43243,7 @@
           "Das Auswärtige Amt beschreibt landesweit hohes Malariarisiko. Die CDC nennen Übertragungsgebiete unter 2.000 m. An- und Abreise durch tiefere Gebiete mit einbeziehen."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "regionalReview": [
           "Lagen unter 2.000 m einschließlich Port Moresby: Beide Quellen sprechen in den tieferen Lagen für eine Prüfung medikamentöser Prophylaxe zusätzlich zum Mückenschutz.",
           "Ausschließlich Hochland ab etwa 2.000 m: Das Auswärtige Amt beschreibt landesweit hohes Risiko. Die CDC führen Gebiete unter 2.000 m als Übertragungsgebiete. Höhe der Übernachtungen und Tieflandabschnitte individuell klären."
@@ -43192,7 +43254,7 @@
           "checkedAt": "2026-12-02"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-12-02",
         "regionalSelectionRequired": true,
@@ -43220,11 +43282,42 @@
     "SB": {
       "name": "Salomonen",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/salomonensicherheit-220650",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/vfr/solomon-islands",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/salomonen-node/salomonen-220654",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -43232,7 +43325,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Hepatitis A"
         ],
@@ -43249,10 +43342,12 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
-        "riskLevel": "high",
+        "status": "approved",
+        "riskLevel": "present",
         "preventionType": "chemoprophylaxis_consider",
-        "regions": [],
+        "regions": [
+          "Landesweit auf allen Inseln einschließlich Honiara."
+        ],
         "medicationName": null,
         "clinicalRecommendation": "Das Auswärtige Amt beschreibt ein hohes Malariarisiko auf allen Inseln einschließlich Honiara. Die CDC empfehlen für alle Landesteile medikamentöse Malariavorsorge. Mückenschutz und eine individuell passende medikamentöse Prophylaxe vor der Reise ärztlich besprechen.",
         "sourceLinks": [
@@ -43279,7 +43374,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Honorarkonsulin Honiara",
@@ -43294,7 +43389,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-12-02",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/salomonensicherheit-220650",
         "evidenceLinks": [
@@ -43340,7 +43435,7 @@
           "Das Auswärtige Amt nennt Typhus als mögliche Impfung bei Langzeitaufenthalt oder besonderer Exposition. Die STIKO-Ländertabelle nennt Typhus für die Salomonen nicht gesondert."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "regionalReview": [],
         "vaccinationBasis": {
           "authority": "STIKO",
@@ -43348,7 +43443,7 @@
           "checkedAt": "2026-12-02"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-12-02",
         "regionalSelectionRequired": false,
@@ -43373,11 +43468,42 @@
     "VU": {
       "name": "Vanuatu",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/vanuatusicherheit-220498",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/vanuatu",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/vanuatu-node/vanuatu-220484",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -43385,7 +43511,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Hepatitis A"
         ],
@@ -43402,7 +43528,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "regional",
         "preventionType": "regional_assessment_required",
         "regions": [
@@ -43436,7 +43562,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Botschaft Canberra – für Vanuatu akkreditiert",
@@ -43451,7 +43577,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-12-02",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/vanuatusicherheit-220498",
         "evidenceLinks": [
@@ -43498,7 +43624,7 @@
           "Das Auswärtige Amt nennt Typhus nach individueller Indikation. Die STIKO-Ländertabelle führt Typhus für Vanuatu nicht gesondert auf."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "regionalReview": [
           "Espiritu Santo, Epi und Malekula: Das Auswärtige Amt stuft die drei Inseln als mittleres Risiko ein. Die CDC empfehlen landesweit eine medikamentöse Vorsorge. Zugang zur Diagnostik und Aufenthaltsart individuell berücksichtigen.",
           "Ausgewiesene Inseln der Banks- und Torres-Gruppen: Das Auswärtige Amt beschreibt für die genannten Inseln mittleres Risiko. Die CDC empfehlen medikamentöse Vorsorge landesweit. Weitere Inselstopps genau prüfen.",
@@ -43510,7 +43636,7 @@
           "checkedAt": "2026-12-02"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-12-02",
         "regionalSelectionRequired": true,
@@ -43533,6 +43659,672 @@
         ],
         "otherRegionalFactors": [
           "Bei Inselhopping auch kurze Aufenthalte und die Zeit bis zur nächsten Einrichtung mit Malariadiagnostik angeben."
+        ]
+      }
+    },
+    "GF": {
+      "name": "Französisch-Guayana",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [
+          "Gelbfieber",
+          "Hepatitis A"
+        ],
+        "riskBased": [
+          "Chikungunya",
+          "Dengue",
+          "Hepatitis B",
+          "Typhus"
+        ],
+        "entryRequirements": [
+          "Die WHO-Angabe in der STIKO-Ländertabelle verlangt den Gelbfiebernachweis ab dem ersten Geburtstag bei Einreise aus jedem Land. Das gilt auch bei Anreise über das französische Mutterland."
+        ],
+        "routeDependent": [
+          "Die STIKO empfiehlt Gelbfieberschutz landesweit, sofern keine Kontraindikation besteht. Fehlenden oder unvollständigen Polioimpfschutz ergänzen."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "regional",
+        "preventionType": "regional_assessment_required",
+        "regions": [
+          "Cayenne (Stadt): Beide Quellen nennen für die Stadt Cayenne keine Malariaübertragung. Abstecher ins Umland oder ins Landesinnere gesondert prüfen.",
+          "Kourou und Umgebung: Das Auswärtige Amt stuft die Stadt Kourou als malariafrei ein. Die CDC nennen Übertragungsgebiete in der Gemeinde Kourou und in Matoury. Den genauen Aufenthaltsort klären.",
+          "Fluss-, Wald- und Grenzgebiete im Landesinneren: Das Auswärtige Amt beschreibt mittleres Risiko in ausgewiesenen Fluss- und Waldgebieten. Die CDC empfehlen für ihre ausgewiesenen Übertragungsgebiete medikamentöse Vorsorge. Route und Zeit bis zur Diagnostik individuell bewerten."
+        ],
+        "medicationName": null,
+        "clinicalRecommendation": "Für die Malariabewertung kommt es auf den tatsächlichen Aufenthaltsort an. Fluss-, Wald- und Grenzabschnitte gesondert bewerten.",
+        "sourceLinks": [
+          {
+            "label": "STIKO-DTG-Ländertabelle",
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "use": "external_link_only"
+          },
+          {
+            "label": "Auswärtiges Amt",
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/frankreichsicherheit-209524",
+            "use": "external_link_only"
+          },
+          {
+            "label": "DTG · Länderinformationen",
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "use": "external_link_only"
+          },
+          {
+            "label": "CDC",
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/french-guiana",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Deutsche Botschaft Paris – Rechts- und Konsularabteilung",
+            "address": "28 rue Marbeau, 75116 Paris",
+            "phone": "+33 1 53 83 45 00",
+            "emergency": "+33 6 11 76 22 55",
+            "scope": "Der Konsularbezirk schließt Französisch-Guayana ein. Die Botschaft veröffentlicht die Zeiten des Bereitschaftsdienstes.",
+            "url": "https://allemagneenfrance.diplo.de/fr-de/vertretungen"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/frankreichsicherheit-209524",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/frankreichsicherheit-209524",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/french-guiana",
+          "https://allemagneenfrance.diplo.de/fr-de/vertretungen"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/frankreichsicherheit-209524",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/french-guiana",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://allemagneenfrance.diplo.de/fr-de/vertretungen",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Die Stadt Kourou und die gleichnamige Gemeinde sind bei der Malariabewertung zu unterscheiden. Die CDC führen Gebiete der Gemeinde als Übertragungsgebiet, das Auswärtige Amt nennt die Stadt als malariafrei."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "regionalReview": [
+          "Cayenne (Stadt): Beide Quellen nennen für die Stadt Cayenne keine Malariaübertragung. Abstecher ins Umland oder ins Landesinnere gesondert prüfen.",
+          "Kourou und Umgebung: Das Auswärtige Amt stuft die Stadt Kourou als malariafrei ein. Die CDC nennen Übertragungsgebiete in der Gemeinde Kourou und in Matoury. Den genauen Aufenthaltsort klären.",
+          "Fluss-, Wald- und Grenzgebiete im Landesinneren: Das Auswärtige Amt beschreibt mittleres Risiko in ausgewiesenen Fluss- und Waldgebieten. Die CDC empfehlen für ihre ausgewiesenen Übertragungsgebiete medikamentöse Vorsorge. Route und Zeit bis zur Diagnostik individuell bewerten."
+        ],
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": true,
+        "topics": [
+          "malaria",
+          "yellow_fever",
+          "other"
+        ],
+        "regionIds": [
+          "GF-CAYENNE",
+          "GF-KOUROU",
+          "GF-INTERIOR"
+        ],
+        "reason": "Die Malariabewertung hängt von den besuchten Regionen und der konkreten Route ab.",
+        "sourceUrls": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/frankreichsicherheit-209524",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/french-guiana"
+        ],
+        "otherRegionalFactors": [
+          "Die STIKO empfiehlt Gelbfieberschutz landesweit, sofern keine Kontraindikation besteht. Fehlenden oder unvollständigen Polioimpfschutz ergänzen."
+        ]
+      }
+    },
+    "GY": {
+      "name": "Guyana",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [
+          "Gelbfieber",
+          "Hepatitis A"
+        ],
+        "riskBased": [
+          "Chikungunya",
+          "Dengue",
+          "Hepatitis B",
+          "Typhus"
+        ],
+        "entryRequirements": [
+          "Bei direkter Einreise aus Deutschland ist laut Auswärtigem Amt kein Impfnachweis vorgeschrieben. Bei Anreise aus einem Gelbfiebergebiet oder mehr als vier Stunden Flughafentransit dort verlangt die WHO-Angabe in der STIKO-Ländertabelle ab einem Jahr einen Nachweis.",
+          "Das Auswärtige Amt nennt Ausnahmen für Einreisen aus Argentinien, Paraguay sowie Trinidad und Tobago. Bei mehreren Zwischenstationen die konkrete Route prüfen."
+        ],
+        "routeDependent": [
+          "Die STIKO empfiehlt Gelbfieberschutz landesweit, sofern keine Kontraindikation besteht."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "regional",
+        "preventionType": "regional_assessment_required",
+        "regions": [
+          "Hochrisikogebiete im Landesinneren und Nordwesten: Beide Quellen sprechen in den genannten Gebieten für medikamentöse Malariavorsorge zusätzlich zum Mückenschutz.",
+          "Georgetown und New Amsterdam (Städte): Das Auswärtige Amt nennt ein geringes Risiko. Die CDC sehen seltene Übertragungen und empfehlen für reine Stadtaufenthalte konsequenten Mückenschutz. Ausflüge gesondert bewerten.",
+          "Übrige Küste und weitere Landesteile: Das Auswärtige Amt unterscheidet mittleres und geringes Risiko nach Region. Die CDC empfehlen außerhalb der beiden Städte medikamentöse Vorsorge. Genaue Route ärztlich bewerten."
+        ],
+        "medicationName": null,
+        "clinicalRecommendation": "Malaria kommt ganzjährig vor. Teile des Landesinneren haben ein hohes Risiko. Für reine Stadtaufenthalte und die übrige Küstenroute gelten unterschiedliche Bewertungen.",
+        "sourceLinks": [
+          {
+            "label": "STIKO-DTG-Ländertabelle",
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "use": "external_link_only"
+          },
+          {
+            "label": "Auswärtiges Amt",
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guyanasicherheit-220348",
+            "use": "external_link_only"
+          },
+          {
+            "label": "DTG · Länderinformationen",
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "use": "external_link_only"
+          },
+          {
+            "label": "CDC",
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Guyana",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Deutscher Honorarkonsul in Georgetown",
+            "address": "c/o National Milling Company of Guyana, Agricola, East Bank Demerara, Georgetown",
+            "phone": "+592 233 2462 / 2463",
+            "emergency": null,
+            "scope": "Bei Notfällen vor Ort ist der Honorarkonsul ansprechbar. Übergeordnete Vertretung ist die Deutsche Botschaft Port-of-Spain.",
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/guyana-node/guyana-220350"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guyanasicherheit-220348",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guyanasicherheit-220348",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Guyana",
+          "https://www.auswaertiges-amt.de/de/service/laender/guyana-node/guyana-220350"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guyanasicherheit-220348",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Guyana",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/guyana-node/guyana-220350",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Das Auswärtige Amt nennt an Teilen der Küste ein geringes oder mittleres Malariarisiko. Die CDC nehmen bei der medikamentösen Vorsorge nur die Städte Georgetown und New Amsterdam aus."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "regionalReview": [
+          "Hochrisikogebiete im Landesinneren und Nordwesten: Beide Quellen sprechen in den genannten Gebieten für medikamentöse Malariavorsorge zusätzlich zum Mückenschutz.",
+          "Georgetown und New Amsterdam (Städte): Das Auswärtige Amt nennt ein geringes Risiko. Die CDC sehen seltene Übertragungen und empfehlen für reine Stadtaufenthalte konsequenten Mückenschutz. Ausflüge gesondert bewerten.",
+          "Übrige Küste und weitere Landesteile: Das Auswärtige Amt unterscheidet mittleres und geringes Risiko nach Region. Die CDC empfehlen außerhalb der beiden Städte medikamentöse Vorsorge. Genaue Route ärztlich bewerten."
+        ],
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": true,
+        "topics": [
+          "malaria",
+          "yellow_fever",
+          "other"
+        ],
+        "regionIds": [
+          "GY-INTERIOR",
+          "GY-CITIES",
+          "GY-OTHER"
+        ],
+        "reason": "Die Malariabewertung hängt von den besuchten Regionen und der konkreten Route ab.",
+        "sourceUrls": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guyanasicherheit-220348",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Guyana"
+        ],
+        "otherRegionalFactors": [
+          "Die STIKO empfiehlt Gelbfieberschutz landesweit, sofern keine Kontraindikation besteht."
+        ]
+      }
+    },
+    "MG": {
+      "name": "Madagaskar",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [
+          "Hepatitis A"
+        ],
+        "riskBased": [
+          "Chikungunya",
+          "Dengue",
+          "Hepatitis B",
+          "Tollwut",
+          "Typhus"
+        ],
+        "entryRequirements": [
+          "Bei direkter Einreise aus Deutschland ist laut Auswärtigem Amt kein Impfnachweis vorgeschrieben. Die WHO-Angabe in der STIKO-Ländertabelle nennt einen Gelbfiebernachweis ab neun Monaten bei Anreise aus einem Gelbfiebergebiet oder mehr als zwölf Stunden Flughafentransit dort."
+        ],
+        "routeDependent": [
+          "Polioimpfstatus vor Abreise prüfen. Das Auswärtige Amt enthält für längere Aufenthalte einen Poliohinweis und berichtet, dass der Nachweis derzeit nicht umgesetzt wird. Aktuelle Vorgaben für die konkrete Reise abgleichen."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "regional",
+        "preventionType": "regional_assessment_required",
+        "regions": [
+          "Antananarivo (Stadt): Das Auswärtige Amt stuft das Risiko als mittel ein. Die CDC melden seltene Übertragungen und empfehlen in der Stadt Mückenschutz ohne medikamentöse Prophylaxe. Ausflüge und Übernachtungen im Umland prüfen.",
+          "Übrige Landesteile einschließlich Küste und Inseln: Beide Quellen sprechen außerhalb der Hauptstadt für medikamentöse Malariavorsorge zusätzlich zum Mückenschutz."
+        ],
+        "medicationName": null,
+        "clinicalRecommendation": "Außerhalb der Hauptstadt besteht laut Auswärtigem Amt ganzjährig hohes Malariarisiko. Die Bewertung für Antananarivo weicht zwischen den Quellen ab.",
+        "sourceLinks": [
+          {
+            "label": "STIKO-DTG-Ländertabelle",
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "use": "external_link_only"
+          },
+          {
+            "label": "Auswärtiges Amt",
+            "url": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/madagaskarsicherheit/207960",
+            "use": "external_link_only"
+          },
+          {
+            "label": "DTG · Länderinformationen",
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "use": "external_link_only"
+          },
+          {
+            "label": "CDC",
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Deutsche Botschaft Antananarivo",
+            "address": "101, Rue du Pasteur Rabeony Hans (Ambodirotra), Antananarivo 101",
+            "phone": "+261 20 222 38 02",
+            "emergency": "+261 37 03 457 39",
+            "scope": "Bereitschaft für dringende konsularische Notfälle außerhalb der Dienstzeiten.",
+            "url": "https://antananarivo.diplo.de/mg-de/1342978-1342978"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/madagaskarsicherheit/207960",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/madagaskarsicherheit/207960",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar",
+          "https://antananarivo.diplo.de/mg-de/1342978-1342978"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/madagaskarsicherheit/207960",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://antananarivo.diplo.de/mg-de/1342978-1342978",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Die STIKO-Ländertabelle listet keine zusätzliche allgemeine Polio-Reiseimpfung. Den länderspezifischen Hinweis des Auswärtigen Amts bei der Beratung berücksichtigen."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "regionalReview": [
+          "Antananarivo (Stadt): Das Auswärtige Amt stuft das Risiko als mittel ein. Die CDC melden seltene Übertragungen und empfehlen in der Stadt Mückenschutz ohne medikamentöse Prophylaxe. Ausflüge und Übernachtungen im Umland prüfen.",
+          "Übrige Landesteile einschließlich Küste und Inseln: Beide Quellen sprechen außerhalb der Hauptstadt für medikamentöse Malariavorsorge zusätzlich zum Mückenschutz."
+        ],
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": true,
+        "topics": [
+          "malaria",
+          "yellow_fever",
+          "other"
+        ],
+        "regionIds": [
+          "MG-CAPITAL",
+          "MG-OTHER"
+        ],
+        "reason": "Die Malariabewertung hängt von den besuchten Regionen und der konkreten Route ab.",
+        "sourceUrls": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/madagaskarsicherheit/207960",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar"
+        ],
+        "otherRegionalFactors": [
+          "Polioimpfstatus vor Abreise prüfen. Das Auswärtige Amt enthält für längere Aufenthalte einen Poliohinweis und berichtet, dass der Nachweis derzeit nicht umgesetzt wird. Aktuelle Vorgaben für die konkrete Reise abgleichen."
+        ]
+      }
+    },
+    "EH": {
+      "name": "Westsahara",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [
+          "Hepatitis A"
+        ],
+        "riskBased": [
+          "Hepatitis B",
+          "Tollwut",
+          "Typhus"
+        ],
+        "entryRequirements": [
+          "Das Auswärtige Amt rät dringend von Reisen in die Westsahara ab und weist darauf hin, dass dort keine konsularische Betreuung möglich ist.",
+          "Die WHO-Angabe in der STIKO-Ländertabelle nennt für das Gebiet selbst keine Impf-Nachweispflicht. Grenzübertritte und die Anforderungen der Anreise- und Folgeländer vorab prüfen."
+        ],
+        "routeDependent": [
+          "Bei Weiterreise nach Mauretanien oder anderen Zielen die Malariavorsorge für die jeweilige Etappe gesondert prüfen."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "uncertain",
+        "preventionType": "exposure_only",
+        "regions": [],
+        "medicationName": null,
+        "clinicalRecommendation": "Die Quellen stufen das Risiko unterschiedlich ein. Mückenschutz ist sinnvoll. Für die Weiterreise, insbesondere nach Mauretanien, die konkrete Reiseroute gesondert bewerten.",
+        "sourceLinks": [
+          {
+            "label": "STIKO-DTG-Ländertabelle",
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "use": "external_link_only"
+          },
+          {
+            "label": "Auswärtiges Amt",
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit/224080",
+            "use": "external_link_only"
+          },
+          {
+            "label": "DTG · Länderinformationen",
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "use": "external_link_only"
+          },
+          {
+            "label": "UKHSA",
+            "url": "https://www.gov.uk/government/publications/malaria-prevention-guidelines-for-travellers-from-the-uk-2026/country-recommendations",
+            "use": "external_link_only"
+          },
+          {
+            "label": "Institut für Tropenmedizin Antwerpen",
+            "url": "https://www.wanda.be/en/landen/western-sahara/",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Deutsche Botschaft Rabat – Kontakt für Anfragen",
+            "address": "7, Zankat Madnine, Rabat, Marokko",
+            "phone": "+212 537 21 86 00",
+            "emergency": null,
+            "scope": "Das Auswärtige Amt weist ausdrücklich darauf hin, dass eine konsularische Betreuung in der Westsahara nicht möglich ist.",
+            "url": "https://rabat.diplo.de/ma-de/ueber-uns/1788346-1788346"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit/224080",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit/224080",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://www.gov.uk/government/publications/malaria-prevention-guidelines-for-travellers-from-the-uk-2026/country-recommendations",
+          "https://www.wanda.be/en/landen/western-sahara/",
+          "https://rabat.diplo.de/ma-de/ueber-uns/1788346-1788346"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit/224080",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.gov.uk/government/publications/malaria-prevention-guidelines-for-travellers-from-the-uk-2026/country-recommendations",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.wanda.be/en/landen/western-sahara/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://rabat.diplo.de/ma-de/ueber-uns/1788346-1788346",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Die britische Gesundheitsbehörde UKHSA nennt kein Malariarisiko. Das Institut für Tropenmedizin Antwerpen beschreibt ein geringes Risiko. Reisende sollten die konkrete Route ärztlich beurteilen lassen."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "regionalReview": [],
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": false,
+        "topics": [
+          "malaria",
+          "yellow_fever",
+          "other"
+        ],
+        "regionIds": [],
+        "reason": "Für das Gebiet liegen abweichende Malariabewertungen vor. Weitere Länderetappen sind gesondert zu prüfen.",
+        "sourceUrls": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit/224080",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://www.gov.uk/government/publications/malaria-prevention-guidelines-for-travellers-from-the-uk-2026/country-recommendations",
+          "https://www.wanda.be/en/landen/western-sahara/"
+        ],
+        "otherRegionalFactors": [
+          "Bei Weiterreise nach Mauretanien oder anderen Zielen die Malariavorsorge für die jeweilige Etappe gesondert prüfen."
         ]
       }
     }

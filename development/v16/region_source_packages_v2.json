@@ -5814,6 +5814,134 @@
       ],
       "reuseRightsChecked": true,
       "summary": "Das Auswärtige Amt stuft diese Ziele als geringes Risiko ein. Die CDC geben für Vanuatu eine landesweite Prophylaxeempfehlung. Die tatsächliche Inselroute ärztlich bewerten."
+    },
+    {
+      "id": "GF-CAYENNE",
+      "country": "GF",
+      "status": "supported",
+      "scope": "Cayenne (Stadt)",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/frankreichsicherheit-209524",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/french-guiana"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Beide Quellen nennen für die Stadt Cayenne keine Malariaübertragung. Abstecher ins Umland oder ins Landesinnere gesondert prüfen.",
+      "riskLevel": "none",
+      "preventionType": "none"
+    },
+    {
+      "id": "GF-KOUROU",
+      "country": "GF",
+      "status": "source_conflict",
+      "scope": "Kourou und Umgebung",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/frankreichsicherheit-209524",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/french-guiana"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt stuft die Stadt Kourou als malariafrei ein. Die CDC nennen Übertragungsgebiete in der Gemeinde Kourou und in Matoury. Den genauen Aufenthaltsort klären."
+    },
+    {
+      "id": "GF-INTERIOR",
+      "country": "GF",
+      "status": "source_conflict",
+      "scope": "Fluss-, Wald- und Grenzgebiete im Landesinneren",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/frankreichsicherheit-209524",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/french-guiana"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt beschreibt mittleres Risiko in ausgewiesenen Fluss- und Waldgebieten. Die CDC empfehlen für ihre ausgewiesenen Übertragungsgebiete medikamentöse Vorsorge. Route und Zeit bis zur Diagnostik individuell bewerten."
+    },
+    {
+      "id": "GY-INTERIOR",
+      "country": "GY",
+      "status": "supported",
+      "scope": "Hochrisikogebiete im Landesinneren und Nordwesten",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guyanasicherheit-220348",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Guyana"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Beide Quellen sprechen in den genannten Gebieten für medikamentöse Malariavorsorge zusätzlich zum Mückenschutz.",
+      "riskLevel": "high",
+      "preventionType": "chemoprophylaxis_consider"
+    },
+    {
+      "id": "GY-CITIES",
+      "country": "GY",
+      "status": "supported",
+      "scope": "Georgetown und New Amsterdam (Städte)",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guyanasicherheit-220348",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Guyana"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt nennt ein geringes Risiko. Die CDC sehen seltene Übertragungen und empfehlen für reine Stadtaufenthalte konsequenten Mückenschutz. Ausflüge gesondert bewerten.",
+      "riskLevel": "low",
+      "preventionType": "exposure_only"
+    },
+    {
+      "id": "GY-OTHER",
+      "country": "GY",
+      "status": "source_conflict",
+      "scope": "Übrige Küste und weitere Landesteile",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guyanasicherheit-220348",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Guyana"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt unterscheidet mittleres und geringes Risiko nach Region. Die CDC empfehlen außerhalb der beiden Städte medikamentöse Vorsorge. Genaue Route ärztlich bewerten."
+    },
+    {
+      "id": "MG-CAPITAL",
+      "country": "MG",
+      "status": "source_conflict",
+      "scope": "Antananarivo (Stadt)",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/madagaskarsicherheit/207960",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt stuft das Risiko als mittel ein. Die CDC melden seltene Übertragungen und empfehlen in der Stadt Mückenschutz ohne medikamentöse Prophylaxe. Ausflüge und Übernachtungen im Umland prüfen."
+    },
+    {
+      "id": "MG-OTHER",
+      "country": "MG",
+      "status": "supported",
+      "scope": "Übrige Landesteile einschließlich Küste und Inseln",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/madagaskarsicherheit/207960",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Beide Quellen sprechen außerhalb der Hauptstadt für medikamentöse Malariavorsorge zusätzlich zum Mückenschutz.",
+      "riskLevel": "high",
+      "preventionType": "chemoprophylaxis_consider"
     }
   ]
 }
