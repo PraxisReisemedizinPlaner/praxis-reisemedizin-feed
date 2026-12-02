@@ -18,7 +18,7 @@ class SixthCountryBatchTests(unittest.TestCase):
     def test_approved_batch_and_review_preview(self):
         out=build_public(self.c,date(2026,12,2))
         self.assertEqual(out["coverageCount"],250)
-        self.assertEqual(out["approvedCount"],246)
+        self.assertEqual(out["approvedCount"],250)
         for code in CODES:
             self.assertIn(code,out["countries"])
             self.assertEqual(self.c["countries"][code]["medicalReview"]["reviewedAt"],"2026-11-18")
@@ -151,10 +151,11 @@ class SixthCountryBatchTests(unittest.TestCase):
         for code in ("AQ", "GS", "TF", "HM"):
             self.assertIn("<article id='" + code + "'>", released_preview)
             self.assertIn(code, out["countries"])
-        next_preview = render(self.c)
+        final_preview = render(self.c)
+        self.assertEqual(final_preview.count("class='badge'>Freigegeben"), 4)
         for code in ("DE", "BV", "IO", "UM"):
-            self.assertIn("<article id='" + code + "'>", next_preview)
-            self.assertNotIn(code, out["countries"])
+            self.assertIn("<article id='" + code + "'>", final_preview)
+            self.assertIn(code, out["countries"])
         self.assertTrue(self.c["countries"]["KM"]["routeAssessment"]["regionalSelectionRequired"])
         bhutan_south = next(row for row in self.s["regions"] if row["id"] == "BT-SOUTH")
         self.assertEqual(bhutan_south["status"], "source_conflict")
@@ -195,7 +196,7 @@ class SixthCountryBatchTests(unittest.TestCase):
         for code in CODES:self.assertIn(self.c["countries"][code]["name"],html)
         self.assertIn("2026-11-18",html)
     def test_release_keeps_seasonal_conflicts_unclassified(self):
-        self.assertEqual(build_public(self.c,date(2026,12,2))["approvedCount"],246)
+        self.assertEqual(build_public(self.c,date(2026,12,2))["approvedCount"],250)
         rows={r["id"]:r for r in build_public_regions(self.g,self.c,self.s,date(2026,11,21))["regions"]}
         for rid in ("NA-ETOSHA","NA-KUNENE","BW-OKAVANGO","BW-GABORONE"):
             self.assertEqual(rows[rid]["clinicalStatus"],"source_conflict")
