@@ -308,7 +308,7 @@ def smoke(browser,device,stripped=False):
         access_print = access_print_window.value
         for profile in access_profiles:
             for note in profile["vaccinations"]["entryRequirements"]:
-                assert access_print.get_by_text(note, exact=False).is_visible(), profile["name"]
+                access_print.get_by_text(note, exact=False).wait_for(state="visible", timeout=5000)
         access_print.close()
         print("Polar access requirements visible in all four result cards and print output.")
     assert not errors, "Runtime JS errors: "+"; ".join(errors)
