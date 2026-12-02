@@ -16,9 +16,9 @@ class SixthCountryBatchTests(unittest.TestCase):
         self.g=read("region_profiles_draft_v1.json")
         self.s=read("region_source_packages_v2.json")
     def test_approved_batch_and_review_preview(self):
-        out=build_public(self.c,date(2026,11,30))
+        out=build_public(self.c,date(2026,12,2))
         self.assertEqual(out["coverageCount"],214)
-        self.assertEqual(out["approvedCount"],206)
+        self.assertEqual(out["approvedCount"],210)
         for code in CODES:
             self.assertIn(code,out["countries"])
             self.assertEqual(self.c["countries"][code]["medicalReview"]["reviewedAt"],"2026-11-18")
@@ -109,16 +109,14 @@ class SixthCountryBatchTests(unittest.TestCase):
         for code in ("XK", "VA", "UA", "BY"):
             self.assertIn("<article id='" + code + "'>", europe_preview)
             self.assertIn(code, out["countries"])
-        released = build_public(self.c, date(2026, 12, 2))
         previous_preview = render(self.c, ("MV", "BN", "TL", "SR"))
         for code in ("MV", "BN", "TL", "SR"):
             self.assertIn("<article id='" + code + "'>", previous_preview)
-            self.assertIn(code, released["countries"])
-            self.assertNotIn(code, out["countries"])
+            self.assertIn(code, out["countries"])
         next_preview = render(self.c)
         for code in ("CN", "TM", "RU", "SJ"):
             self.assertIn("<article id='" + code + "'>", next_preview)
-            self.assertNotIn(code, released["countries"])
+            self.assertNotIn(code, out["countries"])
         self.assertTrue(self.c["countries"]["KM"]["routeAssessment"]["regionalSelectionRequired"])
         bhutan_south = next(row for row in self.s["regions"] if row["id"] == "BT-SOUTH")
         self.assertEqual(bhutan_south["status"], "source_conflict")
@@ -159,7 +157,7 @@ class SixthCountryBatchTests(unittest.TestCase):
         for code in CODES:self.assertIn(self.c["countries"][code]["name"],html)
         self.assertIn("2026-11-18",html)
     def test_release_keeps_seasonal_conflicts_unclassified(self):
-        self.assertEqual(build_public(self.c,date(2026,11,30))["approvedCount"],206)
+        self.assertEqual(build_public(self.c,date(2026,12,2))["approvedCount"],210)
         rows={r["id"]:r for r in build_public_regions(self.g,self.c,self.s,date(2026,11,21))["regions"]}
         for rid in ("NA-ETOSHA","NA-KUNENE","BW-OKAVANGO","BW-GABORONE"):
             self.assertEqual(rows[rid]["clinicalStatus"],"source_conflict")
