@@ -4862,6 +4862,110 @@
       ],
       "reuseRightsChecked": true,
       "summary": "Auswärtiges Amt und DTG stufen die Insel ganzjährig als mittleres Risiko ein. Die CDC empfehlen für die Komoren landesweit medikamentöse Prophylaxe. Aufenthaltsdauer und Zugang zu Diagnostik individuell bewerten."
+    },
+    {
+      "id": "CV-SANTIAGO",
+      "country": "CV",
+      "status": "supported",
+      "scope": "Santiago einschließlich Praia",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/caboverdesicherheit-208824",
+        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+        "https://www.who.int/news/item/12-01-2024-who-certifies-cabo-verde-as-malaria-free--marking-a-historic-milestone-in-the-fight-against-malaria"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Auf Santiago wurden einzelne lokale Fälle gemeldet. Bei geringem Risiko ist Mückenschutz die empfohlene Maßnahme.",
+      "riskLevel": "low",
+      "preventionType": "exposure_only"
+    },
+    {
+      "id": "CV-OTHER-ISLANDS",
+      "country": "CV",
+      "status": "supported",
+      "scope": "Übrige Inseln einschließlich Sal, Boa Vista und São Vicente",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/caboverdesicherheit-208824",
+        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+        "https://www.who.int/news/item/12-01-2024-who-certifies-cabo-verde-as-malaria-free--marking-a-historic-milestone-in-the-fight-against-malaria"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Auf den übrigen Inseln besteht nach Auswärtigem Amt kein Malariarisiko. Mückenschutz wegen anderer Infektionen beachten.",
+      "riskLevel": "none",
+      "preventionType": "none"
+    },
+    {
+      "id": "IQ-NORTHEAST-LOW",
+      "country": "IQ",
+      "status": "supported",
+      "scope": "Nordosten unter 1.500 m",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/irak-node/iraksicherheit-202738",
+        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "In niedrigen Lagen im Nordosten ist von Mai bis November ein geringes Risiko möglich. Konsequenter Mückenschutz. Die epidemiologische Datenlage ist begrenzt.",
+      "riskLevel": "low",
+      "preventionType": "exposure_only"
+    },
+    {
+      "id": "IQ-OTHER",
+      "country": "IQ",
+      "status": "route_required",
+      "scope": "Übrige Reiseziele oder Höhenlage unklar",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/irak-node/iraksicherheit-202738",
+        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Bei unklarer Route oder Höhenlage die Übernachtungsorte, Höhe und Saison prüfen. Die Quellen beschreiben ein saisonales Risiko im tiefer gelegenen Nordosten."
+    },
+    {
+      "id": "KP-SOUTH",
+      "country": "KP",
+      "status": "supported",
+      "scope": "Südliche Landeshälfte",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/koreademokratischevolksrepubliksicherheit-216104",
+        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+        "https://travelhealthpro.org.uk/country/119/north-korea",
+        "https://www.auswaertiges-amt.de/de/service/laender/koreademokratischevolksrepublik-node/koreavolksrepublik-216108"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "In der südlichen Landeshälfte ist saisonal eine geringe Übertragung möglich. Die DTG empfiehlt Mückenschutz.",
+      "riskLevel": "low",
+      "preventionType": "exposure_only"
+    },
+    {
+      "id": "KP-OTHER",
+      "country": "KP",
+      "status": "route_required",
+      "scope": "Übrige Reiseziele oder Route unklar",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/koreademokratischevolksrepubliksicherheit-216104",
+        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+        "https://travelhealthpro.org.uk/country/119/north-korea",
+        "https://www.auswaertiges-amt.de/de/service/laender/koreademokratischevolksrepublik-node/koreavolksrepublik-216108"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Die Quellen benennen vor allem den Süden. Route und Reisezeit bei unklarer Zuordnung individuell prüfen."
     }
   ]
 }
