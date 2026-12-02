@@ -5690,6 +5690,130 @@
       ],
       "reuseRightsChecked": true,
       "summary": "Die Bewertung des Auswärtigen Amts hängt von der konkreten Region und Jahreszeit ab. Die CDC empfehlen medikamentöse Vorsorge landesweit. Route bis zur Diagnostik ärztlich berücksichtigen."
+    },
+    {
+      "id": "MM-HIGH",
+      "country": "MM",
+      "status": "supported",
+      "scope": "Ausgewiesene Hochrisikogebiete in Teilen des Nordens, in Grenzräumen und südlich von Pathein",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/myanmarsicherheit-212100",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/burma"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt beschreibt ein hohes Risiko in Teilen der genannten Gebiete. Beide Quellen sprechen dort für eine Prüfung medikamentöser Prophylaxe. Für die Zuordnung genaue Reiseorte angeben.",
+      "riskLevel": "high",
+      "preventionType": "chemoprophylaxis_consider"
+    },
+    {
+      "id": "MM-YANGON",
+      "country": "MM",
+      "status": "source_conflict",
+      "scope": "Rangun (Yangon) und weitere Städte außerhalb ausgewiesener Hochrisikogebiete",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/myanmarsicherheit-212100",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/burma"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt bewertet die übrigen Landesteile als mittleres Risiko mit erhöhter Unsicherheit. Die CDC schließen Stadtaufenthalte in ihre landesweite Prophylaxeempfehlung ein."
+    },
+    {
+      "id": "MM-OTHER",
+      "country": "MM",
+      "status": "source_conflict",
+      "scope": "Weitere Landesteile oder unklare Route",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/myanmarsicherheit-212100",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/burma"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Exakte Reiseorte, insbesondere Grenzabschnitte, und Zugang zur Diagnostik klären. Die Quellen unterscheiden sich darin, wie sie außerhalb der Hochrisikogebiete zur medikamentösen Vorsorge raten."
+    },
+    {
+      "id": "PG-LOWLAND",
+      "country": "PG",
+      "status": "supported",
+      "scope": "Lagen unter 2.000 m einschließlich Port Moresby",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/papuaneuguineasicherheit-220698",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/papua-new-guinea/"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Beide Quellen sprechen in den tieferen Lagen für eine Prüfung medikamentöser Prophylaxe zusätzlich zum Mückenschutz.",
+      "riskLevel": "high",
+      "preventionType": "chemoprophylaxis_consider"
+    },
+    {
+      "id": "PG-HIGHLAND",
+      "country": "PG",
+      "status": "source_conflict",
+      "scope": "Ausschließlich Hochland ab etwa 2.000 m",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/papuaneuguineasicherheit-220698",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/papua-new-guinea/"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt beschreibt landesweit hohes Risiko. Die CDC führen Gebiete unter 2.000 m als Übertragungsgebiete. Höhe der Übernachtungen und Tieflandabschnitte individuell klären."
+    },
+    {
+      "id": "VU-SANTO",
+      "country": "VU",
+      "status": "source_conflict",
+      "scope": "Espiritu Santo, Epi und Malekula",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/vanuatusicherheit-220498",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/vanuatu"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt stuft die drei Inseln als mittleres Risiko ein. Die CDC empfehlen landesweit eine medikamentöse Vorsorge. Zugang zur Diagnostik und Aufenthaltsart individuell berücksichtigen."
+    },
+    {
+      "id": "VU-BANKS-TORRES",
+      "country": "VU",
+      "status": "source_conflict",
+      "scope": "Ausgewiesene Inseln der Banks- und Torres-Gruppen",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/vanuatusicherheit-220498",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/vanuatu"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt beschreibt für die genannten Inseln mittleres Risiko. Die CDC empfehlen medikamentöse Vorsorge landesweit. Weitere Inselstopps genau prüfen."
+    },
+    {
+      "id": "VU-EFATE",
+      "country": "VU",
+      "status": "source_conflict",
+      "scope": "Efate mit Port Vila und weitere Inseln mit geringerem Risiko laut Auswärtigem Amt",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/vanuatusicherheit-220498",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/vanuatu"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt stuft diese Ziele als geringes Risiko ein. Die CDC geben für Vanuatu eine landesweite Prophylaxeempfehlung. Die tatsächliche Inselroute ärztlich bewerten."
     }
   ]
 }

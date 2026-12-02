@@ -9943,6 +9943,221 @@
         "clinicalRecommendation": null
       },
       "publicationAllowed": false
+    },
+    {
+      "country": "MM",
+      "id": "MM-HIGH",
+      "name": "Ausgewiesene Hochrisikogebiete in Teilen des Nordens, in Grenzräumen und südlich von Pathein",
+      "aliases": [],
+      "kind": "region",
+      "geographicalEntry": "candidate",
+      "clinicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "sourceUrls": [],
+        "reuseRightsChecked": false
+      },
+      "malariaAssessment": {
+        "riskLevel": null,
+        "preventionType": null,
+        "medicationName": null,
+        "clinicalRecommendation": null
+      },
+      "publicationAllowed": false
+    },
+    {
+      "country": "MM",
+      "id": "MM-YANGON",
+      "name": "Rangun (Yangon) und weitere Städte außerhalb ausgewiesener Hochrisikogebiete",
+      "aliases": [
+        "Yangon",
+        "Rangun",
+        "Rangoon"
+      ],
+      "kind": "region",
+      "geographicalEntry": "candidate",
+      "clinicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "sourceUrls": [],
+        "reuseRightsChecked": false
+      },
+      "malariaAssessment": {
+        "riskLevel": null,
+        "preventionType": null,
+        "medicationName": null,
+        "clinicalRecommendation": null
+      },
+      "publicationAllowed": false
+    },
+    {
+      "country": "MM",
+      "id": "MM-OTHER",
+      "name": "Weitere Landesteile oder unklare Route",
+      "aliases": [],
+      "kind": "region",
+      "geographicalEntry": "candidate",
+      "clinicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "sourceUrls": [],
+        "reuseRightsChecked": false
+      },
+      "malariaAssessment": {
+        "riskLevel": null,
+        "preventionType": null,
+        "medicationName": null,
+        "clinicalRecommendation": null
+      },
+      "publicationAllowed": false
+    },
+    {
+      "country": "PG",
+      "id": "PG-LOWLAND",
+      "name": "Lagen unter 2.000 m einschließlich Port Moresby",
+      "aliases": [
+        "Port Moresby",
+        "Tiefland"
+      ],
+      "kind": "region",
+      "geographicalEntry": "candidate",
+      "clinicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "sourceUrls": [],
+        "reuseRightsChecked": false
+      },
+      "malariaAssessment": {
+        "riskLevel": null,
+        "preventionType": null,
+        "medicationName": null,
+        "clinicalRecommendation": null
+      },
+      "publicationAllowed": false
+    },
+    {
+      "country": "PG",
+      "id": "PG-HIGHLAND",
+      "name": "Ausschließlich Hochland ab etwa 2.000 m",
+      "aliases": [
+        "Hochland",
+        "Highlands"
+      ],
+      "kind": "region",
+      "geographicalEntry": "candidate",
+      "clinicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "sourceUrls": [],
+        "reuseRightsChecked": false
+      },
+      "malariaAssessment": {
+        "riskLevel": null,
+        "preventionType": null,
+        "medicationName": null,
+        "clinicalRecommendation": null
+      },
+      "publicationAllowed": false
+    },
+    {
+      "country": "VU",
+      "id": "VU-SANTO",
+      "name": "Espiritu Santo, Epi und Malekula",
+      "aliases": [
+        "Espiritu Santo",
+        "Espíritu Santo",
+        "Santo",
+        "Epi",
+        "Malekula"
+      ],
+      "kind": "region",
+      "geographicalEntry": "candidate",
+      "clinicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "sourceUrls": [],
+        "reuseRightsChecked": false
+      },
+      "malariaAssessment": {
+        "riskLevel": null,
+        "preventionType": null,
+        "medicationName": null,
+        "clinicalRecommendation": null
+      },
+      "publicationAllowed": false
+    },
+    {
+      "country": "VU",
+      "id": "VU-BANKS-TORRES",
+      "name": "Ausgewiesene Inseln der Banks- und Torres-Gruppen",
+      "aliases": [
+        "Gaua",
+        "Torres",
+        "Ureparapara",
+        "Mota Lava",
+        "Vanua Lava"
+      ],
+      "kind": "region",
+      "geographicalEntry": "candidate",
+      "clinicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "sourceUrls": [],
+        "reuseRightsChecked": false
+      },
+      "malariaAssessment": {
+        "riskLevel": null,
+        "preventionType": null,
+        "medicationName": null,
+        "clinicalRecommendation": null
+      },
+      "publicationAllowed": false
+    },
+    {
+      "country": "VU",
+      "id": "VU-EFATE",
+      "name": "Efate mit Port Vila und weitere Inseln mit geringerem Risiko laut Auswärtigem Amt",
+      "aliases": [
+        "Efate",
+        "Port Vila",
+        "Port-Vila",
+        "Tanna",
+        "Pentecost",
+        "Ambrym",
+        "Ambae",
+        "Aneityum"
+      ],
+      "kind": "region",
+      "geographicalEntry": "candidate",
+      "clinicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "sourceUrls": [],
+        "reuseRightsChecked": false
+      },
+      "malariaAssessment": {
+        "riskLevel": null,
+        "preventionType": null,
+        "medicationName": null,
+        "clinicalRecommendation": null
+      },
+      "publicationAllowed": false
     }
   ]
 }
