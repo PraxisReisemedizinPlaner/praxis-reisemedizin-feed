@@ -288,13 +288,15 @@ def smoke(browser,device,stripped=False):
     assert route_warning.inner_text() == ""
     if device == "desktop" and not stripped:
         page.locator("#rm-reset").click()
-        access_profiles = [countries["countries"][code] for code in ("AQ", "GS", "TF", "HM")]
-        for profile in access_profiles:
-            selected_country(page, profile["name"])
+        access_labels = ["Antarktis","Französische Süd- und Antarktisgebiete","Heard und McDonaldinseln","Südgeorgien und die Südlichen Sandwichinseln"]
+        access_codes = ["AQ","TF","HM","GS"]
+        access_profiles = [countries["countries"][code] for code in access_codes]
+        for label in access_labels:
+            selected_country(page, label)
         page.locator("#rm-check").click()
-        for profile in access_profiles:
+        for label, profile in zip(access_labels, access_profiles, strict=True):
             card = page.locator(".rm-result").filter(
-                has=page.get_by_role("heading", name=profile["name"], exact=True)
+                has=page.get_by_role("heading", name=label, exact=True)
             )
             entry_box = card.locator(".rm-entry-note")
             assert entry_box.is_visible(), profile["name"]
