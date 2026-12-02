@@ -3,7 +3,7 @@
   "dataset": "praxis-dr-muenster-reisecheck-country-profiles",
   "edition": "v16-development-2026-11-11",
   "mode": "DRAFT_ONLY_NOT_CONNECTED_TO_LIVE_WEBSITE",
-  "countryCount": 230,
+  "countryCount": 234,
   "policy": {
     "approvedProfilesOnly": true,
     "legacySuggestionsMustNeverBePublished": true,
@@ -41250,11 +41250,42 @@
     "ET": {
       "name": "Äthiopien",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/aethiopien-node/aethiopiensicherheit-209504",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ethiopia",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://addis-abeba.diplo.de/et-de",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -41262,7 +41293,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Hepatitis A",
           "Polio"
@@ -41284,7 +41315,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "regional",
         "preventionType": "regional_assessment_required",
         "regions": [
@@ -41318,7 +41349,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Botschaft Addis Abeba",
@@ -41333,7 +41364,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-12-02",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/service/laender/aethiopien-node/aethiopiensicherheit-209504",
         "evidenceLinks": [
@@ -41380,7 +41411,7 @@
           "Teilreisewarnung und aktuelle regionale Reisehinweise des Auswärtigen Amtes beachten."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "regionalReview": [
           "Tiefland und Lagen unter 2.500 m außerhalb von Addis Abeba: Auswärtiges Amt und CDC sprechen in diesen Höhenlagen für eine medikamentöse Malariavorsorge zusätzlich zum Mückenschutz. Lalibela zählt nach Auswärtigem Amt zum Hochrisikogebiet.",
           "Addis Abeba: Das Auswärtige Amt nennt für Addis Abeba ein geringes Risiko. Die CDC führen ihre Empfehlung für Lagen unter 2.500 m ohne gesonderte Ausnahme für Addis Abeba. Die tatsächliche Route ärztlich beurteilen.",
@@ -41392,7 +41423,7 @@
           "checkedAt": "2026-12-02"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-12-02",
         "regionalSelectionRequired": true,
@@ -41422,11 +41453,42 @@
     "ER": {
       "name": "Eritrea",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/eritreasicherheit-226176",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Eritrea",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://asmara.diplo.de/er-de",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -41434,7 +41496,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Hepatitis A"
         ],
@@ -41454,7 +41516,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "regional",
         "preventionType": "regional_assessment_required",
         "regions": [
@@ -41488,7 +41550,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Botschaft Asmara",
@@ -41503,7 +41565,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-12-02",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/eritreasicherheit-226176",
         "evidenceLinks": [
@@ -41550,7 +41612,7 @@
           "Aktuelle regionale Reisehinweise des Auswärtigen Amtes beachten."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "regionalReview": [
           "Lagen unter 2.000 m außerhalb Asmaras: Auswärtiges Amt und CDC sehen hier eine Indikation zur Prüfung medikamentöser Malariavorsorge zusätzlich zum Mückenschutz.",
           "Höhenlagen von 2.000 bis 2.200 m außerhalb Asmaras: Unterschiedliche Höhengrenzen in den Quellen. Übernachtungsorte und Fahrtstrecke ärztlich prüfen.",
@@ -41562,7 +41624,7 @@
           "checkedAt": "2026-12-02"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-12-02",
         "regionalSelectionRequired": true,
@@ -41590,11 +41652,42 @@
     "SD": {
       "name": "Sudan",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/sudan-node/sudansicherheit/203266",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/sudan",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://khartum.diplo.de/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -41602,7 +41695,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Hepatitis A",
           "Polio"
@@ -41625,7 +41718,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "regional",
         "preventionType": "regional_assessment_required",
         "regions": [
@@ -41659,7 +41752,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Botschaft Khartum (geschlossen)",
@@ -41674,7 +41767,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-12-02",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/service/laender/sudan-node/sudansicherheit/203266",
         "evidenceLinks": [
@@ -41721,7 +41814,7 @@
           "Sudan und Südsudan haben getrennte Profile und Einreisebedingungen."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "regionalReview": [
           "Südliche Landesteile und Khartum: Die Quellen sprechen hier für eine medikamentöse Malariavorsorge zusätzlich zum Mückenschutz. Die Gelbfieberimpfindikation für Khartum ist gesondert zu beurteilen.",
           "Port Sudan und Rotes Meer: Die Quellen unterscheiden sich darin, wie sie das Risiko nach Jahreszeit und Reiseroute aufschlüsseln. Die CDC empfehlen für Sudan medikamentöse Vorsorge.",
@@ -41733,7 +41826,7 @@
           "checkedAt": "2026-12-02"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-12-02",
         "regionalSelectionRequired": true,
@@ -41763,11 +41856,42 @@
     "TD": {
       "name": "Tschad",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/tschadsicherheit-225774",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/chad/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://ndjamena.diplo.de/td-de",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -41775,7 +41899,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Hepatitis A",
           "Polio"
@@ -41797,7 +41921,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "regional",
         "preventionType": "regional_assessment_required",
         "regions": [
@@ -41831,7 +41955,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Botschaft N’Djamena",
@@ -41846,7 +41970,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-12-02",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/tschadsicherheit-225774",
         "evidenceLinks": [
@@ -41894,7 +42018,7 @@
           "Aktuelle Teilreisewarnung und Hinweise des Auswärtigen Amtes berücksichtigen."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "regionalReview": [
           "Südliche Landesteile einschließlich N’Djamena: Auswärtiges Amt und CDC sprechen hier für eine medikamentöse Malariavorsorge zusätzlich zum Mückenschutz.",
           "Übergangszone zwischen Sahara und Süden: Nach Auswärtigem Amt ändert sich die Risikostufe mit der Jahreszeit. Die CDC empfehlen medikamentöse Vorsorge landesweit. Reisezeit und Route ärztlich einordnen.",
@@ -41906,7 +42030,7 @@
           "checkedAt": "2026-12-02"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-12-02",
         "regionalSelectionRequired": true,
@@ -41929,6 +42053,702 @@
         ],
         "otherRegionalFactors": [
           "Die STIKO empfiehlt den Gelbfieberschutz für die ausgewiesenen südlichen Risikogebiete einschließlich N’Djamena. Bei einer Reise ausschließlich in die nördliche Sahara ist die Schutzimpfung nach STIKO nicht angezeigt. Eine Einreisevorgabe kann trotzdem greifen."
+        ]
+      }
+    },
+    "ML": {
+      "name": "Mali",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [
+          "Hepatitis A",
+          "Polio"
+        ],
+        "riskBased": [
+          "Chikungunya",
+          "Dengue",
+          "Hepatitis B",
+          "Meningokokken ACWY",
+          "Tollwut",
+          "Typhus"
+        ],
+        "entryRequirements": [
+          "Das Auswärtige Amt warnt vor Reisen nach Mali.",
+          "Ab neun Monaten ist bei Einreise aus jedem Land, auch aus Deutschland, ein Gelbfieber-Impfnachweis vorgeschrieben."
+        ],
+        "routeDependent": [
+          "Medizinisch empfiehlt die STIKO die Gelbfieberimpfung für den Süden außerhalb der Sahara. Bei einer reinen Reise in die nördliche Sahara besteht laut STIKO keine Schutzimpfindikation. Die Nachweispflicht gilt weiterhin.",
+          "Bei Aufenthalten über vier Wochen Polio-Impfung und Dokumentation im internationalen Impfausweis prüfen. Die WHO nennt ein Zeitfenster von vier Wochen bis zwölf Monaten vor Ausreise."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "regional",
+        "preventionType": "regional_assessment_required",
+        "regions": [
+          "Süden und Niger-Flussregion einschließlich Bamako, Mopti und Timbuktu: Das Auswärtige Amt beschreibt ein ganzjährig hohes Risiko. Beide Quellen sprechen für eine medikamentöse Prophylaxe zusätzlich zum Mückenschutz.",
+          "Übergangszone zwischen Sahara und Süden: Das Auswärtige Amt stuft das Risiko von Juli bis Januar höher ein als von Februar bis Juni. Die CDC empfehlen ganzjährig medikamentöse Vorsorge. Genaue Route und Reisemonat ärztlich prüfen.",
+          "Ausschließlich Sahara: Das Auswärtige Amt nennt ein mittleres Risiko. Die CDC beziehen die Sahara in ihre landesweite Prophylaxeempfehlung ein. Zugang zu medizinischer Versorgung und Reiseroute berücksichtigen."
+        ],
+        "medicationName": null,
+        "clinicalRecommendation": "Der Süden und die genannten Städte am Niger haben ein hohes ganzjähriges Malariarisiko. Für die übrigen Gebiete Jahreszeit und Erreichbarkeit von Diagnostik berücksichtigen.",
+        "sourceLinks": [
+          {
+            "label": "STIKO-DTG-Ländertabelle",
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "use": "external_link_only"
+          },
+          {
+            "label": "Auswärtiges Amt",
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/mali-node/malisicherheit-208258",
+            "use": "external_link_only"
+          },
+          {
+            "label": "DTG · Länderinformationen",
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "use": "external_link_only"
+          },
+          {
+            "label": "CDC",
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mali",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Deutsche Botschaft Bamako",
+            "address": "Badalabougou Est, Avenue de l’OUA, Rue 14, Porte 330, Bamako",
+            "phone": "+223 20 70 07 70",
+            "emergency": "+223 66 75 94 25 / +223 75 99 53 15",
+            "scope": "Bereitschaft außerhalb der Dienstzeiten für dringende Notfälle deutscher Staatsangehöriger. Zeiten auf der Kontaktseite.",
+            "url": "https://bamako.diplo.de/ml-de/ueber-uns/akklf-uebersicht-botschaft-1505614"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.auswaertiges-amt.de/de/service/laender/mali-node/malisicherheit-208258",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/service/laender/mali-node/malisicherheit-208258",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mali",
+          "https://bamako.diplo.de/ml-de/ueber-uns/akklf-uebersicht-botschaft-1505614"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/mali-node/malisicherheit-208258",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mali",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://bamako.diplo.de/ml-de/ueber-uns/akklf-uebersicht-botschaft-1505614",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Das Auswärtige Amt staffelt das Malariarisiko nach Region und Saison. Die CDC empfehlen für das gesamte Land eine medikamentöse Vorsorge."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "regionalReview": [
+          "Süden und Niger-Flussregion einschließlich Bamako, Mopti und Timbuktu: Das Auswärtige Amt beschreibt ein ganzjährig hohes Risiko. Beide Quellen sprechen für eine medikamentöse Prophylaxe zusätzlich zum Mückenschutz.",
+          "Übergangszone zwischen Sahara und Süden: Das Auswärtige Amt stuft das Risiko von Juli bis Januar höher ein als von Februar bis Juni. Die CDC empfehlen ganzjährig medikamentöse Vorsorge. Genaue Route und Reisemonat ärztlich prüfen.",
+          "Ausschließlich Sahara: Das Auswärtige Amt nennt ein mittleres Risiko. Die CDC beziehen die Sahara in ihre landesweite Prophylaxeempfehlung ein. Zugang zu medizinischer Versorgung und Reiseroute berücksichtigen."
+        ],
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": true,
+        "topics": [
+          "malaria",
+          "yellow_fever",
+          "other"
+        ],
+        "regionIds": [
+          "ML-SOUTH",
+          "ML-BELT",
+          "ML-SAHARA"
+        ],
+        "reason": "Die Malaria- und Gelbfieberbewertung hängt von den besuchten Regionen und der Route ab.",
+        "sourceUrls": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/service/laender/mali-node/malisicherheit-208258",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mali"
+        ],
+        "otherRegionalFactors": [
+          "Medizinisch empfiehlt die STIKO die Gelbfieberimpfung für den Süden außerhalb der Sahara. Bei einer reinen Reise in die nördliche Sahara besteht laut STIKO keine Schutzimpfindikation. Die Nachweispflicht gilt weiterhin.",
+          "Bei Aufenthalten über vier Wochen Polio-Impfung und Dokumentation im internationalen Impfausweis prüfen. Die WHO nennt ein Zeitfenster von vier Wochen bis zwölf Monaten vor Ausreise."
+        ]
+      }
+    },
+    "MR": {
+      "name": "Mauretanien",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [
+          "Hepatitis A"
+        ],
+        "riskBased": [
+          "Chikungunya",
+          "Dengue",
+          "Hepatitis B",
+          "Meningokokken ACWY",
+          "Tollwut",
+          "Typhus"
+        ],
+        "entryRequirements": [
+          "Laut Auswärtigem Amt ist bei direkter Einreise aus Deutschland kein Impfnachweis erforderlich. Bei Einreise aus einem Gelbfiebergebiet ist ab einem Jahr ein Gelbfiebernachweis vorgeschrieben."
+        ],
+        "routeDependent": [
+          "Die STIKO empfiehlt Gelbfieberschutz in den ausgewiesenen südlichen Regionen einschließlich Nouakchott. Bei ausschließlicher Reise in die nördlichen Sahararegionen ist diese Schutzimpfung laut STIKO nicht angezeigt. Die Herkunft der Reise separat prüfen.",
+          "Die STIKO empfiehlt, fehlenden oder unvollständigen Polioimpfschutz zu ergänzen. Das Auswärtige Amt empfiehlt zusätzlich eine Auffrischung, wenn die letzte Dosis mehr als zehn Jahre zurückliegt."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "regional",
+        "preventionType": "regional_assessment_required",
+        "regions": [
+          "Tropischer Süden: Beide Quellen sprechen in den tropischen südlichen Landesteilen für medikamentöse Vorsorge zusätzlich zum Mückenschutz.",
+          "Übergangszone mit Nouakchott, Tichit und Nema: Das Auswärtige Amt unterscheidet Juli bis Januar mit höherem und Februar bis Juni mit mittlerem Risiko. Die CDC empfehlen für diese Gebiete medikamentöse Vorsorge. Reisemonat und genaue Route berücksichtigen.",
+          "Nouadhibou, Dakhlet Nouadhibou und Tiris Zemmour: Die CDC nennen diese beiden Regionen ohne Übertragung. Das Auswärtige Amt sieht in der Sahara sowie in Nouadhibou ein mittleres Risiko. Eine automatische Einstufung wäre für diese Route nicht verlässlich.",
+          "Adrar und übrige Sahara: Das Auswärtige Amt nennt für die reine Sahararoute und große Teile von Adrar ein mittleres Risiko. Die CDC führen Adrar nicht als Ausnahme von ihrer Prophylaxeempfehlung. Übernachtungsorte ärztlich prüfen."
+        ],
+        "medicationName": null,
+        "clinicalRecommendation": "Im tropischen Süden besteht ganzjährig hohes Risiko. In und um Nouakchott ist der Reisemonat wichtig. Im Nordwesten unterscheiden sich die Bewertungen der Quellen.",
+        "sourceLinks": [
+          {
+            "label": "STIKO-DTG-Ländertabelle",
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "use": "external_link_only"
+          },
+          {
+            "label": "Auswärtiges Amt",
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/mauretaniensicherheit-219190",
+            "use": "external_link_only"
+          },
+          {
+            "label": "DTG · Länderinformationen",
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "use": "external_link_only"
+          },
+          {
+            "label": "CDC",
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/vfr/mauritania",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Deutsche Botschaft Nouakchott",
+            "address": "Avenue Mamadou Lemine Konaté, Tevragh Zeina, Nouakchott",
+            "phone": "+222 45 25 17 29",
+            "emergency": "+222 46 48 00 81",
+            "scope": "Bereitschaft für dringende Notfälle außerhalb der Öffnungszeiten.",
+            "url": "https://nouakchott.diplo.de/mr-de/botschaft/1213950-1213950"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/mauretaniensicherheit-219190",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/mauretaniensicherheit-219190",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/vfr/mauritania",
+          "https://nouakchott.diplo.de/mr-de/botschaft/1213950-1213950"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/mauretaniensicherheit-219190",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/vfr/mauritania",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://nouakchott.diplo.de/mr-de/botschaft/1213950-1213950",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Nouadhibou und Tiris Zemmour wegen abweichender Angaben der CDC und des Auswärtigen Amts individuell bewerten.",
+          "Teilreisewarnung des Auswärtigen Amts für die konkrete Route prüfen."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "regionalReview": [
+          "Tropischer Süden: Beide Quellen sprechen in den tropischen südlichen Landesteilen für medikamentöse Vorsorge zusätzlich zum Mückenschutz.",
+          "Übergangszone mit Nouakchott, Tichit und Nema: Das Auswärtige Amt unterscheidet Juli bis Januar mit höherem und Februar bis Juni mit mittlerem Risiko. Die CDC empfehlen für diese Gebiete medikamentöse Vorsorge. Reisemonat und genaue Route berücksichtigen.",
+          "Nouadhibou, Dakhlet Nouadhibou und Tiris Zemmour: Die CDC nennen diese beiden Regionen ohne Übertragung. Das Auswärtige Amt sieht in der Sahara sowie in Nouadhibou ein mittleres Risiko. Eine automatische Einstufung wäre für diese Route nicht verlässlich.",
+          "Adrar und übrige Sahara: Das Auswärtige Amt nennt für die reine Sahararoute und große Teile von Adrar ein mittleres Risiko. Die CDC führen Adrar nicht als Ausnahme von ihrer Prophylaxeempfehlung. Übernachtungsorte ärztlich prüfen."
+        ],
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": true,
+        "topics": [
+          "malaria",
+          "yellow_fever",
+          "other"
+        ],
+        "regionIds": [
+          "MR-SOUTH",
+          "MR-BELT",
+          "MR-NORTHWEST",
+          "MR-ADRAR"
+        ],
+        "reason": "Die Malaria- und Gelbfieberbewertung hängt von den besuchten Regionen und der Route ab.",
+        "sourceUrls": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/mauretaniensicherheit-219190",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/vfr/mauritania"
+        ],
+        "otherRegionalFactors": [
+          "Die STIKO empfiehlt Gelbfieberschutz in den ausgewiesenen südlichen Regionen einschließlich Nouakchott. Bei ausschließlicher Reise in die nördlichen Sahararegionen ist diese Schutzimpfung laut STIKO nicht angezeigt. Die Herkunft der Reise separat prüfen.",
+          "Die STIKO empfiehlt, fehlenden oder unvollständigen Polioimpfschutz zu ergänzen. Das Auswärtige Amt empfiehlt zusätzlich eine Auffrischung, wenn die letzte Dosis mehr als zehn Jahre zurückliegt."
+        ]
+      }
+    },
+    "NE": {
+      "name": "Niger",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [
+          "Hepatitis A",
+          "Polio"
+        ],
+        "riskBased": [
+          "Chikungunya",
+          "Dengue",
+          "Hepatitis B",
+          "Meningokokken ACWY",
+          "Tollwut",
+          "Typhus"
+        ],
+        "entryRequirements": [
+          "Das Auswärtige Amt warnt vor Reisen nach Niger.",
+          "Ab neun Monaten ist bei Einreise aus jedem Land, auch aus Deutschland, ein Gelbfieber-Impfnachweis vorgeschrieben."
+        ],
+        "routeDependent": [
+          "Die STIKO empfiehlt die Gelbfieberimpfung als persönlichen Schutz für die südlichen Risikoregionen einschließlich Niamey. Bei Reisen, die auf die nördliche Sahara in der Region Agadez beschränkt bleiben, besteht laut STIKO keine Schutzimpfindikation. Die Einreisevorgabe gilt weiterhin.",
+          "Bei Aufenthalten über vier Wochen Polio-Impfung und internationalen Impfausweis prüfen. Die WHO nennt ein Zeitfenster von vier Wochen bis zwölf Monaten vor Ausreise."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "regional",
+        "preventionType": "regional_assessment_required",
+        "regions": [
+          "Südliches Drittel einschließlich Niamey und Tahoua: Beide Quellen sprechen für eine medikamentöse Prophylaxe zusätzlich zum Mückenschutz.",
+          "Übergangszone einschließlich Stadt Agadez: Im Übergangsgürtel einschließlich der Stadt Agadez stuft das Auswärtige Amt das Risiko von Juli bis Januar höher ein als von Februar bis Juni. Die CDC empfehlen landesweit medikamentöse Vorsorge.",
+          "Ausschließlich nördliche Sahara: Das Auswärtige Amt nennt ein mittleres Risiko in reinen Saharagebieten. Die CDC empfehlen landesweit medikamentöse Vorsorge. Ärztlich nach Reiseverlauf und Erreichbarkeit von Diagnostik bewerten."
+        ],
+        "medicationName": null,
+        "clinicalRecommendation": "Im südlichen Landesteil einschließlich Niamey ist das Risiko ganzjährig hoch. Für Agadez und die Sahara sind Reisemonat, genaue Route und Zugang zur Diagnostik zu prüfen.",
+        "sourceLinks": [
+          {
+            "label": "STIKO-DTG-Ländertabelle",
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "use": "external_link_only"
+          },
+          {
+            "label": "Auswärtiges Amt",
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/niger-node/nigersicherheit-226384",
+            "use": "external_link_only"
+          },
+          {
+            "label": "DTG · Länderinformationen",
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "use": "external_link_only"
+          },
+          {
+            "label": "CDC",
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Niger",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Deutsche Botschaft Ouagadougou – zuständig für konsularische Fragen zu Niger",
+            "address": "Rue 4-52, Quartier La Rotonde, Ouagadougou, Burkina Faso",
+            "phone": "+226 25 30 67 31 / 32",
+            "emergency": null,
+            "scope": "Das Personal der Deutschen Botschaft Niamey wurde vorübergehend verlegt. Zuständigkeit und Hilfe im Notfall vorab prüfen.",
+            "url": "https://ouagadougou.diplo.de/bf-de"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.auswaertiges-amt.de/de/service/laender/niger-node/nigersicherheit-226384",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/service/laender/niger-node/nigersicherheit-226384",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Niger",
+          "https://ouagadougou.diplo.de/bf-de",
+          "https://niamey.diplo.de/ne-de/1441926-1441926"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/niger-node/nigersicherheit-226384",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Niger",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://ouagadougou.diplo.de/bf-de",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://niamey.diplo.de/ne-de/1441926-1441926",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Die Deutsche Botschaft Niamey kann laut Auswärtigem Amt derzeit vor Ort keine konsularische Hilfe leisten. Konsularische Anfragen übernimmt die Deutsche Botschaft Ouagadougou.",
+          "Die Stadt Agadez und eine reine Sahararoute fallen nach Auswärtigem Amt in unterschiedliche Malariagebiete."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "regionalReview": [
+          "Südliches Drittel einschließlich Niamey und Tahoua: Beide Quellen sprechen für eine medikamentöse Prophylaxe zusätzlich zum Mückenschutz.",
+          "Übergangszone einschließlich Stadt Agadez: Im Übergangsgürtel einschließlich der Stadt Agadez stuft das Auswärtige Amt das Risiko von Juli bis Januar höher ein als von Februar bis Juni. Die CDC empfehlen landesweit medikamentöse Vorsorge.",
+          "Ausschließlich nördliche Sahara: Das Auswärtige Amt nennt ein mittleres Risiko in reinen Saharagebieten. Die CDC empfehlen landesweit medikamentöse Vorsorge. Ärztlich nach Reiseverlauf und Erreichbarkeit von Diagnostik bewerten."
+        ],
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": true,
+        "topics": [
+          "malaria",
+          "yellow_fever",
+          "other"
+        ],
+        "regionIds": [
+          "NE-SOUTH",
+          "NE-AGADEZ",
+          "NE-SAHARA"
+        ],
+        "reason": "Die Malaria- und Gelbfieberbewertung hängt von den besuchten Regionen und der Route ab.",
+        "sourceUrls": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/service/laender/niger-node/nigersicherheit-226384",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Niger"
+        ],
+        "otherRegionalFactors": [
+          "Die STIKO empfiehlt die Gelbfieberimpfung als persönlichen Schutz für die südlichen Risikoregionen einschließlich Niamey. Bei Reisen, die auf die nördliche Sahara in der Region Agadez beschränkt bleiben, besteht laut STIKO keine Schutzimpfindikation. Die Einreisevorgabe gilt weiterhin.",
+          "Bei Aufenthalten über vier Wochen Polio-Impfung und internationalen Impfausweis prüfen. Die WHO nennt ein Zeitfenster von vier Wochen bis zwölf Monaten vor Ausreise."
+        ]
+      }
+    },
+    "SN": {
+      "name": "Senegal",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [
+          "Gelbfieber",
+          "Hepatitis A"
+        ],
+        "riskBased": [
+          "Chikungunya",
+          "Dengue",
+          "Hepatitis B",
+          "Meningokokken ACWY",
+          "Tollwut",
+          "Typhus"
+        ],
+        "entryRequirements": [
+          "Laut Auswärtigem Amt ist bei direkter Einreise aus Deutschland kein Impfnachweis erforderlich. Bei Einreise aus einem Gelbfiebergebiet ist ab neun Monaten ein Nachweis erforderlich.",
+          "Die WHO-Angabe in der STIKO-Ländertabelle erfasst auch Flughafentransit in einem Gelbfiebergebiet ohne Mindestdauer. Bei Umstieg die konkrete Route vor Abreise prüfen."
+        ],
+        "routeDependent": [
+          "Die STIKO empfiehlt Gelbfieberschutz wegen landesweiten Risikos, sofern keine Kontraindikation besteht. Bei Polio fehlenden oder unvollständigen Impfschutz vervollständigen. Das Auswärtige Amt empfiehlt eine Auffrischung, wenn die letzte Dosis mehr als zehn Jahre zurückliegt."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "regional",
+        "preventionType": "regional_assessment_required",
+        "regions": [
+          "Südliche und östliche Landesteile einschließlich Casamance und Matam: Beide Quellen sprechen in diesen Hochrisikogebieten für medikamentöse Vorsorge zusätzlich zum Mückenschutz.",
+          "Dakar und Nordwestküste: Das Auswärtige Amt stuft die Region von Juli bis Januar höher ein als von Februar bis Juni. Die CDC empfehlen ganzjährig medikamentöse Vorsorge. Aufenthaltsorte und Reisezeit berücksichtigen.",
+          "Nördliches Binnenland außerhalb Matams: Die Bewertung des Auswärtigen Amts hängt von der konkreten Region und Jahreszeit ab. Die CDC empfehlen medikamentöse Vorsorge landesweit. Route bis zur Diagnostik ärztlich berücksichtigen."
+        ],
+        "medicationName": null,
+        "clinicalRecommendation": "Im Süden und Osten besteht ganzjährig hohes Malariarisiko. Für Dakar und den Nordwesten hängt die Risikoeinstufung des Auswärtigen Amts vom Reisemonat ab.",
+        "sourceLinks": [
+          {
+            "label": "STIKO-DTG-Ländertabelle",
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "use": "external_link_only"
+          },
+          {
+            "label": "Auswärtiges Amt",
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/senegal-node/senegalsicherheit-208190?isLocal=false&isPreview=false",
+            "use": "external_link_only"
+          },
+          {
+            "label": "DTG · Länderinformationen",
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "use": "external_link_only"
+          },
+          {
+            "label": "CDC",
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/senegal",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Deutsche Botschaft Dakar",
+            "address": "20, Avenue Pasteur, Dakar",
+            "phone": "+221 33 889 48 84",
+            "emergency": "+221 77 638 64 41",
+            "scope": "Bereitschaft für dringende Notfälle deutscher Staatsangehöriger außerhalb der Dienstzeiten.",
+            "url": "https://dakar.diplo.de/sn-en/botschaft/1802414-1802414"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.auswaertiges-amt.de/de/service/laender/senegal-node/senegalsicherheit-208190?isLocal=false&isPreview=false",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/service/laender/senegal-node/senegalsicherheit-208190?isLocal=false&isPreview=false",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/senegal",
+          "https://dakar.diplo.de/sn-en/botschaft/1802414-1802414"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/senegal-node/senegalsicherheit-208190?isLocal=false&isPreview=false",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/senegal",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dakar.diplo.de/sn-en/botschaft/1802414-1802414",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Für Dakar und die Nordwestküste variiert das Malariarisiko laut Auswärtigem Amt saisonal. Die CDC empfehlen medikamentöse Vorsorge landesweit."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "regionalReview": [
+          "Südliche und östliche Landesteile einschließlich Casamance und Matam: Beide Quellen sprechen in diesen Hochrisikogebieten für medikamentöse Vorsorge zusätzlich zum Mückenschutz.",
+          "Dakar und Nordwestküste: Das Auswärtige Amt stuft die Region von Juli bis Januar höher ein als von Februar bis Juni. Die CDC empfehlen ganzjährig medikamentöse Vorsorge. Aufenthaltsorte und Reisezeit berücksichtigen.",
+          "Nördliches Binnenland außerhalb Matams: Die Bewertung des Auswärtigen Amts hängt von der konkreten Region und Jahreszeit ab. Die CDC empfehlen medikamentöse Vorsorge landesweit. Route bis zur Diagnostik ärztlich berücksichtigen."
+        ],
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": true,
+        "topics": [
+          "malaria",
+          "yellow_fever",
+          "other"
+        ],
+        "regionIds": [
+          "SN-SOUTHEAST",
+          "SN-DAKAR",
+          "SN-NORTH"
+        ],
+        "reason": "Die Malaria- und Gelbfieberbewertung hängt von den besuchten Regionen und der Route ab.",
+        "sourceUrls": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/service/laender/senegal-node/senegalsicherheit-208190?isLocal=false&isPreview=false",
+          "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/senegal"
+        ],
+        "otherRegionalFactors": [
+          "Die STIKO empfiehlt Gelbfieberschutz wegen landesweiten Risikos, sofern keine Kontraindikation besteht. Bei Polio fehlenden oder unvollständigen Impfschutz vervollständigen. Das Auswärtige Amt empfiehlt eine Auffrischung, wenn die letzte Dosis mehr als zehn Jahre zurückliegt."
         ]
       }
     }

@@ -5487,6 +5487,209 @@
       ],
       "reuseRightsChecked": true,
       "summary": "Das Auswärtige Amt beschreibt ein mittleres Risiko und berücksichtigt den Zugang zur Diagnostik. Die CDC empfehlen medikamentöse Prophylaxe landesweit."
+    },
+    {
+      "id": "ML-SOUTH",
+      "country": "ML",
+      "status": "supported",
+      "scope": "Süden und Niger-Flussregion einschließlich Bamako, Mopti und Timbuktu",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/mali-node/malisicherheit-208258",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mali"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt beschreibt ein ganzjährig hohes Risiko. Beide Quellen sprechen für eine medikamentöse Prophylaxe zusätzlich zum Mückenschutz.",
+      "riskLevel": "high",
+      "preventionType": "chemoprophylaxis_consider"
+    },
+    {
+      "id": "ML-BELT",
+      "country": "ML",
+      "status": "source_conflict",
+      "scope": "Übergangszone zwischen Sahara und Süden",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/mali-node/malisicherheit-208258",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mali"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt stuft das Risiko von Juli bis Januar höher ein als von Februar bis Juni. Die CDC empfehlen ganzjährig medikamentöse Vorsorge. Genaue Route und Reisemonat ärztlich prüfen."
+    },
+    {
+      "id": "ML-SAHARA",
+      "country": "ML",
+      "status": "source_conflict",
+      "scope": "Ausschließlich Sahara",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/mali-node/malisicherheit-208258",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mali"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt nennt ein mittleres Risiko. Die CDC beziehen die Sahara in ihre landesweite Prophylaxeempfehlung ein. Zugang zu medizinischer Versorgung und Reiseroute berücksichtigen."
+    },
+    {
+      "id": "MR-SOUTH",
+      "country": "MR",
+      "status": "supported",
+      "scope": "Tropischer Süden",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/mauretaniensicherheit-219190",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/vfr/mauritania"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Beide Quellen sprechen in den tropischen südlichen Landesteilen für medikamentöse Vorsorge zusätzlich zum Mückenschutz.",
+      "riskLevel": "high",
+      "preventionType": "chemoprophylaxis_consider"
+    },
+    {
+      "id": "MR-BELT",
+      "country": "MR",
+      "status": "source_conflict",
+      "scope": "Übergangszone mit Nouakchott, Tichit und Nema",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/mauretaniensicherheit-219190",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/vfr/mauritania"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt unterscheidet Juli bis Januar mit höherem und Februar bis Juni mit mittlerem Risiko. Die CDC empfehlen für diese Gebiete medikamentöse Vorsorge. Reisemonat und genaue Route berücksichtigen."
+    },
+    {
+      "id": "MR-NORTHWEST",
+      "country": "MR",
+      "status": "source_conflict",
+      "scope": "Nouadhibou, Dakhlet Nouadhibou und Tiris Zemmour",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/mauretaniensicherheit-219190",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/vfr/mauritania"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Die CDC nennen diese beiden Regionen ohne Übertragung. Das Auswärtige Amt sieht in der Sahara sowie in Nouadhibou ein mittleres Risiko. Eine automatische Einstufung wäre für diese Route nicht verlässlich."
+    },
+    {
+      "id": "MR-ADRAR",
+      "country": "MR",
+      "status": "source_conflict",
+      "scope": "Adrar und übrige Sahara",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/mauretaniensicherheit-219190",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/vfr/mauritania"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt nennt für die reine Sahararoute und große Teile von Adrar ein mittleres Risiko. Die CDC führen Adrar nicht als Ausnahme von ihrer Prophylaxeempfehlung. Übernachtungsorte ärztlich prüfen."
+    },
+    {
+      "id": "NE-SOUTH",
+      "country": "NE",
+      "status": "supported",
+      "scope": "Südliches Drittel einschließlich Niamey und Tahoua",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/niger-node/nigersicherheit-226384",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Niger"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Beide Quellen sprechen für eine medikamentöse Prophylaxe zusätzlich zum Mückenschutz.",
+      "riskLevel": "high",
+      "preventionType": "chemoprophylaxis_consider"
+    },
+    {
+      "id": "NE-AGADEZ",
+      "country": "NE",
+      "status": "source_conflict",
+      "scope": "Übergangszone einschließlich Stadt Agadez",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/niger-node/nigersicherheit-226384",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Niger"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Im Übergangsgürtel einschließlich der Stadt Agadez stuft das Auswärtige Amt das Risiko von Juli bis Januar höher ein als von Februar bis Juni. Die CDC empfehlen landesweit medikamentöse Vorsorge."
+    },
+    {
+      "id": "NE-SAHARA",
+      "country": "NE",
+      "status": "source_conflict",
+      "scope": "Ausschließlich nördliche Sahara",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/niger-node/nigersicherheit-226384",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Niger"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt nennt ein mittleres Risiko in reinen Saharagebieten. Die CDC empfehlen landesweit medikamentöse Vorsorge. Ärztlich nach Reiseverlauf und Erreichbarkeit von Diagnostik bewerten."
+    },
+    {
+      "id": "SN-SOUTHEAST",
+      "country": "SN",
+      "status": "supported",
+      "scope": "Südliche und östliche Landesteile einschließlich Casamance und Matam",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/senegal-node/senegalsicherheit-208190?isLocal=false&isPreview=false",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/senegal"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Beide Quellen sprechen in diesen Hochrisikogebieten für medikamentöse Vorsorge zusätzlich zum Mückenschutz.",
+      "riskLevel": "high",
+      "preventionType": "chemoprophylaxis_consider"
+    },
+    {
+      "id": "SN-DAKAR",
+      "country": "SN",
+      "status": "source_conflict",
+      "scope": "Dakar und Nordwestküste",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/senegal-node/senegalsicherheit-208190?isLocal=false&isPreview=false",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/senegal"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt stuft die Region von Juli bis Januar höher ein als von Februar bis Juni. Die CDC empfehlen ganzjährig medikamentöse Vorsorge. Aufenthaltsorte und Reisezeit berücksichtigen."
+    },
+    {
+      "id": "SN-NORTH",
+      "country": "SN",
+      "status": "source_conflict",
+      "scope": "Nördliches Binnenland außerhalb Matams",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/senegal-node/senegalsicherheit-208190?isLocal=false&isPreview=false",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/senegal"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Die Bewertung des Auswärtigen Amts hängt von der konkreten Region und Jahreszeit ab. Die CDC empfehlen medikamentöse Vorsorge landesweit. Route bis zur Diagnostik ärztlich berücksichtigen."
     }
   ]
 }
