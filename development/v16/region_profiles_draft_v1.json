@@ -8743,6 +8743,197 @@
         "clinicalRecommendation": null
       },
       "publicationAllowed": false
+    },
+    {
+      "country": "IR",
+      "id": "IR-PAKISTAN-BORDER",
+      "name": "Grenzräume zu Pakistan in Sistan und Belutschistan",
+      "aliases": [
+        "Grenze Iran–Pakistan",
+        "Grenze zu Pakistan"
+      ],
+      "kind": "region",
+      "geographicalEntry": "candidate",
+      "clinicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "sourceUrls": [],
+        "reuseRightsChecked": false
+      },
+      "malariaAssessment": {
+        "riskLevel": null,
+        "preventionType": null,
+        "medicationName": null,
+        "clinicalRecommendation": null
+      },
+      "publicationAllowed": false
+    },
+    {
+      "country": "IR",
+      "id": "IR-SOUTHEAST",
+      "name": "Übriger Südosten einschließlich Hormozgan und Kerman",
+      "aliases": [
+        "Hormozgan",
+        "Kerman",
+        "Sistan und Belutschistan"
+      ],
+      "kind": "region",
+      "geographicalEntry": "candidate",
+      "clinicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "sourceUrls": [],
+        "reuseRightsChecked": false
+      },
+      "malariaAssessment": {
+        "riskLevel": null,
+        "preventionType": null,
+        "medicationName": null,
+        "clinicalRecommendation": null
+      },
+      "publicationAllowed": false
+    },
+    {
+      "country": "IR",
+      "id": "IR-OTHER",
+      "name": "Weitere Ziele einschließlich nördlicher Grenzorte",
+      "aliases": [
+        "Teheran",
+        "Tehran",
+        "Ardabil",
+        "Nord-Chorasan"
+      ],
+      "kind": "region",
+      "geographicalEntry": "candidate",
+      "clinicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "sourceUrls": [],
+        "reuseRightsChecked": false
+      },
+      "malariaAssessment": {
+        "riskLevel": null,
+        "preventionType": null,
+        "medicationName": null,
+        "clinicalRecommendation": null
+      },
+      "publicationAllowed": false
+    },
+    {
+      "country": "SY",
+      "id": "SY-NORTH",
+      "name": "Norden und Nordosten einschließlich Al-Hasaka",
+      "aliases": [
+        "Al-Hasaka",
+        "Al Hasakah"
+      ],
+      "kind": "region",
+      "geographicalEntry": "candidate",
+      "clinicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "sourceUrls": [],
+        "reuseRightsChecked": false
+      },
+      "malariaAssessment": {
+        "riskLevel": null,
+        "preventionType": null,
+        "medicationName": null,
+        "clinicalRecommendation": null
+      },
+      "publicationAllowed": false
+    },
+    {
+      "country": "SY",
+      "id": "SY-OTHER",
+      "name": "Weitere Reiseziele oder Route unklar",
+      "aliases": [
+        "Damaskus",
+        "Damascus"
+      ],
+      "kind": "region",
+      "geographicalEntry": "candidate",
+      "clinicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "sourceUrls": [],
+        "reuseRightsChecked": false
+      },
+      "malariaAssessment": {
+        "riskLevel": null,
+        "preventionType": null,
+        "medicationName": null,
+        "clinicalRecommendation": null
+      },
+      "publicationAllowed": false
+    },
+    {
+      "country": "HT",
+      "id": "HT-WEST-HIGH",
+      "name": "Grand’Anse, Sud und Nippes",
+      "aliases": [
+        "Grand'Anse",
+        "Grand Anse",
+        "Jérémie",
+        "Les Cayes",
+        "Nippes",
+        "Miragoâne"
+      ],
+      "kind": "region",
+      "geographicalEntry": "candidate",
+      "clinicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "sourceUrls": [],
+        "reuseRightsChecked": false
+      },
+      "malariaAssessment": {
+        "riskLevel": null,
+        "preventionType": null,
+        "medicationName": null,
+        "clinicalRecommendation": null
+      },
+      "publicationAllowed": false
+    },
+    {
+      "country": "HT",
+      "id": "HT-OTHER",
+      "name": "Weitere Landesteile einschließlich Städten und Inseln",
+      "aliases": [
+        "Port-au-Prince",
+        "Cap-Haïtien",
+        "Jacmel",
+        "Île de la Gonâve"
+      ],
+      "kind": "region",
+      "geographicalEntry": "candidate",
+      "clinicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "sourceUrls": [],
+        "reuseRightsChecked": false
+      },
+      "malariaAssessment": {
+        "riskLevel": null,
+        "preventionType": null,
+        "medicationName": null,
+        "clinicalRecommendation": null
+      },
+      "publicationAllowed": false
     }
   ]
 }

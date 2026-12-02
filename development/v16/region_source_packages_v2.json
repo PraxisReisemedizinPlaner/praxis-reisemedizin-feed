@@ -4966,6 +4966,127 @@
       ],
       "reuseRightsChecked": true,
       "summary": "Die Quellen benennen vor allem den Süden. Route und Reisezeit bei unklarer Zuordnung individuell prüfen."
+    },
+    {
+      "id": "IR-PAKISTAN-BORDER",
+      "country": "IR",
+      "status": "source_conflict",
+      "scope": "Grenzräume zu Pakistan in Sistan und Belutschistan",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/iran-node/iransicherheit-202396",
+        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+        "https://travelhealthpro.org.uk/country/107/iran",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Iran"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Die CDC empfehlen in der Grenzregion eine medikamentöse Prophylaxe. Die DTG stuft Teile der Region als mittleres Risiko ein und empfiehlt Mückenschutz sowie je nach Umständen eine Notfallselbstbehandlung. Route und Zugang zur Diagnostik ärztlich bewerten."
+    },
+    {
+      "id": "IR-SOUTHEAST",
+      "country": "IR",
+      "status": "route_required",
+      "scope": "Übriger Südosten einschließlich Hormozgan und Kerman",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/iran-node/iransicherheit-202396",
+        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+        "https://travelhealthpro.org.uk/country/107/iran",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Iran"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Die Empfehlungen nennen Risiken in Teilen des Südostens. Genaue Aufenthaltsorte und Reisezeit klären. Mückenschutz ist bei Exposition wichtig."
+    },
+    {
+      "id": "IR-OTHER",
+      "country": "IR",
+      "status": "route_required",
+      "scope": "Weitere Ziele einschließlich nördlicher Grenzorte",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/iran-node/iransicherheit-202396",
+        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+        "https://travelhealthpro.org.uk/country/107/iran",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Iran"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "NaTHNaC nennt zusätzlich einzelne nördliche Grenzräume. Bei Rundreisen und Grenzaufenthalten alle Orte und die Reisezeit gesondert bewerten."
+    },
+    {
+      "id": "SY-NORTH",
+      "country": "SY",
+      "status": "source_conflict",
+      "scope": "Norden und Nordosten einschließlich Al-Hasaka",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/syrien-node/syriensicherheit-204278",
+        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+        "https://travelhealthpro.org.uk/country/217/syria",
+        "https://beirut.diplo.de/lb-de/ueber-uns/botschaft",
+        "https://www.cdc.gov/malaria/travelers/country_table/s.html"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Auswärtiges Amt und DTG beschreiben im Norden von Mai bis Oktober ein geringes saisonales Risiko, besonders in Teilen von Al-Hasaka. Die CDC führen Syrien ohne Malariaübertragung. Die Datenlage ist begrenzt. Mückenschutz und genaue Route berücksichtigen."
+    },
+    {
+      "id": "SY-OTHER",
+      "country": "SY",
+      "status": "route_required",
+      "scope": "Weitere Reiseziele oder Route unklar",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/syrien-node/syriensicherheit-204278",
+        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+        "https://travelhealthpro.org.uk/country/217/syria",
+        "https://beirut.diplo.de/lb-de/ueber-uns/botschaft",
+        "https://www.cdc.gov/malaria/travelers/country_table/s.html"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Bei weiteren Aufenthaltsorten und unklarer Route die tatsächlichen Reiseziele und Reisezeit prüfen. Das Auswärtige Amt nennt vor allem den Norden als Risikogebiet."
+    },
+    {
+      "id": "HT-WEST-HIGH",
+      "country": "HT",
+      "status": "supported",
+      "scope": "Grand’Anse, Sud und Nippes",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/haiti-node/haitisicherheit-205048",
+        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Haiti"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Für Grand’Anse, Sud und Nippes ist ein ganzjährig hohes Risiko beschrieben. Mückenschutz und medikamentöse Prophylaxe ärztlich besprechen.",
+      "riskLevel": "high",
+      "preventionType": "chemoprophylaxis_consider"
+    },
+    {
+      "id": "HT-OTHER",
+      "country": "HT",
+      "status": "source_conflict",
+      "scope": "Weitere Landesteile einschließlich Städten und Inseln",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/haiti-node/haitisicherheit-205048",
+        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Haiti"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Auswärtiges Amt und DTG stufen die übrigen Gebiete als mittleres Risiko ein. Die CDC empfehlen für alle Gebiete eine medikamentöse Prophylaxe. Route, Zugang zur Versorgung und individuelle Indikation prüfen."
     }
   ]
 }
