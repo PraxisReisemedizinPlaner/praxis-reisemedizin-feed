@@ -5297,6 +5297,196 @@
       ],
       "reuseRightsChecked": true,
       "summary": "Das Auswärtige Amt führt Sanaa im Hochrisikogebiet. Die CDC ziehen eine Grenze bei 2.500 m. Bei Aufenthalten im Hochland die genauen Höhenlagen und die gesamte Route individuell bewerten."
+    },
+    {
+      "id": "ET-LOWLAND",
+      "country": "ET",
+      "status": "supported",
+      "scope": "Tiefland und Lagen unter 2.500 m außerhalb von Addis Abeba",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/aethiopien-node/aethiopiensicherheit-209504",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ethiopia"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Auswärtiges Amt und CDC sprechen in diesen Höhenlagen für eine medikamentöse Malariavorsorge zusätzlich zum Mückenschutz. Lalibela zählt nach Auswärtigem Amt zum Hochrisikogebiet.",
+      "riskLevel": "high",
+      "preventionType": "chemoprophylaxis_consider"
+    },
+    {
+      "id": "ET-ADDIS",
+      "country": "ET",
+      "status": "source_conflict",
+      "scope": "Addis Abeba",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/aethiopien-node/aethiopiensicherheit-209504",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ethiopia"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt nennt für Addis Abeba ein geringes Risiko. Die CDC führen ihre Empfehlung für Lagen unter 2.500 m ohne gesonderte Ausnahme für Addis Abeba. Die tatsächliche Route ärztlich beurteilen."
+    },
+    {
+      "id": "ET-HIGHLAND",
+      "country": "ET",
+      "status": "source_conflict",
+      "scope": "Hochland oberhalb von 2.500 m",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/aethiopien-node/aethiopiensicherheit-209504",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ethiopia"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt beschreibt ein geringes Risiko. Die CDC nennen Übertragung unterhalb von 2.500 m. Tiefere Reiseabschnitte gesondert bewerten."
+    },
+    {
+      "id": "ER-LOWLAND",
+      "country": "ER",
+      "status": "supported",
+      "scope": "Lagen unter 2.000 m außerhalb Asmaras",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/eritreasicherheit-226176",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Eritrea"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Auswärtiges Amt und CDC sehen hier eine Indikation zur Prüfung medikamentöser Malariavorsorge zusätzlich zum Mückenschutz.",
+      "riskLevel": "high",
+      "preventionType": "chemoprophylaxis_consider"
+    },
+    {
+      "id": "ER-ALTITUDE",
+      "country": "ER",
+      "status": "source_conflict",
+      "scope": "Höhenlagen von 2.000 bis 2.200 m außerhalb Asmaras",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/eritreasicherheit-226176",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Eritrea"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Unterschiedliche Höhengrenzen in den Quellen. Übernachtungsorte und Fahrtstrecke ärztlich prüfen."
+    },
+    {
+      "id": "ER-ASMARA",
+      "country": "ER",
+      "status": "supported",
+      "scope": "Asmara",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/eritreasicherheit-226176",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Eritrea"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt und die CDC führen die Stadt ohne Malariaübertragung. Fahrten in niedrigere Lagen gesondert bewerten.",
+      "riskLevel": "none",
+      "preventionType": "none"
+    },
+    {
+      "id": "SD-SOUTH",
+      "country": "SD",
+      "status": "supported",
+      "scope": "Südliche Landesteile und Khartum",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/sudan-node/sudansicherheit/203266",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/sudan"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Die Quellen sprechen hier für eine medikamentöse Malariavorsorge zusätzlich zum Mückenschutz. Die Gelbfieberimpfindikation für Khartum ist gesondert zu beurteilen.",
+      "riskLevel": "high",
+      "preventionType": "chemoprophylaxis_consider"
+    },
+    {
+      "id": "SD-RED-SEA",
+      "country": "SD",
+      "status": "source_conflict",
+      "scope": "Port Sudan und Rotes Meer",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/sudan-node/sudansicherheit/203266",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/sudan"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Die Quellen unterscheiden sich darin, wie sie das Risiko nach Jahreszeit und Reiseroute aufschlüsseln. Die CDC empfehlen für Sudan medikamentöse Vorsorge."
+    },
+    {
+      "id": "SD-SAHARA",
+      "country": "SD",
+      "status": "source_conflict",
+      "scope": "Nördliche Sahara",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/sudan-node/sudansicherheit/203266",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/sudan"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt unterscheidet die Sahara von Regionen mit höherem Risiko. Die CDC geben eine landesweite Prophylaxeempfehlung. Nilroute und tatsächliche Zwischenstopps ärztlich abgleichen."
+    },
+    {
+      "id": "TD-SOUTH",
+      "country": "TD",
+      "status": "supported",
+      "scope": "Südliche Landesteile einschließlich N’Djamena",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/tschadsicherheit-225774",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/chad/"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Auswärtiges Amt und CDC sprechen hier für eine medikamentöse Malariavorsorge zusätzlich zum Mückenschutz.",
+      "riskLevel": "high",
+      "preventionType": "chemoprophylaxis_consider"
+    },
+    {
+      "id": "TD-BELT",
+      "country": "TD",
+      "status": "source_conflict",
+      "scope": "Übergangszone zwischen Sahara und Süden",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/tschadsicherheit-225774",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/chad/"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Nach Auswärtigem Amt ändert sich die Risikostufe mit der Jahreszeit. Die CDC empfehlen medikamentöse Vorsorge landesweit. Reisezeit und Route ärztlich einordnen."
+    },
+    {
+      "id": "TD-SAHARA",
+      "country": "TD",
+      "status": "source_conflict",
+      "scope": "Sahara einschließlich Faya-Largeau",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/tschadsicherheit-225774",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/chad/"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt beschreibt ein mittleres Risiko und berücksichtigt den Zugang zur Diagnostik. Die CDC empfehlen medikamentöse Prophylaxe landesweit."
     }
   ]
 }

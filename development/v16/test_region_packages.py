@@ -49,15 +49,18 @@ class CountryPackageTests(unittest.TestCase):
         r=self.row("ID-FLORES")
         self.assertEqual(r["clinicalStatus"],"route_required")
         self.assertNotIn("malaria",r)
-        self.assertEqual(self.out()["exceptionCount"],269)
+        self.assertEqual(self.out()["exceptionCount"],281)
     def test_december_package_retains_regional_conflicts_and_haiti_prophylaxis(self):
         rows = {r["id"]: r for r in self.out(date(2026, 12, 2))["regions"]}
         for rid in ("IR-PAKISTAN-BORDER", "SY-NORTH", "HT-OTHER"):
             self.assertEqual(rows[rid]["clinicalStatus"], "source_conflict")
             self.assertNotIn("malaria", rows[rid])
         self.assertEqual(rows["HT-WEST-HIGH"]["malaria"]["preventionType"], "chemoprophylaxis_consider")
+        self.assertEqual(rows["AF-EAST"]["clinicalStatus"], "source_based")
+        self.assertEqual(rows["AF-LOWLAND"]["clinicalStatus"], "source_conflict")
+        self.assertNotIn("malaria", rows["AF-LOWLAND"])
         for row in rows.values():
-            if row["country"] in {"AF", "BD", "PK", "YE"}:
+            if row["country"] in {"ET", "ER", "SD", "TD"}:
                 self.assertEqual(row["clinicalStatus"], "source_unavailable")
                 self.assertNotIn("malaria", row)
                 self.assertNotIn("sourceNotice", row)
