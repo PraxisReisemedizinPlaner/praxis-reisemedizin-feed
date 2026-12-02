@@ -4977,8 +4977,6 @@
       "sourceUrls": [
         "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "https://www.auswaertiges-amt.de/de/service/laender/iran-node/iransicherheit-202396",
-        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
-        "https://travelhealthpro.org.uk/country/107/iran",
         "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Iran"
       ],
       "reuseRightsChecked": true,
@@ -4994,8 +4992,6 @@
       "sourceUrls": [
         "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "https://www.auswaertiges-amt.de/de/service/laender/iran-node/iransicherheit-202396",
-        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
-        "https://travelhealthpro.org.uk/country/107/iran",
         "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Iran"
       ],
       "reuseRightsChecked": true,
@@ -5011,12 +5007,10 @@
       "sourceUrls": [
         "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "https://www.auswaertiges-amt.de/de/service/laender/iran-node/iransicherheit-202396",
-        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
-        "https://travelhealthpro.org.uk/country/107/iran",
         "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Iran"
       ],
       "reuseRightsChecked": true,
-      "summary": "NaTHNaC nennt zusätzlich einzelne nördliche Grenzräume. Bei Rundreisen und Grenzaufenthalten alle Orte und die Reisezeit gesondert bewerten."
+      "summary": "Bei Aufenthalten außerhalb des Südostens alle konkreten Orte, die Jahreszeit und nördliche Grenzaufenthalte prüfen. Die Länderhinweise verlinken zusätzlich auf die Einschätzung von NaTHNaC."
     },
     {
       "id": "SY-NORTH",
@@ -5028,9 +5022,6 @@
       "sourceUrls": [
         "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "https://www.auswaertiges-amt.de/de/service/laender/syrien-node/syriensicherheit-204278",
-        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
-        "https://travelhealthpro.org.uk/country/217/syria",
-        "https://beirut.diplo.de/lb-de/ueber-uns/botschaft",
         "https://www.cdc.gov/malaria/travelers/country_table/s.html"
       ],
       "reuseRightsChecked": true,
@@ -5046,9 +5037,6 @@
       "sourceUrls": [
         "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "https://www.auswaertiges-amt.de/de/service/laender/syrien-node/syriensicherheit-204278",
-        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
-        "https://travelhealthpro.org.uk/country/217/syria",
-        "https://beirut.diplo.de/lb-de/ueber-uns/botschaft",
         "https://www.cdc.gov/malaria/travelers/country_table/s.html"
       ],
       "reuseRightsChecked": true,
@@ -5064,7 +5052,6 @@
       "sourceUrls": [
         "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "https://www.auswaertiges-amt.de/de/service/laender/haiti-node/haitisicherheit-205048",
-        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
         "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Haiti"
       ],
       "reuseRightsChecked": true,
@@ -5082,11 +5069,234 @@
       "sourceUrls": [
         "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "https://www.auswaertiges-amt.de/de/service/laender/haiti-node/haitisicherheit-205048",
-        "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
         "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Haiti"
       ],
       "reuseRightsChecked": true,
       "summary": "Auswärtiges Amt und DTG stufen die übrigen Gebiete als mittleres Risiko ein. Die CDC empfehlen für alle Gebiete eine medikamentöse Prophylaxe. Route, Zugang zur Versorgung und individuelle Indikation prüfen."
+    },
+    {
+      "id": "AF-EAST",
+      "country": "AF",
+      "status": "supported",
+      "scope": "Hochrisikogebiete einschließlich Teilen von Laghman, Nuristan und Paktika",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/afghanistan-node/afghanistansicherheit-204692",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/afghanistan"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt weist in Teilen dieser Provinzen ein hohes Risiko aus. Zusätzlich zum Mückenschutz ist eine medikamentöse Vorsorge ärztlich zu prüfen. Die genaue Route und die Jahreszeit bleiben wichtig.",
+      "riskLevel": "high",
+      "preventionType": "chemoprophylaxis_consider"
+    },
+    {
+      "id": "AF-LOWLAND",
+      "country": "AF",
+      "status": "source_conflict",
+      "scope": "Übrige Lagen bis etwa 2.500 m einschließlich Kabul",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/afghanistan-node/afghanistansicherheit-204692",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/afghanistan"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt stuft diese Lagen überwiegend als mittleres Risiko ein. Die CDC empfehlen unter 2.500 m von April bis Dezember eine medikamentöse Vorsorge. Zugang zur Diagnostik und Saison ärztlich bewerten."
+    },
+    {
+      "id": "AF-HIGHLAND",
+      "country": "AF",
+      "status": "supported",
+      "scope": "Ausschließlich Höhenlagen oberhalb von 2.500 m",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/afghanistan-node/afghanistansicherheit-204692",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/afghanistan"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Nach Auswärtigem Amt besteht in dieser Höhenlage kein Malariarisiko. Tiefere Übernachtungsorte und Abschnitte der An- und Abreise gesondert bewerten.",
+      "riskLevel": "none",
+      "preventionType": "none"
+    },
+    {
+      "id": "BD-HILL-TRACTS",
+      "country": "BD",
+      "status": "supported",
+      "scope": "Hochrisikogebiete im Südosten, insbesondere Chittagong Hill Tracts",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/bangladesch-node/bangladeschsicherheit-206292",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bangladesh"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "In den Hochrisikogebieten im Südosten Mückenschutz und eine zusätzliche medikamentöse Prophylaxe ärztlich besprechen. Die genaue Route innerhalb der Region berücksichtigen.",
+      "riskLevel": "high",
+      "preventionType": "chemoprophylaxis_consider"
+    },
+    {
+      "id": "BD-EAST",
+      "country": "BD",
+      "status": "source_conflict",
+      "scope": "Weitere östliche Distrikte und Randgebiete im Südosten",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/bangladesch-node/bangladeschsicherheit-206292",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bangladesh"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Die CDC empfehlen für weitere benannte Distrikte eine medikamentöse Prophylaxe. Das Auswärtige Amt unterscheidet Hochrisikogebiete, angrenzende Bereiche und Gebiete mit geringem Risiko. Den konkreten Distrikt prüfen."
+    },
+    {
+      "id": "BD-DHAKA",
+      "country": "BD",
+      "status": "supported",
+      "scope": "Dhaka-Stadt",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/bangladesch-node/bangladeschsicherheit-206292",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bangladesh"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt und die CDC weisen für Dhaka kein Malariarisiko aus. Mückenschutz bleibt wegen anderer Infektionen sinnvoll. Ausflüge außerhalb der Stadt separat bewerten.",
+      "riskLevel": "none",
+      "preventionType": "none"
+    },
+    {
+      "id": "BD-OTHER",
+      "country": "BD",
+      "status": "route_required",
+      "scope": "Übrige Landesteile oder Route unklar",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/bangladesch-node/bangladeschsicherheit-206292",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bangladesh"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Für die übrigen Regionen die konkreten Distrikte überprüfen. Das Auswärtige Amt nennt für weite Teile ein geringes Risiko, die CDC führen ausgewählte Distrikte einzeln auf."
+    },
+    {
+      "id": "PK-HIGH-RISK",
+      "country": "PK",
+      "status": "supported",
+      "scope": "Hochrisikogebiete in tieferen Lagen und Überschwemmungsgebiete",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/pakistansicherheit-204974",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/pakistan"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Bei Aufenthalt in den vom Auswärtigen Amt ausgewiesenen Hochrisiko- oder Überschwemmungsgebieten Mückenschutz und medikamentöse Vorsorge ärztlich besprechen. Die Provinznamen allein reichen zur Einstufung nicht aus.",
+      "riskLevel": "high",
+      "preventionType": "chemoprophylaxis_consider"
+    },
+    {
+      "id": "PK-KARACHI",
+      "country": "PK",
+      "status": "source_conflict",
+      "scope": "Karachi und weitere niedriger gelegene Gebiete mit mittlerem Risiko",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/pakistansicherheit-204974",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/pakistan"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt stuft Karachi als mittleres Risiko ein. Die CDC empfehlen auch für Städte unter 2.500 m medikamentöse Vorsorge. Reiseroute und Zugang zur Diagnostik prüfen."
+    },
+    {
+      "id": "PK-ISLAMABAD",
+      "country": "PK",
+      "status": "source_conflict",
+      "scope": "Islamabad und übrige Gebiete im Nordosten bis etwa 2.500 m",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/pakistansicherheit-204974",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/pakistan"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt stuft Islamabad als geringes Risiko ein. Die CDC beziehen tief gelegene Städte in ihre Empfehlung zur medikamentösen Prophylaxe ein."
+    },
+    {
+      "id": "PK-HIGHLAND",
+      "country": "PK",
+      "status": "supported",
+      "scope": "Ausschließlich Höhenlagen oberhalb von 2.500 m",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/reiseundsicherheit/pakistansicherheit-204974",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/pakistan"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Für Höhenlagen über 2.500 m weist das Auswärtige Amt kein Malariarisiko aus. Tiefer gelegene Übernachtungsorte und Transitabschnitte separat bewerten.",
+      "riskLevel": "none",
+      "preventionType": "none"
+    },
+    {
+      "id": "YE-LOWLAND",
+      "country": "YE",
+      "status": "supported",
+      "scope": "Sokotra und übrige Nicht-Wüstengebiete unter 2.500 m",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/jemen-node/jemensicherheit/202260",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/yemen"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Für diese Gebiete ist zusätzlich zum Mückenschutz eine medikamentöse Prophylaxe ärztlich zu prüfen.",
+      "riskLevel": "high",
+      "preventionType": "chemoprophylaxis_consider"
+    },
+    {
+      "id": "YE-DESERT",
+      "country": "YE",
+      "status": "source_conflict",
+      "scope": "Aufenthalt ausschließlich in Wüstengebieten",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/jemen-node/jemensicherheit/202260",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/yemen"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt nennt ein mittleres Risiko und kann bei erschwertem Zugang zur Diagnostik eine Notfallselbstbehandlung empfehlen. Die CDC empfehlen in ihren Risikogebieten unter 2.500 m eine medikamentöse Prophylaxe."
+    },
+    {
+      "id": "YE-HIGHLAND",
+      "country": "YE",
+      "status": "source_conflict",
+      "scope": "Sanaa, Hochland und weitere Routen mit unklarer Höhenlage",
+      "checkedAt": "2026-12-02",
+      "nextSourceCheckDate": "2027-01-15",
+      "sourceUrls": [
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.auswaertiges-amt.de/de/service/laender/jemen-node/jemensicherheit/202260",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/yemen"
+      ],
+      "reuseRightsChecked": true,
+      "summary": "Das Auswärtige Amt führt Sanaa im Hochrisikogebiet. Die CDC ziehen eine Grenze bei 2.500 m. Bei Aufenthalten im Hochland die genauen Höhenlagen und die gesamte Route individuell bewerten."
     }
   ]
 }
