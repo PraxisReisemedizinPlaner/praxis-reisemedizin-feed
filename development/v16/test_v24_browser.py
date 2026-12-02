@@ -257,6 +257,20 @@ def smoke(browser,device,stripped=False):
     page.locator("#rm-check").click()
     assert route_warning.inner_text() == ""
     page.locator("#rm-reset").click()
+    insurance = page.locator("#rm-tanzania-insurance")
+    assert not insurance.is_visible()
+    selected_country(page,"Kenia")
+    assert not insurance.is_visible()
+    selected_country(page,"Tansania")
+    assert insurance.is_visible(), "Tanzania insurance must appear before running the check"
+    assert insurance.get_by_role("link", name="Einreiseversicherung bei NIC abschließen").get_attribute("href") == "https://inbound.nicinsurance.co.tz/"
+    assert insurance.get_by_role("link", name="Einreiseversicherung bei Visit Zanzibar abschließen").get_attribute("href") == "https://visitzanzibar.go.tz/"
+    page.get_by_role("button", name="Tansania entfernen").click()
+    assert not insurance.is_visible()
+    selected_country(page,"Sansibar")
+    assert insurance.is_visible()
+    page.locator("#rm-reset").click()
+    assert not insurance.is_visible()
     selected_country(page,"Kenia")
     selected_country(page,"Tansania")
     selected_country(page,"Südafrika")

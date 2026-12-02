@@ -233,6 +233,17 @@
 <div class="rm-hint" style="font-size:12px;line-height:1.45;color:#566c75;margin:6px 0">Mehrere Reiseziele möglich. Städte und Inseln helfen bei der Suche nach einem Land. Regionen und Zwischenstopps trägst du bei Bedarf selbst ein.</div>
 <p class="rm-hint" style="margin:6px 0">Bei Reisen in mehrere Länder: Gib deine Ziele in der Reihenfolge ein, in der du sie besuchst. Bei Kreuzfahrten wähle das Land oder die Insel des Start- und jedes Anlaufhafens. Mit ↑ und ↓ kannst du die Reihenfolge korrigieren.</p>
 <div aria-live="polite" class="rm-chips" id="rm-chips" style="display:flex;gap:7px;flex-wrap:wrap;margin-top:10px"></div>
+<div aria-live="polite">
+<aside class="rm-note rm-warning" hidden id="rm-tanzania-insurance" style="background:#fff7e6;border:1px solid #d9a54c;border-left:4px solid #d9a54c;border-radius:9px;padding:11px 14px;margin:12px 0 0;color:#604b1c;font-size:13px;line-height:1.5">
+<strong>Tansania: Pflichtversicherung bei der Einreise</strong>
+<p style="margin:5px 0">Wenn du keinen tansanischen Aufenthaltstitel hast, brauchst du die offizielle Einreiseversicherung (Inbound Travel Insurance). Entscheidend ist, wo du zuerst nach Tansania einreist.</p>
+<ul style="margin:5px 0;padding-left:20px">
+<li>Über das Festland, z. B. Daressalam oder Kilimandscharo: <a href="https://inbound.nicinsurance.co.tz/" target="_blank" rel="noopener noreferrer">Einreiseversicherung bei NIC abschließen</a></li>
+<li>Direkt über Sansibar: <a href="https://visitzanzibar.go.tz/" target="_blank" rel="noopener noreferrer">Einreiseversicherung bei Visit Zanzibar abschließen</a></li>
+</ul>
+<p style="margin:5px 0 0">Für die Weiterreise zwischen Festland und Sansibar brauchst du keine zweite Einreiseversicherung.</p>
+</aside>
+</div>
 </div>
 <div class="rm-card rm-section rm-hidden" data-rm-fallback-hidden="yes" hidden="" id="rm-step2" style="border:1px solid #d8e4e9;border-radius:16px;background:#fff;box-shadow:0 4px 16px rgba(28,69,87,.05);margin:12px 0;overflow:hidden;padding:18px">
 <h3 style="font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;font-size:18px;font-weight:750;line-height:1.3;color:#234556;margin:0 0 10px"><span class="rm-step" style="display:inline-flex;align-items:center;justify-content:center;background:#6592A7;color:white;border-radius:50%;height:27px;width:27px;margin-right:8px;font-size:14px;font-weight:750">2</span> Deine Reise genauer beschreiben <span class="rm-badge">optional, aber sinnvoll</span></h3>
@@ -697,6 +708,7 @@
     function renderChips(){
       renderRegionChips();
       const chips=$('rm-chips');
+      $('rm-tanzania-insurance').hidden=!selected.some(stop=>stop.c==='TZ');
       chips.replaceChildren();
       selected.forEach((e,index)=>{
         const chip=document.createElement('span');
