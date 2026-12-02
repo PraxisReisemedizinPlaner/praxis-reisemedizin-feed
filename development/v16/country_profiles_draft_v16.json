@@ -3,7 +3,7 @@
   "dataset": "praxis-dr-muenster-reisecheck-country-profiles",
   "edition": "v16-development-2026-11-11",
   "mode": "DRAFT_ONLY_NOT_CONNECTED_TO_LIVE_WEBSITE",
-  "countryCount": 242,
+  "countryCount": 246,
   "policy": {
     "approvedProfilesOnly": true,
     "legacySuggestionsMustNeverBePublished": true,
@@ -43665,11 +43665,42 @@
     "GF": {
       "name": "Französisch-Guayana",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/frankreichsicherheit-209524",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/french-guiana",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://allemagneenfrance.diplo.de/fr-de/vertretungen",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -43677,7 +43708,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Gelbfieber",
           "Hepatitis A"
@@ -43696,7 +43727,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "regional",
         "preventionType": "regional_assessment_required",
         "regions": [
@@ -43730,7 +43761,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Botschaft Paris – Rechts- und Konsularabteilung",
@@ -43745,7 +43776,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-12-02",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/frankreichsicherheit-209524",
         "evidenceLinks": [
@@ -43791,7 +43822,7 @@
           "Die Stadt Kourou und die gleichnamige Gemeinde sind bei der Malariabewertung zu unterscheiden. Die CDC führen Gebiete der Gemeinde als Übertragungsgebiet, das Auswärtige Amt nennt die Stadt als malariafrei."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "regionalReview": [
           "Cayenne (Stadt): Beide Quellen nennen für die Stadt Cayenne keine Malariaübertragung. Abstecher ins Umland oder ins Landesinnere gesondert prüfen.",
           "Kourou und Umgebung: Das Auswärtige Amt stuft die Stadt Kourou als malariafrei ein. Die CDC nennen Übertragungsgebiete in der Gemeinde Kourou und in Matoury. Den genauen Aufenthaltsort klären.",
@@ -43803,7 +43834,7 @@
           "checkedAt": "2026-12-02"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-12-02",
         "regionalSelectionRequired": true,
@@ -43832,11 +43863,42 @@
     "GY": {
       "name": "Guyana",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guyanasicherheit-220348",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Guyana",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/guyana-node/guyana-220350",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -43844,7 +43906,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Gelbfieber",
           "Hepatitis A"
@@ -43864,7 +43926,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "regional",
         "preventionType": "regional_assessment_required",
         "regions": [
@@ -43898,7 +43960,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutscher Honorarkonsul in Georgetown",
@@ -43913,7 +43975,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-12-02",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/guyanasicherheit-220348",
         "evidenceLinks": [
@@ -43959,7 +44021,7 @@
           "Das Auswärtige Amt nennt an Teilen der Küste ein geringes oder mittleres Malariarisiko. Die CDC nehmen bei der medikamentösen Vorsorge nur die Städte Georgetown und New Amsterdam aus."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "regionalReview": [
           "Hochrisikogebiete im Landesinneren und Nordwesten: Beide Quellen sprechen in den genannten Gebieten für medikamentöse Malariavorsorge zusätzlich zum Mückenschutz.",
           "Georgetown und New Amsterdam (Städte): Das Auswärtige Amt nennt ein geringes Risiko. Die CDC sehen seltene Übertragungen und empfehlen für reine Stadtaufenthalte konsequenten Mückenschutz. Ausflüge gesondert bewerten.",
@@ -43971,7 +44033,7 @@
           "checkedAt": "2026-12-02"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-12-02",
         "regionalSelectionRequired": true,
@@ -44000,11 +44062,42 @@
     "MG": {
       "name": "Madagaskar",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/madagaskarsicherheit/207960",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://antananarivo.diplo.de/mg-de/1342978-1342978",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -44012,7 +44105,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Hepatitis A"
         ],
@@ -44031,7 +44124,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "regional",
         "preventionType": "regional_assessment_required",
         "regions": [
@@ -44064,7 +44157,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Botschaft Antananarivo",
@@ -44079,7 +44172,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-12-02",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/madagaskarsicherheit/207960",
         "evidenceLinks": [
@@ -44125,7 +44218,7 @@
           "Die STIKO-Ländertabelle listet keine zusätzliche allgemeine Polio-Reiseimpfung. Den länderspezifischen Hinweis des Auswärtigen Amts bei der Beratung berücksichtigen."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "regionalReview": [
           "Antananarivo (Stadt): Das Auswärtige Amt stuft das Risiko als mittel ein. Die CDC melden seltene Übertragungen und empfehlen in der Stadt Mückenschutz ohne medikamentöse Prophylaxe. Ausflüge und Übernachtungen im Umland prüfen.",
           "Übrige Landesteile einschließlich Küste und Inseln: Beide Quellen sprechen außerhalb der Hauptstadt für medikamentöse Malariavorsorge zusätzlich zum Mückenschutz."
@@ -44136,7 +44229,7 @@
           "checkedAt": "2026-12-02"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-12-02",
         "regionalSelectionRequired": true,
@@ -44164,11 +44257,48 @@
     "EH": {
       "name": "Westsahara",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit/224080",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.gov.uk/government/publications/malaria-prevention-guidelines-for-travellers-from-the-uk-2026/country-recommendations",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.wanda.be/en/landen/western-sahara/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://rabat.diplo.de/ma-de/ueber-uns/1788346-1788346",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -44176,7 +44306,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Hepatitis A"
         ],
@@ -44194,7 +44324,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "uncertain",
         "preventionType": "exposure_only",
         "regions": [],
@@ -44229,7 +44359,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Botschaft Rabat – Kontakt für Anfragen",
@@ -44244,7 +44374,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-12-02",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/service/laender/marokko-node/marokkosicherheit/224080",
         "evidenceLinks": [
@@ -44297,7 +44427,7 @@
           "Die britische Gesundheitsbehörde UKHSA nennt kein Malariarisiko. Das Institut für Tropenmedizin Antwerpen beschreibt ein geringes Risiko. Reisende sollten die konkrete Route ärztlich beurteilen lassen."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "regionalReview": [],
         "vaccinationBasis": {
           "authority": "STIKO",
@@ -44305,7 +44435,7 @@
           "checkedAt": "2026-12-02"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-12-02",
         "regionalSelectionRequired": false,
@@ -44325,6 +44455,569 @@
         ],
         "otherRegionalFactors": [
           "Bei Weiterreise nach Mauretanien oder anderen Zielen die Malariavorsorge für die jeweilige Etappe gesondert prüfen."
+        ]
+      }
+    },
+    "AQ": {
+      "name": "Antarktis",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [],
+        "riskBased": [],
+        "entryRequirements": [
+          "Bei einer von Deutschland aus selbst organisierten Antarktisreise ist nach Angaben des Umweltbundesamts eine Genehmigung erforderlich. Bei einer geführten Reise die Genehmigung des Veranstalters bestätigen lassen.",
+          "Einreise- und Impfnachweise der Einschiffungs-, Transit- und Folgeländer vor der Reise prüfen."
+        ],
+        "routeDependent": [
+          "Den STIKO-Standardimpfschutz prüfen. Weitere Reiseimpfungen anhand der An- und Abreise, etwa über Argentinien, Chile oder Neuseeland, individuell beurteilen.",
+          "Kälte, Wind und die verzögerte medizinische Evakuierung mit dem Veranstalter und der Versicherung besprechen."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "uncertain",
+        "preventionType": "regional_assessment_required",
+        "regions": [],
+        "medicationName": null,
+        "clinicalRecommendation": "Für die Antarktisetappe ergibt sich aus den geprüften Reisehinweisen keine Indikation für routinemäßige medikamentöse Malariavorsorge. Für An- und Abreise die tatsächlichen Zwischenziele prüfen.",
+        "sourceLinks": [
+          {
+            "label": "Gesundheits- und Gebietsinformationen",
+            "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/antarctique/conseils-aux-voyageurs-sante",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Auswärtiges Amt – zentrale Anlaufstelle",
+            "address": "Berlin, Deutschland",
+            "phone": "+49 30 5000 2000",
+            "emergency": "+49 30 5000 0",
+            "scope": "Konsularische Auskunft über das Auswärtige Amt. Bei medizinischen Notfällen vor Ort zuerst die Schiffs- oder Expeditionsleitung kontaktieren.",
+            "url": "https://www.auswaertiges-amt.de/de/service/fragenkatalog-node/15-notrufnummer-606090"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.umweltbundesamt.de/themen/nachhaltigkeit-strategien-internationales/antarktis/antarktisreisende",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.umweltbundesamt.de/themen/nachhaltigkeit-strategien-internationales/antarktis/antarktisreisende",
+          "https://www.diplomatie.gouv.fr/fr/information-par-pays/antarctique/conseils-aux-voyageurs-sante",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Antarctica",
+          "https://www.auswaertiges-amt.de/de/service/fragenkatalog-node/15-notrufnummer-606090"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.umweltbundesamt.de/themen/nachhaltigkeit-strategien-internationales/antarktis/antarktisreisende",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/antarctique/conseils-aux-voyageurs-sante",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Antarctica",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/fragenkatalog-node/15-notrufnummer-606090",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Medizinische Evakuierung und Versorgung hängen von Standort, Wetter und Expeditionslogistik ab. Den Notfallweg vor Abreise klären."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "vaccinationBasis": {
+          "authority": "CDC",
+          "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Antarctica",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": false,
+        "topics": [
+          "malaria",
+          "yellow_fever",
+          "other"
+        ],
+        "regionIds": [],
+        "reason": "Die Beratung erfordert die genaue Seeroute, den konkreten Expeditionsort und die tatsächlichen Transitziele.",
+        "sourceUrls": [
+          "https://www.umweltbundesamt.de/themen/nachhaltigkeit-strategien-internationales/antarktis/antarktisreisende",
+          "https://www.diplomatie.gouv.fr/fr/information-par-pays/antarctique/conseils-aux-voyageurs-sante",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Antarctica"
+        ],
+        "otherRegionalFactors": [
+          "Den STIKO-Standardimpfschutz prüfen. Weitere Reiseimpfungen anhand der An- und Abreise, etwa über Argentinien, Chile oder Neuseeland, individuell beurteilen.",
+          "Kälte, Wind und die verzögerte medizinische Evakuierung mit dem Veranstalter und der Versicherung besprechen."
+        ]
+      }
+    },
+    "GS": {
+      "name": "Südgeorgien und die Südlichen Sandwichinseln",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [
+          "Hepatitis A"
+        ],
+        "riskBased": [],
+        "entryRequirements": [
+          "Für die meisten Besucher ist eine Einreisegenehmigung erforderlich. Bei Kreuzfahrten über den Veranstalter klären, wie die Genehmigung beantragt wird.",
+          "Die CDC führen keine bestätigte Regel zum Gelbfiebernachweis für das Gebiet auf. Anforderungen der Einschiffungs-, Transit- und Folgeländer prüfen."
+        ],
+        "routeDependent": [
+          "Die CDC empfehlen ungeimpften Reisenden Hepatitis A. Alter, Impfstatus und weitere Reiseetappen bei der Beratung berücksichtigen.",
+          "Die medizinische Evakuierung vorab mit dem Veranstalter klären. Öffentliche medizinische Versorgung steht vor Ort nicht zur Verfügung."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "none",
+        "preventionType": "none",
+        "regions": [],
+        "medicationName": null,
+        "clinicalRecommendation": "Die CDC weisen für Südgeorgien und die Südlichen Sandwichinseln keine Malariaübertragung aus. Die An- und Abreise über andere Länder separat bewerten.",
+        "sourceLinks": [
+          {
+            "label": "CDC · Malariatabelle",
+            "url": "https://www.cdc.gov/malaria/travelers/country_table/f.html",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Gebietsverwaltung Südgeorgien und Südliche Sandwichinseln",
+            "address": "Government House, Stanley, Falklandinseln",
+            "phone": "+500 28200",
+            "emergency": null,
+            "scope": "Kontakt für Fragen zum Reisegebiet. Für medizinische Hilfe vor Ort zuerst die Schiffsleitung ansprechen.",
+            "url": "https://gov.gs/contactus/"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://gov.gs/how-to-visit/",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://gov.gs/how-to-visit/",
+          "https://www.gov.uk/foreign-travel-advice/south-georgia-and-south-sandwich-islands/health",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/south-georgia-south-sandwich-islands",
+          "https://www.cdc.gov/malaria/travelers/country_table/f.html",
+          "https://gov.gs/contactus/"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://gov.gs/how-to-visit/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.gov.uk/foreign-travel-advice/south-georgia-and-south-sandwich-islands/health",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/south-georgia-south-sandwich-islands",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.cdc.gov/malaria/travelers/country_table/f.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://gov.gs/contactus/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Südgeorgien und die Südlichen Sandwichinseln sind ein eigenes Reiseziel. Die konkrete Anlandung und die dazugehörigen Genehmigungen beim Veranstalter abgleichen."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "vaccinationBasis": {
+          "authority": "CDC",
+          "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/south-georgia-south-sandwich-islands",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": false,
+        "topics": [
+          "malaria",
+          "yellow_fever",
+          "other"
+        ],
+        "regionIds": [],
+        "reason": "Die Beratung erfordert die genaue Seeroute, den konkreten Expeditionsort und die tatsächlichen Transitziele.",
+        "sourceUrls": [
+          "https://gov.gs/how-to-visit/",
+          "https://www.gov.uk/foreign-travel-advice/south-georgia-and-south-sandwich-islands/health",
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/south-georgia-south-sandwich-islands"
+        ],
+        "otherRegionalFactors": [
+          "Die CDC empfehlen ungeimpften Reisenden Hepatitis A. Alter, Impfstatus und weitere Reiseetappen bei der Beratung berücksichtigen.",
+          "Die medizinische Evakuierung vorab mit dem Veranstalter klären. Öffentliche medizinische Versorgung steht vor Ort nicht zur Verfügung."
+        ]
+      }
+    },
+    "TF": {
+      "name": "Französische Süd- und Antarktisgebiete",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [],
+        "riskBased": [],
+        "entryRequirements": [
+          "Die Zugangsregeln hängen vom Distrikt ab. Für Crozet, Kerguelen und Saint-Paul/Amsterdam sind private Anlandungen nur in begründeten Ausnahmefällen möglich. Für die Îles Éparses ist eine vorherige Genehmigung erforderlich.",
+          "Für Terre Adélie und die Anreisehäfen die jeweils geltenden Genehmigungen und Einreiseanforderungen separat prüfen."
+        ],
+        "routeDependent": [
+          "Vor der Beratung Distrikt, Route und Anlandungen angeben. Zum Gebiet gehören sowohl antarktische und subantarktische Ziele als auch tropische Inseln im Indischen Ozean.",
+          "Standardimpfschutz, Impfbedarf der Zwischenziele und Rettungslogistik mit der zuständigen Expeditionsstelle abstimmen."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "uncertain",
+        "preventionType": "regional_assessment_required",
+        "regions": [],
+        "medicationName": null,
+        "clinicalRecommendation": "Für das gesamte Gebiet lässt sich aus den geprüften Quellen keine einheitliche Malariaempfehlung ableiten. Die tropischen Îles Éparses und mögliche Zwischenstopps sind gesondert zu beurteilen.",
+        "sourceLinks": [
+          {
+            "label": "Gesundheits- und Gebietsinformationen",
+            "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/antarctique/conseils-aux-voyageurs-sante",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Deutsche Botschaft Paris – Rechts- und Konsularabteilung",
+            "address": "28 rue Marbeau, 75116 Paris",
+            "phone": "+33 1 53 83 45 00",
+            "emergency": null,
+            "scope": "Konsularische Zuständigkeit für den konkreten Distrikt bei der Botschaft erfragen. Für Zugangsgenehmigungen die französische Gebietsverwaltung kontaktieren.",
+            "url": "https://allemagneenfrance.diplo.de/fr-de/vertretungen"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.outre-mer.gouv.fr/territoires/terres-australes-et-antarctiques-francaises",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.outre-mer.gouv.fr/territoires/terres-australes-et-antarctiques-francaises",
+          "https://www.diplomatie.gouv.fr/fr/information-par-pays/antarctique/conseils-aux-voyageurs-sante",
+          "https://sante.gouv.fr/prevention-en-sante/sante-des-populations/article/recommandations-sanitaires-pour-les-voyageurs",
+          "https://taaf.fr/acceder-aux-territoires/demandes-dactivites-et-dacces/acces-et-mouillage-dans-les-australes/",
+          "https://taaf.fr/acceder-aux-territoires/demandes-dactivites-et-dacces/acces-et-mouillage-dans-les-eparses/",
+          "https://taaf.fr/acceder-aux-territoires/demandes-dactivites-et-dacces/acces-et-mouillage-en-antarctique/",
+          "https://allemagneenfrance.diplo.de/fr-de/vertretungen"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.outre-mer.gouv.fr/territoires/terres-australes-et-antarctiques-francaises",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/antarctique/conseils-aux-voyageurs-sante",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://sante.gouv.fr/prevention-en-sante/sante-des-populations/article/recommandations-sanitaires-pour-les-voyageurs",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://taaf.fr/acceder-aux-territoires/demandes-dactivites-et-dacces/acces-et-mouillage-dans-les-australes/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://taaf.fr/acceder-aux-territoires/demandes-dactivites-et-dacces/acces-et-mouillage-dans-les-eparses/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://taaf.fr/acceder-aux-territoires/demandes-dactivites-et-dacces/acces-et-mouillage-en-antarctique/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://allemagneenfrance.diplo.de/fr-de/vertretungen",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Die französischen Verwaltungshinweise beschreiben den Zugang nach Distrikt. Die geprüften Gesundheitsquellen liefern keine einheitliche, für alle Distrikte anwendbare Malariabewertung."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "vaccinationBasis": {
+          "authority": "HCSP",
+          "url": "https://sante.gouv.fr/prevention-en-sante/sante-des-populations/article/recommandations-sanitaires-pour-les-voyageurs",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": false,
+        "topics": [
+          "malaria",
+          "yellow_fever",
+          "other"
+        ],
+        "regionIds": [],
+        "reason": "Die Beratung erfordert die genaue Seeroute, den konkreten Expeditionsort und die tatsächlichen Transitziele.",
+        "sourceUrls": [
+          "https://www.outre-mer.gouv.fr/territoires/terres-australes-et-antarctiques-francaises",
+          "https://www.diplomatie.gouv.fr/fr/information-par-pays/antarctique/conseils-aux-voyageurs-sante",
+          "https://sante.gouv.fr/prevention-en-sante/sante-des-populations/article/recommandations-sanitaires-pour-les-voyageurs",
+          "https://taaf.fr/acceder-aux-territoires/demandes-dactivites-et-dacces/acces-et-mouillage-dans-les-australes/",
+          "https://taaf.fr/acceder-aux-territoires/demandes-dactivites-et-dacces/acces-et-mouillage-dans-les-eparses/",
+          "https://taaf.fr/acceder-aux-territoires/demandes-dactivites-et-dacces/acces-et-mouillage-en-antarctique/"
+        ],
+        "otherRegionalFactors": [
+          "Vor der Beratung Distrikt, Route und Anlandungen angeben. Zum Gebiet gehören sowohl antarktische und subantarktische Ziele als auch tropische Inseln im Indischen Ozean.",
+          "Standardimpfschutz, Impfbedarf der Zwischenziele und Rettungslogistik mit der zuständigen Expeditionsstelle abstimmen."
+        ]
+      }
+    },
+    "HM": {
+      "name": "Heard- und McDonaldinseln",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [],
+        "riskBased": [],
+        "entryRequirements": [
+          "Der Zugang zum australischen Schutzgebiet ist genehmigungspflichtig. Das Australian Antarctic Program verlangt für geplante Aktivitäten die Einreichung des Antrags mindestens fünf Monate vorher.",
+          "Impf- und Einreiseanforderungen für die Anreisehäfen und Zwischenziele separat prüfen."
+        ],
+        "routeDependent": [
+          "Für eine genehmigte Expedition Kälteschutz, medizinische Eignung, Bordversorgung und Evakuierung im Vorfeld mit der Expeditionsleitung klären."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "uncertain",
+        "preventionType": "regional_assessment_required",
+        "regions": [],
+        "medicationName": null,
+        "clinicalRecommendation": "Für die Inseln selbst liegen in den geprüften Quellen keine spezifischen reisemedizinischen Malariadaten vor. Die Prophylaxe richtet sich nach den tatsächlichen An- und Abreiseetappen.",
+        "sourceLinks": [
+          {
+            "label": "Gesundheits- und Gebietsinformationen",
+            "url": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Deutsche Botschaft Canberra – konsularische Anlaufstelle in Australien",
+            "address": "119 Empire Circuit, Yarralumla ACT 2600, Australien",
+            "phone": "+61 2 6270 1911",
+            "emergency": null,
+            "scope": "Konsularische Zuständigkeit vorab klären. Vor Ort übernimmt die Expeditionsleitung die Notfallkoordination.",
+            "url": "https://australien.diplo.de/au-de/ueber-uns/botschaft"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/permits/",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/permits/",
+          "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/",
+          "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Reiseimpfungen/reiseimpfung_inhalt.html",
+          "https://australien.diplo.de/au-de/ueber-uns/botschaft"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/permits/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Reiseimpfungen/reiseimpfung_inhalt.html",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://australien.diplo.de/au-de/ueber-uns/botschaft",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Abgelegenes subantarktisches Schutzgebiet. Für die medizinische Vorbereitung sind die konkreten Expeditionsbedingungen und die Entfernung zur Versorgung entscheidend."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Reiseimpfungen/reiseimpfung_inhalt.html",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": false,
+        "topics": [
+          "malaria",
+          "yellow_fever",
+          "other"
+        ],
+        "regionIds": [],
+        "reason": "Die Beratung erfordert die genaue Seeroute, den konkreten Expeditionsort und die tatsächlichen Transitziele.",
+        "sourceUrls": [
+          "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/permits/",
+          "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/",
+          "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Reiseimpfungen/reiseimpfung_inhalt.html"
+        ],
+        "otherRegionalFactors": [
+          "Für eine genehmigte Expedition Kälteschutz, medizinische Eignung, Bordversorgung und Evakuierung im Vorfeld mit der Expeditionsleitung klären."
         ]
       }
     }

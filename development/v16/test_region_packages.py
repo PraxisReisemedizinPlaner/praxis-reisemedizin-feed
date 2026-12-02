@@ -68,11 +68,12 @@ class CountryPackageTests(unittest.TestCase):
         self.assertEqual(rows["PG-LOWLAND"]["clinicalStatus"], "source_based")
         self.assertEqual(rows["PG-HIGHLAND"]["clinicalStatus"], "source_conflict")
         self.assertNotIn("malaria", rows["PG-HIGHLAND"])
-        for row in rows.values():
-            if row["country"] in {"GF", "GY", "MG", "EH"}:
-                self.assertEqual(row["clinicalStatus"], "source_unavailable")
-                self.assertNotIn("malaria", row)
-                self.assertNotIn("sourceNotice", row)
+        self.assertEqual(rows["GF-CAYENNE"]["malaria"]["riskLevel"], "none")
+        self.assertEqual(rows["GF-KOUROU"]["clinicalStatus"], "source_conflict")
+        self.assertNotIn("malaria", rows["GF-KOUROU"])
+        self.assertEqual(rows["GY-CITIES"]["malaria"]["preventionType"], "exposure_only")
+        self.assertEqual(rows["MG-CAPITAL"]["clinicalStatus"], "source_conflict")
+        self.assertNotIn("malaria", rows["MG-CAPITAL"])
 
     def test_withdrawn_or_expired_country_suppresses_only_that_country(self):
         for status in ("withdrawn","expired"):
