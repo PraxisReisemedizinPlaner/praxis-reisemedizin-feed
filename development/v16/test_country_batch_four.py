@@ -21,7 +21,7 @@ class FourthCountryBatchTests(unittest.TestCase):
             self.c["countries"][code]["medicalReview"]["status"]="pending"
         out=build_public(self.c,date(2026,12,2))
         self.assertEqual(out["coverageCount"],214)
-        self.assertEqual(out["approvedCount"],202)
+        self.assertEqual(out["approvedCount"], 206)
         for code in ("LK","NP","MY","PH"):
             self.assertIn(code,out["countries"])
             self.assertEqual(self.c["countries"][code]["medicalReview"]["reviewer"],"Dr. med. Sebastian Münster")

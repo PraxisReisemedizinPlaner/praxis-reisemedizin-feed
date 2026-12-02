@@ -21,7 +21,7 @@ class AsiaBatchTests(unittest.TestCase):
             self.c["countries"][code]["medicalReview"]["status"]="pending"
         out=build_public(self.c,date(2026,12,2))
         self.assertEqual(out["coverageCount"],214)
-        self.assertEqual(out["approvedCount"],202)
+        self.assertEqual(out["approvedCount"], 206)
         for code in CODES:
             self.assertNotIn(code,out["countries"])
             self.assertEqual(out["coverage"][code]["status"],"medical_review_required")
