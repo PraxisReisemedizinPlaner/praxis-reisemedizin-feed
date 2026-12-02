@@ -17,7 +17,7 @@ class SixthCountryBatchTests(unittest.TestCase):
         self.s=read("region_source_packages_v2.json")
     def test_approved_batch_and_review_preview(self):
         out=build_public(self.c,date(2026,11,30))
-        self.assertEqual(out["coverageCount"],210)
+        self.assertEqual(out["coverageCount"],214)
         self.assertEqual(out["approvedCount"],206)
         for code in CODES:
             self.assertIn(code,out["countries"])
@@ -109,10 +109,16 @@ class SixthCountryBatchTests(unittest.TestCase):
         for code in ("XK", "VA", "UA", "BY"):
             self.assertIn("<article id='" + code + "'>", europe_preview)
             self.assertIn(code, out["countries"])
-        next_preview = render(self.c)
+        released = build_public(self.c, date(2026, 12, 2))
+        previous_preview = render(self.c, ("MV", "BN", "TL", "SR"))
         for code in ("MV", "BN", "TL", "SR"):
-            self.assertIn("<article id='" + code + "'>", next_preview)
+            self.assertIn("<article id='" + code + "'>", previous_preview)
+            self.assertIn(code, released["countries"])
             self.assertNotIn(code, out["countries"])
+        next_preview = render(self.c)
+        for code in ("CN", "TM", "RU", "SJ"):
+            self.assertIn("<article id='" + code + "'>", next_preview)
+            self.assertNotIn(code, released["countries"])
         self.assertTrue(self.c["countries"]["KM"]["routeAssessment"]["regionalSelectionRequired"])
         bhutan_south = next(row for row in self.s["regions"] if row["id"] == "BT-SOUTH")
         self.assertEqual(bhutan_south["status"], "source_conflict")
@@ -137,7 +143,7 @@ class SixthCountryBatchTests(unittest.TestCase):
                 self.assertNotIn("malaria",r)
                 self.assertNotIn("sourceNotice",r)
     def test_routes_and_evidence_are_complete(self):
-        self.assertEqual(validate_all(self.c,self.g,self.s),210)
+        self.assertEqual(validate_all(self.c,self.g,self.s),214)
         self.assertEqual(sum(r["country"] in CODES for r in self.g["regions"]),12)
         for code in ("NA","BW"):
             self.assertTrue(self.c["countries"][code]["routeAssessment"]["regionalSelectionRequired"])

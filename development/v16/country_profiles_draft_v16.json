@@ -3,7 +3,7 @@
   "dataset": "praxis-dr-muenster-reisecheck-country-profiles",
   "edition": "v16-development-2026-11-11",
   "mode": "DRAFT_ONLY_NOT_CONNECTED_TO_LIVE_WEBSITE",
-  "countryCount": 210,
+  "countryCount": 214,
   "policy": {
     "approvedProfilesOnly": true,
     "legacySuggestionsMustNeverBePublished": true,
@@ -37468,11 +37468,30 @@
     "MV": {
       "name": "Malediven",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/malediven-node/maledivensicherheit/220382",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://colombo.diplo.de/lk-en/about-us/1438060-1438060",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -37480,7 +37499,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Hepatitis A"
         ],
@@ -37500,7 +37519,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "none",
         "preventionType": "none",
         "regions": [],
@@ -37520,7 +37539,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Botschaft Colombo",
@@ -37535,7 +37554,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-11-30",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/service/laender/malediven-node/maledivensicherheit/220382",
         "evidenceLinks": [
@@ -37567,14 +37586,14 @@
           "Eine Dengue-Impfung kommt nach STIKO ab vier Jahren bei labordiagnostisch gesicherter früherer Dengue-Infektion und entsprechendem Reiserisiko infrage."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "vaccinationBasis": {
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-11-30"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-11-30",
         "regionalSelectionRequired": false,
@@ -37596,11 +37615,36 @@
     "BN": {
       "name": "Brunei Darussalam",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/bruneidarussalam-node/bruneidarussalamsicherheit-224526",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/bruneidarussalam-node/bruneidarussalam-224530",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.cdc.gov/malaria/travelers/country_table/b.html",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -37608,7 +37652,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Hepatitis A"
         ],
@@ -37628,7 +37672,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "present",
         "preventionType": "exposure_only",
         "regions": [
@@ -37655,7 +37699,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Botschaft Bandar Seri Begawan",
@@ -37670,7 +37714,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-11-30",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/service/laender/bruneidarussalam-node/bruneidarussalamsicherheit-224526",
         "evidenceLinks": [
@@ -37710,14 +37754,14 @@
           "Das Auswärtige Amt nennt bei besonderer Exposition auch Typhus und Tollwut. Die STIKO-DTG-Tabelle führt dafür keine routinemäßige Impfempfehlung auf."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "vaccinationBasis": {
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-11-30"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-11-30",
         "regionalSelectionRequired": false,
@@ -37741,11 +37785,36 @@
     "TL": {
       "name": "Timor-Leste",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/timorlestesicherheit-221388",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/deutsche-auslandsvertretungen/timorleste-221372",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.who.int/news/item/24-07-2025-timor-leste-certified-malaria-free-by-who",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -37753,7 +37822,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Hepatitis A"
         ],
@@ -37774,7 +37843,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "none",
         "preventionType": "none",
         "regions": [],
@@ -37799,7 +37868,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Botschaft Jakarta",
@@ -37814,7 +37883,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-11-30",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/timorlestesicherheit-221388",
         "evidenceLinks": [
@@ -37854,14 +37923,14 @@
           "Tollwutimpfung bei entsprechender Exposition und erschwertem Zugang zur Versorgung frühzeitig besprechen. Das Auswärtige Amt weist auf die begrenzte Verfügbarkeit von Tollwutimpfstoffen und Immunglobulinen hin."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "vaccinationBasis": {
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-11-30"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-11-30",
         "regionalSelectionRequired": false,
@@ -37883,11 +37952,36 @@
     "SR": {
       "name": "Suriname",
       "medicalReview": {
-        "status": "pending",
-        "reviewer": null,
-        "reviewedAt": null,
-        "nextReviewDate": null,
-        "approvedSources": []
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-02",
+        "nextReviewDate": "2027-01-15",
+        "approvedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/suriname-node/surinamesicherheit-220450",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/suriname-node/suriname-220452",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.who.int/news/item/30-06-2025-suriname-certified-malaria-free-by-who",
+            "checkedAt": "2026-11-30",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ]
       },
       "legacySnapshot": {
         "capturedFrom": "Independent official-source research",
@@ -37895,7 +37989,7 @@
         "important": "Provenance only."
       },
       "vaccineAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "forAll": [
           "Gelbfieber",
           "Hepatitis A"
@@ -37915,7 +38009,7 @@
         ]
       },
       "malariaAssessment": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "riskLevel": "none",
         "preventionType": "none",
         "regions": [],
@@ -37940,7 +38034,7 @@
         ]
       },
       "missions": {
-        "status": "prepared_for_review",
+        "status": "approved",
         "verifiedEntries": [
           {
             "title": "Deutsche Botschaft Port-of-Spain",
@@ -37955,7 +38049,7 @@
       "sourceReview": {
         "researchReady": true,
         "researchCheckedAt": "2026-11-30",
-        "reviewedAt": null,
+        "reviewedAt": "2026-12-02",
         "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "externalCountryInformation": "https://www.auswaertiges-amt.de/de/service/laender/suriname-node/surinamesicherheit-220450",
         "evidenceLinks": [
@@ -37995,14 +38089,14 @@
           "Das Auswärtige Amt nennt zusätzlich die Tollwutimpfung bei individueller Indikation. Tierkontakt und Zugang zu medizinischer Versorgung einbeziehen."
         ],
         "proposedNextReviewDate": "2027-01-15",
-        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "warning": "Länderpaket ärztlich freigegeben.",
         "vaccinationBasis": {
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-11-30"
         }
       },
-      "publicationAllowed": false,
+      "publicationAllowed": true,
       "routeAssessment": {
         "assessedAt": "2026-11-30",
         "regionalSelectionRequired": false,
@@ -38018,6 +38112,569 @@
         ],
         "otherRegionalFactors": [
           "Die STIKO-DTG empfiehlt die Gelbfieberimpfung für Suriname wegen des landesweiten Risikos alters- und indikationsgerecht auch bei direkter Einreise. Bei Weiterreise können andere Länder einen Nachweis verlangen."
+        ]
+      }
+    },
+    "CN": {
+      "name": "China",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [
+          "Hepatitis A"
+        ],
+        "riskBased": [
+          "Chikungunya",
+          "Dengue",
+          "FSME",
+          "Hepatitis B",
+          "Japanische Enzephalitis",
+          "Tollwut",
+          "Typhus"
+        ],
+        "entryRequirements": [
+          "Bei direkter Einreise aus Deutschland sind keine Pflichtimpfungen vorgeschrieben.",
+          "Für Festlandchina wird bei Einreise aus einem Gelbfiebergebiet oder nach mehr als zwölf Stunden Flughafentransit in einem solchen Gebiet ein Gelbfieberimpfnachweis ab neun Monaten verlangt."
+        ],
+        "routeDependent": [
+          "FSME bei Zeckenexposition vor allem im Nordosten prüfen, z. B. in Heilongjiang, Jilin und der Inneren Mongolei. Weitere Herde kommen unter anderem in Xinjiang und Yunnan vor.",
+          "Japanische Enzephalitis nach Region, Saison und Aktivität abklären, besonders bei längeren oder intensiven ländlichen Aufenthalten. Bei Reisen in den Süden aktuelle Dengue- und Chikungunya-Meldungen berücksichtigen."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "none",
+        "preventionType": "none",
+        "regions": [],
+        "medicationName": null,
+        "clinicalRecommendation": "Die WHO hat China 2021 als malariafrei zertifiziert. Die STIKO-DTG-Ländertabelle nennt kein bekanntes Malariarisiko. Für Festlandchina ist keine routinemäßige Malariachemoprophylaxe vorgesehen. Mückenschutz bleibt wegen anderer Infektionen wichtig.",
+        "sourceLinks": [
+          {
+            "label": "STIKO-DTG-Ländertabelle",
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "use": "external_link_only"
+          },
+          {
+            "label": "Auswärtiges Amt",
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/china-node/chinasicherheit/200466",
+            "use": "external_link_only"
+          },
+          {
+            "label": "WHO",
+            "url": "https://www.who.int/news/item/30-06-2021-from-30-million-cases-to-zero-china-is-certified-malaria-free-by-who",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Deutsche Botschaft Peking",
+            "address": "17 Dong Zhi Men Wai Da Jie, Chaoyang District, Beijing 100600",
+            "phone": "+86 10 85 32 90 00",
+            "emergency": null,
+            "scope": "Für Konsularangelegenheiten Nordeingang Sanlitun Xiwujie, Ecke Xindonglu. Zuständigen Konsularbezirk auf der Website prüfen.",
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/china-node/china-200470"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.auswaertiges-amt.de/de/service/laender/china-node/chinasicherheit/200466",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/service/laender/china-node/chinasicherheit/200466",
+          "https://www.auswaertiges-amt.de/de/service/laender/china-node/china-200470",
+          "https://www.who.int/news/item/30-06-2021-from-30-million-cases-to-zero-china-is-certified-malaria-free-by-who"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/china-node/chinasicherheit/200466",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/china-node/china-200470",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.who.int/news/item/30-06-2021-from-30-million-cases-to-zero-china-is-certified-malaria-free-by-who",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Die STIKO-DTG-Ländertabelle nennt kein bekanntes Malariarisiko für China. Die WHO zertifizierte China 2021 als malariafrei. Der allgemeine Hinweis des Auswärtigen Amts zur Notfallselbstbehandlung benennt kein konkretes Risikogebiet in China. Grenzüberschreitende Reisen separat beurteilen.",
+          "Die Dengue-Impfung ist nach STIKO bei entsprechendem Reiserisiko ab vier Jahren nach labordiagnostisch gesicherter früherer Dengue-Infektion zu prüfen."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": false,
+        "topics": [
+          "yellow_fever",
+          "tick_borne",
+          "dengue",
+          "chikungunya",
+          "other"
+        ],
+        "regionIds": [],
+        "reason": "Herkunft, Zwischenstopps und konkrete Exposition auf der Route individuell prüfen.",
+        "sourceUrls": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/service/laender/china-node/chinasicherheit/200466",
+          "https://www.who.int/news/item/30-06-2021-from-30-million-cases-to-zero-china-is-certified-malaria-free-by-who"
+        ],
+        "otherRegionalFactors": [
+          "FSME bei Zeckenexposition vor allem im Nordosten prüfen, z. B. in Heilongjiang, Jilin und der Inneren Mongolei. Weitere Herde kommen unter anderem in Xinjiang und Yunnan vor.",
+          "Japanische Enzephalitis nach Region, Saison und Aktivität abklären, besonders bei längeren oder intensiven ländlichen Aufenthalten. Bei Reisen in den Süden aktuelle Dengue- und Chikungunya-Meldungen berücksichtigen."
+        ]
+      }
+    },
+    "TM": {
+      "name": "Turkmenistan",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [
+          "Hepatitis A"
+        ],
+        "riskBased": [
+          "Hepatitis B",
+          "Tollwut",
+          "Typhus"
+        ],
+        "entryRequirements": [
+          "Bei direkter Einreise aus Deutschland sind keine Pflichtimpfungen vorgeschrieben."
+        ],
+        "routeDependent": [
+          "Bei Aufenthalten außerhalb Aschgabats den Zugang zu medizinischer Versorgung und möglichen Tierkontakt in die Beratung einbeziehen."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "none",
+        "preventionType": "none",
+        "regions": [],
+        "medicationName": null,
+        "clinicalRecommendation": "Die WHO hat Turkmenistan 2010 als malariafrei zertifiziert. Für Turkmenistan ist keine Malariachemoprophylaxe vorgesehen.",
+        "sourceLinks": [
+          {
+            "label": "STIKO-DTG-Ländertabelle",
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "use": "external_link_only"
+          },
+          {
+            "label": "Auswärtiges Amt",
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/turkmenistansicherheit-206774",
+            "use": "external_link_only"
+          },
+          {
+            "label": "WHO",
+            "url": "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Deutsche Botschaft Aschgabat",
+            "address": "Hotel Ak Altyn, Magtymguly Ave., Hydyr Deryayev St., 744 000 Aschgabat",
+            "phone": "+993 12 36 35 15",
+            "emergency": "+993 65 03 35 76",
+            "scope": "Deutschsprachiger Bereitschaftsdienst für Notfälle deutscher Staatsangehöriger außerhalb der Öffnungszeiten.",
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/deutsche-auslandsvertretungen/turkmenistan-206778"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/turkmenistansicherheit-206774",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/turkmenistansicherheit-206774",
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/deutsche-auslandsvertretungen/turkmenistan-206778",
+          "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/turkmenistansicherheit-206774",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/deutsche-auslandsvertretungen/turkmenistan-206778",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Das Auswärtige Amt nennt bei Langzeitaufenthalt oder besonderer Exposition zusätzlich Meningokokken ACWY. Die STIKO-DTG-Ländertabelle führt diese Impfung für Turkmenistan nicht gesondert auf."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": false,
+        "topics": [
+          "other"
+        ],
+        "regionIds": [],
+        "reason": "Herkunft, Zwischenstopps und konkrete Exposition auf der Route individuell prüfen.",
+        "sourceUrls": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/turkmenistansicherheit-206774",
+          "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who"
+        ],
+        "otherRegionalFactors": [
+          "Bei Aufenthalten außerhalb Aschgabats den Zugang zu medizinischer Versorgung und möglichen Tierkontakt in die Beratung einbeziehen."
+        ]
+      }
+    },
+    "RU": {
+      "name": "Russische Föderation",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [
+          "Hepatitis A"
+        ],
+        "riskBased": [
+          "FSME",
+          "Hepatitis B",
+          "Japanische Enzephalitis bei entsprechender Exposition"
+        ],
+        "entryRequirements": [
+          "Das Auswärtige Amt warnt vor Reisen in die Russische Föderation. Aktuelle Reise- und Sicherheitshinweise beachten.",
+          "Die STIKO-DTG-Ländertabelle nennt keine Impfnachweispflicht."
+        ],
+        "routeDependent": [
+          "Bei Zeckenexposition in FSME-Risikogebieten, etwa in Teilen Sibiriens und des südlichen Urals, die Impfung prüfen.",
+          "In der Region Primorje im russischen Fernen Osten bei entsprechender ländlicher Exposition von Juni bis September die Japanische Enzephalitis berücksichtigen."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "none",
+        "preventionType": "none",
+        "regions": [],
+        "medicationName": null,
+        "clinicalRecommendation": "Für das Reiseziel ist kein Malariarisiko bekannt. Eine Malariachemoprophylaxe ist nicht angezeigt.",
+        "sourceLinks": [
+          {
+            "label": "STIKO-DTG-Ländertabelle",
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "use": "external_link_only"
+          },
+          {
+            "label": "Auswärtiges Amt",
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/russischefoederation-node/russischefoederationsicherheit-201536",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Deutsche Botschaft Moskau – Rechts- und Konsularabteilung",
+            "address": "Leninski Prospekt 95a, Moskau",
+            "phone": "+7 495 933 4311",
+            "emergency": null,
+            "scope": "Aktuelle Erreichbarkeit, zuständigen Konsularbezirk und Hinweise zur eingeschränkten Hilfe vorab prüfen.",
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/russischefoederation-node/russischefoederation-201540"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.auswaertiges-amt.de/de/service/laender/russischefoederation-node/russischefoederationsicherheit-201536",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/service/laender/russischefoederation-node/russischefoederationsicherheit-201536",
+          "https://www.auswaertiges-amt.de/de/service/laender/russischefoederation-node/russischefoederation-201540"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/russischefoederation-node/russischefoederationsicherheit-201536",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/service/laender/russischefoederation-node/russischefoederation-201540",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Das Auswärtige Amt nennt Tollwut bei Langzeitaufenthalt oder besonderer Exposition. Die STIKO-DTG-Tabelle sieht keine routinemäßige Tollwutimpfung vor. Konkreten Tierkontakt und Zugang zur Versorgung individuell bewerten."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": false,
+        "topics": [
+          "tick_borne",
+          "other"
+        ],
+        "regionIds": [],
+        "reason": "Herkunft, Zwischenstopps und konkrete Exposition auf der Route individuell prüfen.",
+        "sourceUrls": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/service/laender/russischefoederation-node/russischefoederationsicherheit-201536"
+        ],
+        "otherRegionalFactors": [
+          "Bei Zeckenexposition in FSME-Risikogebieten, etwa in Teilen Sibiriens und des südlichen Urals, die Impfung prüfen.",
+          "In der Region Primorje im russischen Fernen Osten bei entsprechender ländlicher Exposition von Juni bis September die Japanische Enzephalitis berücksichtigen."
+        ]
+      }
+    },
+    "SJ": {
+      "name": "Spitzbergen und Jan Mayen",
+      "medicalReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null,
+        "nextReviewDate": null,
+        "approvedSources": []
+      },
+      "legacySnapshot": {
+        "capturedFrom": "Independent official-source research",
+        "originalCheckedDate": "2026-12-02",
+        "important": "Provenance only."
+      },
+      "vaccineAssessment": {
+        "status": "prepared_for_review",
+        "forAll": [],
+        "riskBased": [
+          "Tollwut bei erwartetem direktem Kontakt mit Wildsäugern auf Spitzbergen",
+          "Hepatitis B bei individueller Indikation"
+        ],
+        "entryRequirements": [
+          "Für Spitzbergen gibt es Grenzkontrollen. Für deutsche Staatsangehörige kommen nach Angaben des Auswärtigen Amts Reisepass oder Personalausweis infrage.",
+          "Für Anlandungen auf Jan Mayen die örtlichen Vorgaben vorab mit dem Veranstalter und den zuständigen Stellen prüfen."
+        ],
+        "routeDependent": [
+          "Für Touren außerhalb der Siedlungen auf Spitzbergen die für die konkrete Route geltenden Melde-, Genehmigungs- und Versicherungsvorgaben beim Gouverneur prüfen.",
+          "Bei Stopps auf dem norwegischen Festland die dortigen Impfempfehlungen, insbesondere FSME bei Zeckenexposition in Risikogebieten, separat prüfen."
+        ]
+      },
+      "malariaAssessment": {
+        "status": "prepared_for_review",
+        "riskLevel": "none",
+        "preventionType": "none",
+        "regions": [],
+        "medicationName": null,
+        "clinicalRecommendation": "Für das Reiseziel ist kein Malariarisiko bekannt. Eine Malariachemoprophylaxe ist nicht angezeigt.",
+        "sourceLinks": [
+          {
+            "label": "STIKO-DTG-Ländertabelle",
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "use": "external_link_only"
+          },
+          {
+            "label": "Auswärtiges Amt",
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/norwegensicherheit-205878",
+            "use": "external_link_only"
+          }
+        ]
+      },
+      "missions": {
+        "status": "prepared_for_review",
+        "verifiedEntries": [
+          {
+            "title": "Deutsche Botschaft Oslo",
+            "address": "Oscars gate 45, 0258 Oslo",
+            "phone": "+47 23 27 54 00",
+            "emergency": "+47 90 85 08 02",
+            "scope": "Deutsche Auslandsvertretung in Norwegen. Für konsularische Fragen zu Spitzbergen und Jan Mayen vorab Kontakt aufnehmen.",
+            "url": "https://oslo.diplo.de/no-de/ueber-uns/2571920-2571920"
+          }
+        ]
+      },
+      "sourceReview": {
+        "researchReady": true,
+        "researchCheckedAt": "2026-12-02",
+        "reviewedAt": null,
+        "rkiTravelVaccination": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "externalCountryInformation": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/norwegensicherheit-205878",
+        "evidenceLinks": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/norwegensicherheit-205878",
+          "https://oslo.diplo.de/no-de/ueber-uns/2571920-2571920",
+          "https://www.sysselmesteren.no/en/rabies/",
+          "https://www.sysselmesteren.no/en/travel-in-svalbard/application-and-registration-requirement-for-trips-to-svalbard/",
+          "https://jan.mayen.no/"
+        ],
+        "proposedSources": [
+          {
+            "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/norwegensicherheit-205878",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://oslo.diplo.de/no-de/ueber-uns/2571920-2571920",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.sysselmesteren.no/en/rabies/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.sysselmesteren.no/en/travel-in-svalbard/application-and-registration-requirement-for-trips-to-svalbard/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://jan.mayen.no/",
+            "checkedAt": "2026-12-02",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "researchNotes": [
+          "Die norwegische Gesundheitsbehörde empfiehlt eine Tollwutimpfung für Personen mit erwartetem direktem Kontakt zu Wildsäugern auf Spitzbergen. Wildtiere nicht anfassen oder füttern.",
+          "Die STIKO-DTG-Ländertabelle führt Norwegen. Die Angaben zu den Inseln sind mit den zuständigen norwegischen Stellen ergänzt."
+        ],
+        "proposedNextReviewDate": "2027-01-15",
+        "warning": "Ärztliche Länderfreigabe steht aus.",
+        "vaccinationBasis": {
+          "authority": "STIKO",
+          "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "checkedAt": "2026-12-02"
+        }
+      },
+      "publicationAllowed": false,
+      "routeAssessment": {
+        "assessedAt": "2026-12-02",
+        "regionalSelectionRequired": false,
+        "topics": [
+          "other"
+        ],
+        "regionIds": [],
+        "reason": "Herkunft, Zwischenstopps und konkrete Exposition auf der Route individuell prüfen.",
+        "sourceUrls": [
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/norwegensicherheit-205878",
+          "https://www.sysselmesteren.no/en/rabies/",
+          "https://www.sysselmesteren.no/en/travel-in-svalbard/application-and-registration-requirement-for-trips-to-svalbard/",
+          "https://jan.mayen.no/"
+        ],
+        "otherRegionalFactors": [
+          "Für Touren außerhalb der Siedlungen auf Spitzbergen die für die konkrete Route geltenden Melde-, Genehmigungs- und Versicherungsvorgaben beim Gouverneur prüfen.",
+          "Bei Stopps auf dem norwegischen Festland die dortigen Impfempfehlungen, insbesondere FSME bei Zeckenexposition in Risikogebieten, separat prüfen."
         ]
       }
     }

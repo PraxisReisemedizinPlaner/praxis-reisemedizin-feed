@@ -15,9 +15,9 @@ REGION=json.loads((HERE/"region_profiles_draft_v1.json").read_text(encoding="utf
 COUNTRIES=json.loads((HERE/"country_profiles_draft_v16.json").read_text(encoding="utf-8"))
 PACKAGES=json.loads((HERE/"region_source_packages_v2.json").read_text(encoding="utf-8"))
 regions=build_public_regions(REGION,COUNTRIES,PACKAGES,date(2026,11,30))
-countries=build_countries(COUNTRIES,date(2026,11,30))
+countries=build_countries(COUNTRIES,date(2026,12,2))
 assert regions["sourceBasedCount"] == 67
-assert countries["approvedCount"] == 206
+assert countries["approvedCount"] == 210
 
 def intercept(route):
     url=route.request.url
