@@ -2,6 +2,7 @@
 """Browser smoke tests for V23 geo-autocomplete and regional clinical gating."""
 import json
 from datetime import date
+from test_fixture_dates import catalogue_date
 from pathlib import Path
 # Playwright is imported only for the separately installed browser smoke step.
 
@@ -13,7 +14,7 @@ ROOT=HERE.parents[1]
 REGION=json.loads((HERE/"region_profiles_draft_v1.json").read_text(encoding="utf-8"))
 COUNTRIES=json.loads((HERE/"country_profiles_draft_v16.json").read_text(encoding="utf-8"))
 regions=build_public_regions(REGION,COUNTRIES,date(2026,11,21))
-countries=build_countries(COUNTRIES,date(2026,12,2))
+countries=build_countries(COUNTRIES,catalogue_date())
 assert regions["regionalApprovedCount"] == 25
 assert countries["approvedCount"] == 250
 
