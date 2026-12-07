@@ -1,5 +1,6 @@
 import copy
 from datetime import date
+from test_fixture_dates import catalogue_date
 import json
 from pathlib import Path
 import unittest
@@ -16,7 +17,7 @@ class RoutePlanningTests(unittest.TestCase):
         self.g=read("region_profiles_draft_v1.json")
         self.s=read("region_source_packages_v2.json")
     def regions(self,c=None):
-        return build_public_regions(self.g,c or self.c,self.s,date(2026,11,20))
+        return build_public_regions(self.g,c or self.c,self.s,catalogue_date())
     def test_all_countries_have_explicit_route_decision(self):
         self.assertEqual(validate_all(self.c,self.g,self.s),250)
         for code in ("TH","ID","IN","TZ","KE","VN","GR","PT","IT"):
@@ -37,7 +38,7 @@ class RoutePlanningTests(unittest.TestCase):
         self.assertEqual(rows["VN-HANOI"]["malaria"]["riskLevel"],"none")
     def test_future_country_without_regional_decision_is_blocked(self):
         del self.c["countries"]["IN"]["routeAssessment"]
-        with self.assertRaises(ValueError): build_public(self.c,date(2026,12,2))
+        with self.assertRaises(ValueError): build_public(self.c,catalogue_date())
     def test_required_country_without_regions_is_blocked(self):
         self.c["countries"]["IN"]["routeAssessment"]["regionIds"]=[]
         with self.assertRaises(ValueError): validate_all(self.c,self.g,self.s)
@@ -51,7 +52,7 @@ class RoutePlanningTests(unittest.TestCase):
         for code in ("ES","IT","GR","PT"):
             self.c["countries"][code]["publicationAllowed"]=False
             self.c["countries"][code]["medicalReview"]["status"]="pending"
-        out=build_public(self.c,date(2026,12,2))
+        out=build_public(self.c,catalogue_date())
         self.assertEqual(out["approvedCount"],246)
         for code in ("ES","IT","GR","PT"):
             self.assertNotIn(code,out["countries"])
@@ -60,7 +61,7 @@ class RoutePlanningTests(unittest.TestCase):
                 self.assertNotIn("malaria",row)
                 self.assertNotIn("sourceNotice",row)
     def test_four_european_packages_are_medically_approved(self):
-        out=build_public(self.c,date(2026,12,2))
+        out=build_public(self.c,catalogue_date())
         self.assertEqual(out["approvedCount"],250)
         for code in ("ES","IT","GR","PT"):
             self.assertIn(code,out["countries"])
@@ -89,13 +90,18 @@ class RoutePlanningTests(unittest.TestCase):
         self.assertIn("geschlossen",rows["IT-ROME"]["sourceNotice"])
         self.assertIn("ab 12 Jahren",str(p["sourceReview"]["detailedRouteEvidence"]))
         self.assertNotIn("malaria",rows["IT-ROME"])
-        stale=build_public_regions(self.g,self.c,self.s,date(2026,11,21))
+        from datetime import timedelta
+        # Expire only the tested source; keep the parent country approval valid.
+        stale_sources=copy.deepcopy(self.s)
+        rome_source=next(r for r in stale_sources["regions"] if r["id"]=="IT-ROME")
+        rome_source["nextSourceCheckDate"]=(catalogue_date()-timedelta(days=1)).isoformat()
+        stale=build_public_regions(self.g,self.c,stale_sources,catalogue_date())
         rome=next(r for r in stale["regions"] if r["id"]=="IT-ROME")
         self.assertNotIn("sourceNotice",rome)
         self.assertEqual(rome["clinicalStatus"],"source_unavailable")
         preview=render(self.c,codes=("ES","IT","GR","PT"))
         self.assertIn("Friaul-Julisch",preview)
-        self.assertEqual(p["sourceReview"]["regionalReviewUntil"],"2026-11-20")
+        self.assertEqual(p["sourceReview"]["regionalReviewUntil"],next(r["nextSourceCheckDate"] for r in self.s["regions"] if r["id"]=="IT-ROME"))
     def test_four_country_package_ready_for_single_medical_decision(self):
         c=copy.deepcopy(self.c)
         for code in ("ES","IT","GR","PT"):
@@ -106,11 +112,22 @@ class RoutePlanningTests(unittest.TestCase):
             p["publicationAllowed"]=True
             for field in ("vaccineAssessment","malariaAssessment","missions"):
                 p[field]["status"]="approved"
-        self.assertEqual(build_public(c,date(2026,12,2))["approvedCount"],250)
+        self.assertEqual(build_public(c,catalogue_date())["approvedCount"],250)
         rows={r["id"]:r for r in self.regions(c)["regions"]}
         self.assertIn("Dengue",rows["PT-MADEIRA"]["malaria"]["clinicalRecommendation"])
         self.assertIn("Dengue",c["countries"]["PT"]["vaccineAssessment"]["routeDependent"][0])
         self.assertEqual(c["countries"]["IT"]["vaccineAssessment"]["forAll"],[])
         html=render(self.c,codes=("ES","IT","GR","PT"))
         for name in ("Spanien","Italien","Griechenland","Portugal"): self.assertIn(name,html)
+    def test_reviewed_national_health_sources_remain_publishable(self):
+        rows={r["id"]:r for r in self.regions()["regions"]}
+        for rid in ("CH-TI","CR-NORTHWEST","CR-OTHER"):
+            self.assertEqual(rows[rid]["clinicalStatus"],"route_required",rid)
+            self.assertIn("außerhalb des Nordwestens" if rid=="CR-OTHER" else "Chikungunya",rows[rid]["sourceNotice"])
+            self.assertNotIn("malaria",rows[rid])
+        from export_public_regions_v2 import source_url
+        self.assertTrue(source_url("https://www.bag.admin.ch/de/chikungunya-fieber"))
+        self.assertTrue(source_url("https://www.ministeriodesalud.go.cr/"))
+        self.assertFalse(source_url("https://www.bag.admin.ch.example.com/"))
+        self.assertFalse(source_url("https://dtg.org/"))
 if __name__=="__main__":unittest.main()
