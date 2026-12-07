@@ -1,5 +1,6 @@
 import copy
 from datetime import date
+from test_fixture_dates import catalogue_date
 import json
 from pathlib import Path
 import unittest
@@ -19,7 +20,7 @@ class AsiaBatchTests(unittest.TestCase):
         for code in CODES:
             self.c["countries"][code]["publicationAllowed"]=False
             self.c["countries"][code]["medicalReview"]["status"]="pending"
-        out=build_public(self.c,date(2026,12,2))
+        out=build_public(self.c,catalogue_date())
         self.assertEqual(out["coverageCount"],250)
         self.assertEqual(out["approvedCount"], 246)
         for code in CODES:
@@ -47,7 +48,7 @@ class AsiaBatchTests(unittest.TestCase):
                 "reviewedAt":"2026-11-15","nextReviewDate":"2027-01-15",
                 "approvedSources":p["sourceReview"]["proposedSources"]}
             for f in ("vaccineAssessment","malariaAssessment","missions"):p[f]["status"]="approved"
-        self.assertEqual(build_public(self.c,date(2026,12,2))["approvedCount"],250)
+        self.assertEqual(build_public(self.c,catalogue_date())["approvedCount"],250)
         rows={r["id"]:r for r in build_public_regions(self.g,self.c,self.s,date(2026,11,21))["regions"]}
         for rid in ("NP-WEST-LOW","MY-BORNEO-FOREST","PH-PALAWAN-N","PH-CEBU"):
             self.assertEqual(rows[rid]["clinicalStatus"],"source_conflict")
