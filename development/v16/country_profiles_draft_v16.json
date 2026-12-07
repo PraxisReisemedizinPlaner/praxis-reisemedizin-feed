@@ -1899,13 +1899,13 @@
           },
           {
             "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
-            "checkedAt": "2026-11-15",
+            "checkedAt": "2026-12-07",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
           {
             "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
-            "checkedAt": "2026-11-15",
+            "checkedAt": "2026-12-07",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -1917,7 +1917,13 @@
           },
           {
             "url": "https://www.epicentro.iss.it/arbovirosi/js/arbo.html",
-            "checkedAt": "2026-11-15",
+            "checkedAt": "2026-12-07",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04",
+            "checkedAt": "2026-12-07",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           }
@@ -1990,7 +1996,8 @@
           "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
           "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-11-13",
-          "https://www.epicentro.iss.it/arbovirosi/js/arbo.html"
+          "https://www.epicentro.iss.it/arbovirosi/js/arbo.html",
+          "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04"
         ],
         "proposedSources": [
           {
@@ -2019,13 +2026,13 @@
           },
           {
             "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
-            "checkedAt": "2026-11-15",
+            "checkedAt": "2026-12-07",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
           {
             "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
-            "checkedAt": "2026-11-15",
+            "checkedAt": "2026-12-07",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -2037,15 +2044,22 @@
           },
           {
             "url": "https://www.epicentro.iss.it/arbovirosi/js/arbo.html",
-            "checkedAt": "2026-11-15",
+            "checkedAt": "2026-12-07",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04",
+            "checkedAt": "2026-12-07",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           }
         ],
         "researchNotes": [
           "Impfzuordnung nach STIKO-Reiseimpftabelle 2026: keine allgemeine Hepatitis-A-Reiseimpfempfehlung für dieses Land. Das Auswärtige Amt empfiehlt Hepatitis A abweichend; persönliche Indikationen, konkrete Exposition und aktuelle Ausbrüche gesondert ärztlich prüfen.",
-          "Italien regional erfassen: Chikungunya hängt vom aktuell betroffenen Ort und Reisezeitraum ab. Laut ECDC (Datenstand 11.11.2026) ist der 2026 gemeldete Cluster in Rom geschlossen. Ein historischer Ausbruch begründet keine aktuelle Impfempfehlung. Für eine Reise in ein Gebiet mit aktuellem Chikungunya-Ausbruch empfiehlt die STIKO die Impfung ab 12 Jahren; Impfstoffwahl und Kontraindikationen ärztlich prüfen. Vor Abreise aktuelle Meldungen erneut abgleichen.",
-          "FSME: Expositionsabhängige Impfindikation insbesondere in Venetien (Belluneser Alpen), Friaul-Julisch Venetien und Trentino-Südtirol prüfen; keine pauschale Empfehlung für ganz Italien."
+          "Italien regional erfassen: Chikungunya hängt vom aktuell betroffenen Ort und Reisezeitraum ab. Laut ECDC (Datenstand 02.12.2026) ist der 2026 gemeldete Cluster in Rom geschlossen. Ein historischer Ausbruch begründet keine aktuelle Impfempfehlung. Für eine Reise in ein Gebiet mit aktuellem Chikungunya-Ausbruch empfiehlt die STIKO die Impfung ab 12 Jahren; Impfstoffwahl und Kontraindikationen ärztlich prüfen. Vor Abreise aktuelle Meldungen erneut abgleichen.",
+          "FSME: Expositionsabhängige Impfindikation insbesondere in Venetien (Belluneser Alpen), Friaul-Julisch Venetien und Trentino-Südtirol prüfen; keine pauschale Empfehlung für ganz Italien.",
+          "Gezielte regionale Nachprüfung 07.12.2026: ECDC-Bericht vom 04.12.2026 (Datenstand 02.12.2026): Der einzige 2026 lokal erworbene Chikungunya-Fall in Italien betraf Rom; der Cluster ist geschlossen. ISS bestätigt mit Stand 01.12.2026 einen autochthonen Fall. Aktuelle Meldungen vor Abreise erneut prüfen; die saisonale ECDC-Wochenberichterstattung endet 2026."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket einschließlich der gezeigten Quellenabweichungen und regionalen Hinweise durch Dr. med. Sebastian Münster freigegeben.",
@@ -2056,8 +2070,8 @@
           "sourceDifference": "AA nennt Hepatitis A als Reiseimpfung; diese Aussage wird nicht als allgemeine STIKO-Empfehlung ausgegeben."
         },
         "regionalReview": [
-          "Rom (Stadt): Rom: Chikungunya-Cluster laut ECDC vom 11.11.2026 geschlossen. Vor Abreise aktuelle Lage prüfen.",
-          "Latium / Lazio (Region): Latium: genaue Orte angeben. Rom-Cluster laut ECDC vom 11.11.2026 geschlossen; aktuelle örtliche Lage vor Abreise prüfen.",
+          "Rom (Stadt): Rom: Chikungunya-Cluster laut ECDC vom 02.12.2026 geschlossen. Vor Abreise aktuelle Lage prüfen.",
+          "Latium / Lazio (Region): Latium: genaue Orte angeben. Rom-Cluster laut ECDC vom 02.12.2026 geschlossen; aktuelle örtliche Lage vor Abreise prüfen.",
           "Emilia-Romagna (Region): Emilia-Romagna: Gemeinde und Reisezeitpunkt für aktuelle Chikungunya-Meldungen abgleichen.",
           "Venetien / Veneto (Region): Belluneser Alpen: FSME bei Naturaufenthalten prüfen. Für Chikungunya aktuelle örtliche Meldungen beachten.",
           "Toskana / Toscana (Region): Toskana: Gemeinde und Reisezeitpunkt für aktuelle Chikungunya-Meldungen abgleichen.",
@@ -2065,7 +2079,7 @@
           "Trentino-Südtirol (Region): Trentino-Südtirol: FSME bei Naturaufenthalten prüfen.",
           "Italien – weitere Orte / Reiseroute: Weitere Orte: konkrete Route angeben und aktuelle örtliche Ausbruchsmeldungen vor Abreise prüfen."
         ],
-        "regionalReviewUntil": "2026-11-20",
+        "regionalReviewUntil": "2027-01-15",
         "approvalRecord": {
           "recordedAt": "2026-11-15",
           "statement": "Die vier Länder können genauso übernommen werden. – Interpretation im Chat bestätigt: exakt.",
@@ -2073,9 +2087,26 @@
         },
         "detailedRouteEvidence": [
           "Impfzuordnung nach STIKO-Reiseimpftabelle 2026: keine allgemeine Hepatitis-A-Reiseimpfempfehlung für dieses Land. Das Auswärtige Amt empfiehlt Hepatitis A abweichend; persönliche Indikationen, konkrete Exposition und aktuelle Ausbrüche gesondert ärztlich prüfen.",
-          "Italien regional erfassen: Chikungunya hängt vom aktuell betroffenen Ort und Reisezeitraum ab. Laut ECDC (Datenstand 11.11.2026) ist der 2026 gemeldete Cluster in Rom geschlossen. Ein historischer Ausbruch begründet keine aktuelle Impfempfehlung. Für eine Reise in ein Gebiet mit aktuellem Chikungunya-Ausbruch empfiehlt die STIKO die Impfung ab 12 Jahren; Impfstoffwahl und Kontraindikationen ärztlich prüfen. Vor Abreise aktuelle Meldungen erneut abgleichen.",
+          "Italien regional erfassen: Chikungunya hängt vom aktuell betroffenen Ort und Reisezeitraum ab. Laut ECDC (Datenstand 02.12.2026) ist der 2026 gemeldete Cluster in Rom geschlossen. Ein historischer Ausbruch begründet keine aktuelle Impfempfehlung. Für eine Reise in ein Gebiet mit aktuellem Chikungunya-Ausbruch empfiehlt die STIKO die Impfung ab 12 Jahren; Impfstoffwahl und Kontraindikationen ärztlich prüfen. Vor Abreise aktuelle Meldungen erneut abgleichen.",
           "FSME: Expositionsabhängige Impfindikation insbesondere in Venetien (Belluneser Alpen), Friaul-Julisch Venetien und Trentino-Südtirol prüfen; keine pauschale Empfehlung für ganz Italien."
-        ]
+        ],
+        "regionalApprovalRecord": {
+          "recordedAt": "2026-12-07",
+          "reviewer": "Dr. med. Sebastian Münster",
+          "statement": "Alle freizugebenden ärztlichen Freigaben sind hiermit erteilt",
+          "scope": "Gezielte regionale Nachprüfung und freigegebene Hinweise; keine vollständige erneute Länderprüfung.",
+          "regionIds": [
+            "IT-ROME",
+            "IT-LAZIO",
+            "IT-EMILIA",
+            "IT-VENETO",
+            "IT-TOSCANA",
+            "IT-FVG",
+            "IT-TRENTINO",
+            "IT-OTHER"
+          ],
+          "nextSourceCheckDate": "2027-01-15"
+        }
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -2099,7 +2130,9 @@
         "sourceUrls": [
           "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
-          "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-11-13"
+          "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-11-13",
+          "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04",
+          "https://www.epicentro.iss.it/arbovirosi/js/arbo.html"
         ],
         "otherRegionalFactors": [
           "Keine Impfempfehlung allein aus historischen Ausbrüchen; Meldungsstand und erneute Quellenprüfung beachten."
@@ -4329,13 +4362,13 @@
         "approvedSources": [
           {
             "url": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816",
-            "checkedAt": "2026-11-15",
+            "checkedAt": "2026-12-07",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
           {
             "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/costa-rica/",
-            "checkedAt": "2026-11-15",
+            "checkedAt": "2026-12-07",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -4347,13 +4380,19 @@
           },
           {
             "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
-            "checkedAt": "2026-11-15",
+            "checkedAt": "2026-12-07",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
           {
             "url": "https://san-jose.diplo.de/cr-de/botschaft/adresse-1512874",
             "checkedAt": "2026-11-15",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11307-boletin-epidemiologico-n-41-5/file#page=6",
+            "checkedAt": "2026-12-07",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           }
@@ -4381,7 +4420,8 @@
         "routeDependent": [
           "Alajuela und Limón: Prophylaxe für die genaue Route ärztlich prüfen.",
           "Nordwesten: aktuelle Chikungunya-Lage prüfen; bei aktivem Ausbruch Impfung ab 12 Jahren beraten.",
-          "Voraufenthalt u. a. in Peru, Kolumbien, Ecuador, Tansania oder Sambia: Gelbfiebernachweis prüfen; reine Flughafentransits nach AA ausgenommen."
+          "Voraufenthalt u. a. in Peru, Kolumbien, Ecuador, Tansania oder Sambia: Gelbfiebernachweis prüfen; reine Flughafentransits nach AA ausgenommen.",
+          "Chikungunya: auch bei Aufenthalten außerhalb des Nordwestens den konkreten Reiseort und die aktuelle Ausbruchslage prüfen; Impfentscheidung nach STIKO individuell treffen."
         ]
       },
       "malariaAssessment": {
@@ -4434,18 +4474,19 @@
           "https://wwwnc.cdc.gov/travel/destinations/traveler/none/costa-rica/",
           "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
-          "https://san-jose.diplo.de/cr-de/botschaft/adresse-1512874"
+          "https://san-jose.diplo.de/cr-de/botschaft/adresse-1512874",
+          "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11307-boletin-epidemiologico-n-41-5/file#page=6"
         ],
         "proposedSources": [
           {
             "url": "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816",
-            "checkedAt": "2026-11-15",
+            "checkedAt": "2026-12-07",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
           {
             "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/costa-rica/",
-            "checkedAt": "2026-11-15",
+            "checkedAt": "2026-12-07",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -4457,7 +4498,7 @@
           },
           {
             "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
-            "checkedAt": "2026-11-15",
+            "checkedAt": "2026-12-07",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -4466,13 +4507,20 @@
             "checkedAt": "2026-11-15",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11307-boletin-epidemiologico-n-41-5/file#page=6",
+            "checkedAt": "2026-12-07",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "researchNotes": [
           "CDC empfiehlt Prophylaxe für Alajuela/Limón. AA differenziert nördliches Alajuela mit mittlerem und weitere Gebiete mit geringem Risiko.",
           "AA meldet einen Chikungunya-Ausbruch seit Juli 2026 im Nordwesten. Fortbestehen und genaue Orte vor Abreise erneut prüfen; keine dauerhafte Ausbruchsindikation ableiten.",
           "Gelbfieber: AA und RKI/WHO nennen abweichende Herkunftsgebiets- und Transitregeln. Vollständige Route aktuell prüfen.",
-          "STIKO: Hepatitis A allgemein, weitere genannte Impfungen expositionsabhängig. AA nennt zusätzlich Tollwut bei besonderer Exposition."
+          "STIKO: Hepatitis A allgemein, weitere genannte Impfungen expositionsabhängig. AA nennt zusätzlich Tollwut bei besonderer Exposition.",
+          "Gezielte regionale Nachprüfung 07.12.2026: Das Gesundheitsministerium dokumentiert bis KW 42/2026 bestätigte Chikungunya-Fälle auch außerhalb des Nordwestens. AA und CDC führen weiterhin den Ausbruch im Nordwesten. Neuere lokale Meldungen und exakten Reiseort vor Abreise prüfen; keine pauschale landesweite Impfempfehlung."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket einschließlich regionaler Quellenabweichungen ärztlich freigegeben.",
@@ -4480,10 +4528,10 @@
           "San José (Stadt): San José: keine routinemäßige Malariaprophylaxe. Weitere Provinzen separat erfassen.",
           "Alajuela (Provinz): Alajuela: CDC empfiehlt Prophylaxe, AA differenziert Norden und übrige Gebiete. Orte und Übernachtungen ärztlich abgleichen.",
           "Limón (Provinz): Limón: CDC empfiehlt Malariaprophylaxe; AA beschreibt überwiegend geringes Risiko. Konkrete Route ärztlich beraten.",
-          "Costa Rica – Nordwesten: Nordwesten: AA meldet Chikungunya-Ausbruch seit Juli 2026. Vor Abreise örtliche Lage prüfen; bei aktivem Ausbruch Impfung ab 12 Jahren beraten.",
-          "Costa Rica – weitere Provinzen: Weitere Provinzen: genaue Orte und aktuelle Meldungen prüfen; in Teilen von Puntarenas beschreibt AA Malariaexposition."
+          "Costa Rica – Nordwesten: Nordwesten: AA meldet Chikungunya-Ausbruch seit Juli 2026. Vor Abreise örtliche Lage prüfen; bei aktivem Ausbruch Impfung ab 12 Jahren beraten. Auch außerhalb des Nordwestens wurden 2026 Fälle gemeldet; aktuelle örtliche Lage prüfen.",
+          "Costa Rica – weitere Provinzen: Weitere Provinzen: genaue Orte und aktuelle Meldungen prüfen; in Teilen von Puntarenas beschreibt AA Malariaexposition. Auch außerhalb des Nordwestens wurden 2026 Fälle gemeldet; aktuelle örtliche Lage prüfen."
         ],
-        "regionalReviewUntil": "2026-11-20",
+        "regionalReviewUntil": "2026-12-14",
         "vaccinationBasis": {
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
@@ -4493,6 +4541,17 @@
           "recordedAt": "2026-11-18",
           "statement": "alle 4 Länder sind freigegeben. bitte die nächsten Länder vorbereiten",
           "scope": "Mexiko, Costa Rica, Dominikanische Republik und Peru einschließlich 19 regionaler Quellenpakete."
+        },
+        "regionalApprovalRecord": {
+          "recordedAt": "2026-12-07",
+          "reviewer": "Dr. med. Sebastian Münster",
+          "statement": "Alle freizugebenden ärztlichen Freigaben sind hiermit erteilt",
+          "scope": "Gezielte regionale Nachprüfung und freigegebene Hinweise; keine vollständige erneute Länderprüfung.",
+          "regionIds": [
+            "CR-NORTHWEST",
+            "CR-OTHER"
+          ],
+          "nextSourceCheckDate": "2026-12-14"
         }
       },
       "publicationAllowed": true,
@@ -4514,9 +4573,13 @@
         "sourceUrls": [
           "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816",
           "https://wwwnc.cdc.gov/travel/destinations/traveler/none/costa-rica/",
-          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4"
+          "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+          "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11307-boletin-epidemiologico-n-41-5/file#page=6",
+          "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html"
         ],
-        "otherRegionalFactors": []
+        "otherRegionalFactors": [
+          "Das Gesundheitsministerium dokumentiert bis KW 42/2026 bestätigte Chikungunya-Fälle auch außerhalb des Nordwestens. AA und CDC führen weiterhin den Ausbruch im Nordwesten. Neuere lokale Meldungen und exakten Reiseort vor Abreise prüfen; keine pauschale landesweite Impfempfehlung."
+        ]
       }
     },
     "DO": {
@@ -6529,13 +6592,13 @@
         "approvedSources": [
           {
             "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/tunesiensicherheit-219024",
-            "checkedAt": "2026-11-18",
+            "checkedAt": "2026-12-07",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
           {
             "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tunisia",
-            "checkedAt": "2026-11-18",
+            "checkedAt": "2026-12-07",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -6632,13 +6695,13 @@
         "proposedSources": [
           {
             "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/tunesiensicherheit-219024",
-            "checkedAt": "2026-11-18",
+            "checkedAt": "2026-12-07",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
           {
             "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tunisia",
-            "checkedAt": "2026-11-18",
+            "checkedAt": "2026-12-07",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -6663,12 +6726,13 @@
         ],
         "researchNotes": [
           "Das Auswärtige Amt weist auf vermehrte Tollwutfälle bei Tieren im Norden und auf begrenzte Verfügbarkeit von Impfstoff und Immunglobulin hin. Die Tollwutprävention bleibt im ganzen Land relevant.",
-          "Chikungunya steht in der STIKO-Ländertabelle als Risikoimpfung. Für die Entscheidung die aktuelle Ausbruchslage und die individuelle Indikation prüfen."
+          "Chikungunya steht in der STIKO-Ländertabelle als Risikoimpfung. Für die Entscheidung die aktuelle Ausbruchslage und die individuelle Indikation prüfen.",
+          "Gezielte regionale Nachprüfung 07.12.2026: AA-Seitenstand 07.12.2026: regionaler Tollwuthinweis unverändert; abweichende CDC-Einschätzung zur Verfügbarkeit berücksichtigt."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
         "regionalReview": [
-          "Nordtunesien (einschließlich Tunis): Das Auswärtige Amt meldet vermehrte Tollwutfälle bei Tieren insbesondere im Norden. Bei absehbarem Tierkontakt oder erschwerter Versorgung Impfung individuell prüfen.",
+          "Nordtunesien (einschließlich Tunis): Das Auswärtige Amt meldet vermehrte Tollwutfälle bei Tieren insbesondere im Norden. Bei absehbarem Tierkontakt oder erschwerter Versorgung Impfung individuell prüfen. Das AA weist auf eingeschränkte Verfügbarkeit von Tollwutimpfstoff und Immunglobulin hin; die CDC beurteilen die Impfstoffverfügbarkeit günstiger. Bei Tierbiss oder Kratzer unverzüglich medizinische Hilfe suchen.",
           "Tunesien – übrige Reiseetappen: Auch außerhalb Nordtunesiens bei Tierkontakt oder schwer erreichbarer Versorgung die Tollwutprävention individuell abklären."
         ],
         "regionalReviewUntil": "2027-01-15",
@@ -6681,6 +6745,16 @@
           "recordedAt": "2026-11-18",
           "statement": "alle 4 Länder freigegeben.",
           "scope": "Tunesien, Jordanien, Oman und Vereinigte Arabische Emirate einschließlich der regionalen Quellenpakete."
+        },
+        "regionalApprovalRecord": {
+          "recordedAt": "2026-12-07",
+          "reviewer": "Dr. med. Sebastian Münster",
+          "statement": "Alle freizugebenden ärztlichen Freigaben sind hiermit erteilt",
+          "scope": "Gezielte regionale Nachprüfung und freigegebene Hinweise; keine vollständige erneute Länderprüfung.",
+          "regionIds": [
+            "TN-NORTH"
+          ],
+          "nextSourceCheckDate": "2027-01-15"
         }
       },
       "publicationAllowed": true,
@@ -8395,6 +8469,24 @@
             "checkedAt": "2026-11-18",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://www.bag.admin.ch/de/chikungunya-fieber",
+            "checkedAt": "2026-12-07",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04",
+            "checkedAt": "2026-12-07",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
+            "checkedAt": "2026-12-07",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ]
       },
@@ -8414,7 +8506,8 @@
           "Bei direkter Einreise aus Deutschland sind keine Pflichtimpfungen vorgesehen."
         ],
         "routeDependent": [
-          "Bei Aufenthalten mit Zeckenexposition die kantonale FSME-Einstufung prüfen. Bei alpinen Touren alle Etappen einschließlich Talaufenthalten berücksichtigen."
+          "Bei Aufenthalten mit Zeckenexposition die kantonale FSME-Einstufung prüfen. Bei alpinen Touren alle Etappen einschließlich Talaufenthalten berücksichtigen.",
+          "Tessin / Magadino-Ebene: lokale Chikungunya-Übertragungen 2026 dokumentiert; aktuellen Ausbruchsstatus vor Abreise und gegebenenfalls STIKO-Indikation prüfen, Mückenschutz einplanen."
         ]
       },
       "malariaAssessment": {
@@ -8462,7 +8555,10 @@
           "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "https://bern.diplo.de/ch-de/service/02-service",
           "https://www.bag.admin.ch/de/fruehsommer-meningoenzephalitis-fsme",
-          "https://bern.diplo.de/ch-de/service/01-hilfe-fuer-deutsche-1218354"
+          "https://bern.diplo.de/ch-de/service/01-hilfe-fuer-deutsche-1218354",
+          "https://www.bag.admin.ch/de/chikungunya-fieber",
+          "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04",
+          "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html"
         ],
         "proposedSources": [
           {
@@ -8500,19 +8596,38 @@
             "checkedAt": "2026-11-18",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://www.bag.admin.ch/de/chikungunya-fieber",
+            "checkedAt": "2026-12-07",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04",
+            "checkedAt": "2026-12-07",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
+            "checkedAt": "2026-12-07",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "researchNotes": [
-          "BAG und STIKO-Ländertabelle führen das Tessin als Ausnahme der schweizerischen FSME-Risikoeinstufung. Genf gehört nach BAG zu den Risikogebieten."
+          "BAG und STIKO-Ländertabelle führen das Tessin als Ausnahme der schweizerischen FSME-Risikoeinstufung. Genf gehört nach BAG zu den Risikogebieten.",
+          "Gezielte regionale Nachprüfung 07.12.2026: Im Tessin wurden 2026 erstmals lokale Chikungunya-Übertragungen bestätigt (BAG; ECDC nennt vier Fälle in der Magadino-Ebene, Meldung vom 04.11.2026). Mückenschutz auch tagsüber; vor Abreise aktuellen lokalen Ausbruchsstatus prüfen. Keine pauschale Impfempfehlung."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
         "regionalReview": [
-          "Tessin: Das Tessin ist nach BAG nicht als FSME-Risikogebiet eingestuft. Zeckenschutz bleibt sinnvoll. Weiterreisen in andere Kantone oder Länder gesondert bewerten.",
+          "Tessin: Das Tessin ist nach BAG nicht als FSME-Risikogebiet eingestuft. Zeckenschutz bleibt sinnvoll. Weiterreisen in andere Kantone oder Länder gesondert bewerten. Im Tessin wurden 2026 erstmals lokale Chikungunya-Übertragungen bestätigt (BAG; ECDC nennt vier Fälle in der Magadino-Ebene, Meldung vom 04.11.2026). Mückenschutz auch tagsüber; vor Abreise aktuellen lokalen Ausbruchsstatus prüfen. Keine pauschale Impfempfehlung.",
           "Thurgau: Die STIKO-Ländertabelle führt Thurgau als hochendemisch auf. Bei Zeckenexposition FSME-Impfschutz prüfen.",
           "Weitere Schweizer Kantone: Nach BAG gelten außer dem Tessin alle Schweizer Kantone einschließlich Genf als Risikogebiete. Bei Zeckenexposition den Impfstatus prüfen."
         ],
-        "regionalReviewUntil": "2027-01-15",
+        "regionalReviewUntil": "2026-12-14",
         "vaccinationBasis": {
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
@@ -8522,6 +8637,16 @@
           "recordedAt": "2026-11-18",
           "statement": "Die vier Länder wird freigeben und die nächsten. Bearbeiten",
           "scope": "Kroatien, Slowenien, Schweiz und Tschechien einschließlich der regionalen Quellenpakete."
+        },
+        "regionalApprovalRecord": {
+          "recordedAt": "2026-12-07",
+          "reviewer": "Dr. med. Sebastian Münster",
+          "statement": "Alle freizugebenden ärztlichen Freigaben sind hiermit erteilt",
+          "scope": "Gezielte regionale Nachprüfung und freigegebene Hinweise; keine vollständige erneute Länderprüfung.",
+          "regionIds": [
+            "CH-TI"
+          ],
+          "nextSourceCheckDate": "2026-12-14"
         }
       },
       "publicationAllowed": true,
@@ -8529,22 +8654,27 @@
         "assessedAt": "2026-11-18",
         "regionalSelectionRequired": true,
         "topics": [
-          "tick_borne"
+          "tick_borne",
+          "chikungunya"
         ],
         "regionIds": [
           "CH-TI",
           "CH-TG",
           "CH-OTHER"
         ],
-        "reason": "Region und Zeckenexposition beeinflussen die Prüfung der FSME-Impfindikation.",
+        "reason": "Region und Zeckenexposition beeinflussen die Prüfung der FSME-Impfindikation. Im Tessin ist zusätzlich die aktuelle Chikungunya-Ausbruchslage zu prüfen.",
         "sourceUrls": [
           "https://www.auswaertiges-amt.de/de/reiseundsicherheit/schweizsicherheit-206208",
           "https://www.cdc.gov/tick-borne-encephalitis/data-maps/",
           "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
-          "https://www.bag.admin.ch/de/fruehsommer-meningoenzephalitis-fsme"
+          "https://www.bag.admin.ch/de/fruehsommer-meningoenzephalitis-fsme",
+          "https://www.bag.admin.ch/de/chikungunya-fieber",
+          "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04",
+          "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html"
         ],
         "otherRegionalFactors": [
-          "Bei Aufenthalten mit Zeckenexposition die kantonale FSME-Einstufung prüfen. Bei alpinen Touren alle Etappen einschließlich Talaufenthalten berücksichtigen."
+          "Bei Aufenthalten mit Zeckenexposition die kantonale FSME-Einstufung prüfen. Bei alpinen Touren alle Etappen einschließlich Talaufenthalten berücksichtigen.",
+          "Im Tessin wurden 2026 erstmals lokale Chikungunya-Übertragungen bestätigt (BAG; ECDC nennt vier Fälle in der Magadino-Ebene, Meldung vom 04.11.2026). Mückenschutz auch tagsüber; vor Abreise aktuellen lokalen Ausbruchsstatus prüfen. Keine pauschale Impfempfehlung."
         ]
       }
     },
