@@ -33,6 +33,26 @@
       ],
       "statement": "Ich gebe auch die weiteren 21 Regionen Thailands und Indonesiens frei.",
       "scope": "Approval of existing source summaries and their uncertainty/route notices. No unsupported risk category or medication instruction is inferred."
+    },
+    "latestRegionalApproval": {
+      "recordedAt": "2026-12-07",
+      "authorizedBy": "Dr. med. Sebastian Münster",
+      "statement": "Alle freizugebenden ärztlichen Freigaben sind hiermit erteilt",
+      "regionIds": [
+        "IT-ROME",
+        "IT-LAZIO",
+        "IT-EMILIA",
+        "IT-VENETO",
+        "IT-TOSCANA",
+        "IT-FVG",
+        "IT-TRENTINO",
+        "IT-OTHER",
+        "CR-NORTHWEST",
+        "CR-OTHER",
+        "TN-NORTH",
+        "CH-TI"
+      ],
+      "scope": "Gezielte Quellenprüfung und Hinweise gemäß ärztlicher Freigabe; offene lokale Lage bleibt ausdrücklich markiert."
     }
   },
   "rules": {
@@ -1159,152 +1179,216 @@
       "country": "IT",
       "status": "route_required",
       "scope": "Rom (Stadt)",
-      "checkedAt": "2026-11-15",
-      "nextSourceCheckDate": "2026-11-20",
+      "checkedAt": "2026-12-07",
+      "nextSourceCheckDate": "2027-01-15",
       "sourceUrls": [
         "https://www.auswaertiges-amt.de/de/reiseundsicherheit/italiensicherheit-211322",
         "https://www.cdc.gov/malaria/travelers/country_table/i.html",
         "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
         "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-11-13",
-        "https://www.epicentro.iss.it/arbovirosi/js/arbo.html"
+        "https://www.epicentro.iss.it/arbovirosi/js/arbo.html",
+        "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04"
       ],
       "reuseRightsChecked": true,
-      "summary": "Rom: Chikungunya-Cluster laut ECDC vom 11.11.2026 geschlossen. Vor Abreise aktuelle Lage prüfen.",
-      "detailedEvidence": "Rom: Der laut ECDC 2026 gemeldete Chikungunya-Cluster ist im Bericht vom 13.11.2026 (Datenstand 11.11.2026) geschlossen. Daraus folgt derzeit keine ausbruchsbezogene Impfindikation. Diese Momentaufnahme gilt nicht als Entwarnung für einen späteren Reisezeitpunkt. Bei einem aktuell bestätigten Chikungunya-Ausbruch im bereisten Gebiet empfiehlt die STIKO die Impfung ab 12 Jahren; Alter, Impfstoff und Kontraindikationen ärztlich prüfen. Vor Abreise ECDC/ISS erneut prüfen. Quellenstand 15.11.2026; nächste Quellenprüfung spätestens 20.11.2026. Keine automatische Aussage über spätere Reisen. Italien hat keine routinemäßige Malariaprophylaxe-Indikation; die obigen Hinweise betreffen andere Erkrankungen."
+      "summary": "Rom: Chikungunya-Cluster laut ECDC vom 02.12.2026 geschlossen. Vor Abreise aktuelle Lage prüfen.",
+      "detailedEvidence": "Rom: Der 2026 gemeldete Chikungunya-Cluster ist laut ECDC (Datenstand 02.12.2026) geschlossen. Daraus folgt derzeit keine ausbruchsbezogene Impfindikation. Diese Momentaufnahme gilt nicht als Entwarnung für einen späteren Reisezeitpunkt. Bei einem aktuell bestätigten Chikungunya-Ausbruch im bereisten Gebiet empfiehlt die STIKO die Impfung ab 12 Jahren; Alter, Impfstoff und Kontraindikationen ärztlich prüfen. Vor Abreise ECDC/ISS erneut prüfen. Quellenstand 07.12.2026; nächste Quellenprüfung spätestens 15.01.2027. Keine automatische Aussage über spätere Reisen. Italien hat keine routinemäßige Malariaprophylaxe-Indikation; die obigen Hinweise betreffen andere Erkrankungen. ECDC-Bericht vom 04.12.2026 (Datenstand 02.12.2026): Der einzige 2026 lokal erworbene Chikungunya-Fall in Italien betraf Rom; der Cluster ist geschlossen. ISS bestätigt mit Stand 01.12.2026 einen autochthonen Fall. Aktuelle Meldungen vor Abreise erneut prüfen; die saisonale ECDC-Wochenberichterstattung endet 2026.",
+      "medicalReview": {
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-07",
+        "nextReviewDate": "2027-01-15",
+        "approvalScope": "existing_summary_including_source_conflicts_and_route_constraints"
+      }
     },
     {
       "id": "IT-LAZIO",
       "country": "IT",
       "status": "route_required",
       "scope": "Latium / Lazio (Region)",
-      "checkedAt": "2026-11-15",
-      "nextSourceCheckDate": "2026-11-20",
+      "checkedAt": "2026-12-07",
+      "nextSourceCheckDate": "2027-01-15",
       "sourceUrls": [
         "https://www.auswaertiges-amt.de/de/reiseundsicherheit/italiensicherheit-211322",
         "https://www.cdc.gov/malaria/travelers/country_table/i.html",
         "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
         "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-11-13",
-        "https://www.epicentro.iss.it/arbovirosi/js/arbo.html"
+        "https://www.epicentro.iss.it/arbovirosi/js/arbo.html",
+        "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04"
       ],
       "reuseRightsChecked": true,
-      "summary": "Latium: genaue Orte angeben. Rom-Cluster laut ECDC vom 11.11.2026 geschlossen; aktuelle örtliche Lage vor Abreise prüfen.",
-      "detailedEvidence": "Latium: Das Ereignis in Rom wird nicht auf ganz Latium übertragen. Der Rom-Cluster ist laut ECDC-Datenstand 11.11.2026 geschlossen. Genaue Aufenthaltsorte und Meldungen zum Reisezeitpunkt prüfen. Bei einem aktuell bestätigten Chikungunya-Ausbruch im bereisten Gebiet empfiehlt die STIKO die Impfung ab 12 Jahren; Alter, Impfstoff und Kontraindikationen ärztlich prüfen. Vor Abreise ECDC/ISS erneut prüfen. Quellenstand 15.11.2026; nächste Quellenprüfung spätestens 20.11.2026. Keine automatische Aussage über spätere Reisen. Italien hat keine routinemäßige Malariaprophylaxe-Indikation; die obigen Hinweise betreffen andere Erkrankungen."
+      "summary": "Latium: genaue Orte angeben. Rom-Cluster laut ECDC vom 02.12.2026 geschlossen; aktuelle örtliche Lage vor Abreise prüfen.",
+      "detailedEvidence": "Latium: Das Ereignis in Rom wird nicht auf ganz Latium übertragen. Der Rom-Cluster ist laut ECDC-Datenstand 02.12.2026 geschlossen. Genaue Aufenthaltsorte und Meldungen zum Reisezeitpunkt prüfen. Bei einem aktuell bestätigten Chikungunya-Ausbruch im bereisten Gebiet empfiehlt die STIKO die Impfung ab 12 Jahren; Alter, Impfstoff und Kontraindikationen ärztlich prüfen. Vor Abreise ECDC/ISS erneut prüfen. Quellenstand 07.12.2026; nächste Quellenprüfung spätestens 15.01.2027. Keine automatische Aussage über spätere Reisen. Italien hat keine routinemäßige Malariaprophylaxe-Indikation; die obigen Hinweise betreffen andere Erkrankungen. ECDC-Bericht vom 04.12.2026 (Datenstand 02.12.2026): Der einzige 2026 lokal erworbene Chikungunya-Fall in Italien betraf Rom; der Cluster ist geschlossen. ISS bestätigt mit Stand 01.12.2026 einen autochthonen Fall. Aktuelle Meldungen vor Abreise erneut prüfen; die saisonale ECDC-Wochenberichterstattung endet 2026.",
+      "medicalReview": {
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-07",
+        "nextReviewDate": "2027-01-15",
+        "approvalScope": "existing_summary_including_source_conflicts_and_route_constraints"
+      }
     },
     {
       "id": "IT-EMILIA",
       "country": "IT",
       "status": "route_required",
       "scope": "Emilia-Romagna (Region)",
-      "checkedAt": "2026-11-15",
-      "nextSourceCheckDate": "2026-11-20",
+      "checkedAt": "2026-12-07",
+      "nextSourceCheckDate": "2027-01-15",
       "sourceUrls": [
         "https://www.auswaertiges-amt.de/de/reiseundsicherheit/italiensicherheit-211322",
         "https://www.cdc.gov/malaria/travelers/country_table/i.html",
         "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
         "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-11-13",
-        "https://www.epicentro.iss.it/arbovirosi/js/arbo.html"
+        "https://www.epicentro.iss.it/arbovirosi/js/arbo.html",
+        "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04"
       ],
       "reuseRightsChecked": true,
       "summary": "Emilia-Romagna: Gemeinde und Reisezeitpunkt für aktuelle Chikungunya-Meldungen abgleichen.",
-      "detailedEvidence": "Emilia-Romagna: Frühere lokale Übertragungen in Italien sind keine Aussage über ein aktuelles Ausbruchsgeschehen am konkreten Urlaubsort. Gemeinde und Reisezeitpunkt für die aktuelle Chikungunya-Bewertung angeben. Bei einem aktuell bestätigten Chikungunya-Ausbruch im bereisten Gebiet empfiehlt die STIKO die Impfung ab 12 Jahren; Alter, Impfstoff und Kontraindikationen ärztlich prüfen. Vor Abreise ECDC/ISS erneut prüfen. Quellenstand 15.11.2026; nächste Quellenprüfung spätestens 20.11.2026. Keine automatische Aussage über spätere Reisen. Italien hat keine routinemäßige Malariaprophylaxe-Indikation; die obigen Hinweise betreffen andere Erkrankungen."
+      "detailedEvidence": "Emilia-Romagna: Frühere lokale Übertragungen in Italien sind keine Aussage über ein aktuelles Ausbruchsgeschehen am konkreten Urlaubsort. Gemeinde und Reisezeitpunkt für die aktuelle Chikungunya-Bewertung angeben. Bei einem aktuell bestätigten Chikungunya-Ausbruch im bereisten Gebiet empfiehlt die STIKO die Impfung ab 12 Jahren; Alter, Impfstoff und Kontraindikationen ärztlich prüfen. Vor Abreise ECDC/ISS erneut prüfen. Quellenstand 07.12.2026; nächste Quellenprüfung spätestens 15.01.2027. Keine automatische Aussage über spätere Reisen. Italien hat keine routinemäßige Malariaprophylaxe-Indikation; die obigen Hinweise betreffen andere Erkrankungen. ECDC-Bericht vom 04.12.2026 (Datenstand 02.12.2026): Der einzige 2026 lokal erworbene Chikungunya-Fall in Italien betraf Rom; der Cluster ist geschlossen. ISS bestätigt mit Stand 01.12.2026 einen autochthonen Fall. Aktuelle Meldungen vor Abreise erneut prüfen; die saisonale ECDC-Wochenberichterstattung endet 2026.",
+      "medicalReview": {
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-07",
+        "nextReviewDate": "2027-01-15",
+        "approvalScope": "existing_summary_including_source_conflicts_and_route_constraints"
+      }
     },
     {
       "id": "IT-VENETO",
       "country": "IT",
       "status": "route_required",
       "scope": "Venetien / Veneto (Region)",
-      "checkedAt": "2026-11-15",
-      "nextSourceCheckDate": "2026-11-20",
+      "checkedAt": "2026-12-07",
+      "nextSourceCheckDate": "2027-01-15",
       "sourceUrls": [
         "https://www.auswaertiges-amt.de/de/reiseundsicherheit/italiensicherheit-211322",
         "https://www.cdc.gov/malaria/travelers/country_table/i.html",
         "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
         "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-11-13",
-        "https://www.epicentro.iss.it/arbovirosi/js/arbo.html"
+        "https://www.epicentro.iss.it/arbovirosi/js/arbo.html",
+        "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04"
       ],
       "reuseRightsChecked": true,
       "summary": "Belluneser Alpen: FSME bei Naturaufenthalten prüfen. Für Chikungunya aktuelle örtliche Meldungen beachten.",
-      "detailedEvidence": "Venetien: Die STIKO nennt regionale FSME-Exposition vor allem in den Belluneser Alpen. Aufenthaltsort und Outdoor-Aktivitäten für die Impfindikation berücksichtigen. Eine Chikungunya-Impfung wird nicht allein aus dem Regionsnamen abgeleitet. Bei einem aktuell bestätigten Chikungunya-Ausbruch im bereisten Gebiet empfiehlt die STIKO die Impfung ab 12 Jahren; Alter, Impfstoff und Kontraindikationen ärztlich prüfen. Vor Abreise ECDC/ISS erneut prüfen. Quellenstand 15.11.2026; nächste Quellenprüfung spätestens 20.11.2026. Keine automatische Aussage über spätere Reisen. Italien hat keine routinemäßige Malariaprophylaxe-Indikation; die obigen Hinweise betreffen andere Erkrankungen."
+      "detailedEvidence": "Venetien: Die STIKO nennt regionale FSME-Exposition vor allem in den Belluneser Alpen. Aufenthaltsort und Outdoor-Aktivitäten für die Impfindikation berücksichtigen. Eine Chikungunya-Impfung wird nicht allein aus dem Regionsnamen abgeleitet. Bei einem aktuell bestätigten Chikungunya-Ausbruch im bereisten Gebiet empfiehlt die STIKO die Impfung ab 12 Jahren; Alter, Impfstoff und Kontraindikationen ärztlich prüfen. Vor Abreise ECDC/ISS erneut prüfen. Quellenstand 07.12.2026; nächste Quellenprüfung spätestens 15.01.2027. Keine automatische Aussage über spätere Reisen. Italien hat keine routinemäßige Malariaprophylaxe-Indikation; die obigen Hinweise betreffen andere Erkrankungen. ECDC-Bericht vom 04.12.2026 (Datenstand 02.12.2026): Der einzige 2026 lokal erworbene Chikungunya-Fall in Italien betraf Rom; der Cluster ist geschlossen. ISS bestätigt mit Stand 01.12.2026 einen autochthonen Fall. Aktuelle Meldungen vor Abreise erneut prüfen; die saisonale ECDC-Wochenberichterstattung endet 2026.",
+      "medicalReview": {
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-07",
+        "nextReviewDate": "2027-01-15",
+        "approvalScope": "existing_summary_including_source_conflicts_and_route_constraints"
+      }
     },
     {
       "id": "IT-TOSCANA",
       "country": "IT",
       "status": "route_required",
       "scope": "Toskana / Toscana (Region)",
-      "checkedAt": "2026-11-15",
-      "nextSourceCheckDate": "2026-11-20",
+      "checkedAt": "2026-12-07",
+      "nextSourceCheckDate": "2027-01-15",
       "sourceUrls": [
         "https://www.auswaertiges-amt.de/de/reiseundsicherheit/italiensicherheit-211322",
         "https://www.cdc.gov/malaria/travelers/country_table/i.html",
         "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
         "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-11-13",
-        "https://www.epicentro.iss.it/arbovirosi/js/arbo.html"
+        "https://www.epicentro.iss.it/arbovirosi/js/arbo.html",
+        "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04"
       ],
       "reuseRightsChecked": true,
       "summary": "Toskana: Gemeinde und Reisezeitpunkt für aktuelle Chikungunya-Meldungen abgleichen.",
-      "detailedEvidence": "Toskana: Für eine Chikungunya-Impfentscheidung sind aktuelle Meldungen zur konkreten Gemeinde und zum Reisezeitpunkt erforderlich. Historische Fälle allein begründen keine aktuelle Ausbruchsindikation. Bei einem aktuell bestätigten Chikungunya-Ausbruch im bereisten Gebiet empfiehlt die STIKO die Impfung ab 12 Jahren; Alter, Impfstoff und Kontraindikationen ärztlich prüfen. Vor Abreise ECDC/ISS erneut prüfen. Quellenstand 15.11.2026; nächste Quellenprüfung spätestens 20.11.2026. Keine automatische Aussage über spätere Reisen. Italien hat keine routinemäßige Malariaprophylaxe-Indikation; die obigen Hinweise betreffen andere Erkrankungen."
+      "detailedEvidence": "Toskana: Für eine Chikungunya-Impfentscheidung sind aktuelle Meldungen zur konkreten Gemeinde und zum Reisezeitpunkt erforderlich. Historische Fälle allein begründen keine aktuelle Ausbruchsindikation. Bei einem aktuell bestätigten Chikungunya-Ausbruch im bereisten Gebiet empfiehlt die STIKO die Impfung ab 12 Jahren; Alter, Impfstoff und Kontraindikationen ärztlich prüfen. Vor Abreise ECDC/ISS erneut prüfen. Quellenstand 07.12.2026; nächste Quellenprüfung spätestens 15.01.2027. Keine automatische Aussage über spätere Reisen. Italien hat keine routinemäßige Malariaprophylaxe-Indikation; die obigen Hinweise betreffen andere Erkrankungen. ECDC-Bericht vom 04.12.2026 (Datenstand 02.12.2026): Der einzige 2026 lokal erworbene Chikungunya-Fall in Italien betraf Rom; der Cluster ist geschlossen. ISS bestätigt mit Stand 01.12.2026 einen autochthonen Fall. Aktuelle Meldungen vor Abreise erneut prüfen; die saisonale ECDC-Wochenberichterstattung endet 2026.",
+      "medicalReview": {
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-07",
+        "nextReviewDate": "2027-01-15",
+        "approvalScope": "existing_summary_including_source_conflicts_and_route_constraints"
+      }
     },
     {
       "id": "IT-FVG",
       "country": "IT",
       "status": "route_required",
       "scope": "Friaul-Julisch Venetien (Region)",
-      "checkedAt": "2026-11-15",
-      "nextSourceCheckDate": "2026-11-20",
+      "checkedAt": "2026-12-07",
+      "nextSourceCheckDate": "2027-01-15",
       "sourceUrls": [
         "https://www.auswaertiges-amt.de/de/reiseundsicherheit/italiensicherheit-211322",
         "https://www.cdc.gov/malaria/travelers/country_table/i.html",
         "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
         "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-11-13",
-        "https://www.epicentro.iss.it/arbovirosi/js/arbo.html"
+        "https://www.epicentro.iss.it/arbovirosi/js/arbo.html",
+        "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04"
       ],
       "reuseRightsChecked": true,
       "summary": "Friaul-Julisch Venetien: FSME bei Zeckenexposition prüfen.",
-      "detailedEvidence": "Friaul-Julisch Venetien: Die STIKO nennt regionales FSME-Risiko in nordöstlichen Alpen- und Voralpengebieten. Bei Zeckenexposition Impfung individuell prüfen. Diese FSME-Angabe beschreibt kein Chikungunya-Ausbruchsgeschehen. Bei einem aktuell bestätigten Chikungunya-Ausbruch im bereisten Gebiet empfiehlt die STIKO die Impfung ab 12 Jahren; Alter, Impfstoff und Kontraindikationen ärztlich prüfen. Vor Abreise ECDC/ISS erneut prüfen. Quellenstand 15.11.2026; nächste Quellenprüfung spätestens 20.11.2026. Keine automatische Aussage über spätere Reisen. Italien hat keine routinemäßige Malariaprophylaxe-Indikation; die obigen Hinweise betreffen andere Erkrankungen."
+      "detailedEvidence": "Friaul-Julisch Venetien: Die STIKO nennt regionales FSME-Risiko in nordöstlichen Alpen- und Voralpengebieten. Bei Zeckenexposition Impfung individuell prüfen. Diese FSME-Angabe beschreibt kein Chikungunya-Ausbruchsgeschehen. Bei einem aktuell bestätigten Chikungunya-Ausbruch im bereisten Gebiet empfiehlt die STIKO die Impfung ab 12 Jahren; Alter, Impfstoff und Kontraindikationen ärztlich prüfen. Vor Abreise ECDC/ISS erneut prüfen. Quellenstand 07.12.2026; nächste Quellenprüfung spätestens 15.01.2027. Keine automatische Aussage über spätere Reisen. Italien hat keine routinemäßige Malariaprophylaxe-Indikation; die obigen Hinweise betreffen andere Erkrankungen. ECDC-Bericht vom 04.12.2026 (Datenstand 02.12.2026): Der einzige 2026 lokal erworbene Chikungunya-Fall in Italien betraf Rom; der Cluster ist geschlossen. ISS bestätigt mit Stand 01.12.2026 einen autochthonen Fall. Aktuelle Meldungen vor Abreise erneut prüfen; die saisonale ECDC-Wochenberichterstattung endet 2026.",
+      "medicalReview": {
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-07",
+        "nextReviewDate": "2027-01-15",
+        "approvalScope": "existing_summary_including_source_conflicts_and_route_constraints"
+      }
     },
     {
       "id": "IT-TRENTINO",
       "country": "IT",
       "status": "route_required",
       "scope": "Trentino-Südtirol (Region)",
-      "checkedAt": "2026-11-15",
-      "nextSourceCheckDate": "2026-11-20",
+      "checkedAt": "2026-12-07",
+      "nextSourceCheckDate": "2027-01-15",
       "sourceUrls": [
         "https://www.auswaertiges-amt.de/de/reiseundsicherheit/italiensicherheit-211322",
         "https://www.cdc.gov/malaria/travelers/country_table/i.html",
         "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
         "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-11-13",
-        "https://www.epicentro.iss.it/arbovirosi/js/arbo.html"
+        "https://www.epicentro.iss.it/arbovirosi/js/arbo.html",
+        "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04"
       ],
       "reuseRightsChecked": true,
       "summary": "Trentino-Südtirol: FSME bei Naturaufenthalten prüfen.",
-      "detailedEvidence": "Trentino-Südtirol: Regionales FSME-Risiko nach STIKO; bei Naturaufenthalten und Zeckenexposition individuelle Impfindikation prüfen. Chikungunya nur anhand aktueller örtlicher Meldungen bewerten. Bei einem aktuell bestätigten Chikungunya-Ausbruch im bereisten Gebiet empfiehlt die STIKO die Impfung ab 12 Jahren; Alter, Impfstoff und Kontraindikationen ärztlich prüfen. Vor Abreise ECDC/ISS erneut prüfen. Quellenstand 15.11.2026; nächste Quellenprüfung spätestens 20.11.2026. Keine automatische Aussage über spätere Reisen. Italien hat keine routinemäßige Malariaprophylaxe-Indikation; die obigen Hinweise betreffen andere Erkrankungen."
+      "detailedEvidence": "Trentino-Südtirol: Regionales FSME-Risiko nach STIKO; bei Naturaufenthalten und Zeckenexposition individuelle Impfindikation prüfen. Chikungunya nur anhand aktueller örtlicher Meldungen bewerten. Bei einem aktuell bestätigten Chikungunya-Ausbruch im bereisten Gebiet empfiehlt die STIKO die Impfung ab 12 Jahren; Alter, Impfstoff und Kontraindikationen ärztlich prüfen. Vor Abreise ECDC/ISS erneut prüfen. Quellenstand 07.12.2026; nächste Quellenprüfung spätestens 15.01.2027. Keine automatische Aussage über spätere Reisen. Italien hat keine routinemäßige Malariaprophylaxe-Indikation; die obigen Hinweise betreffen andere Erkrankungen. ECDC-Bericht vom 04.12.2026 (Datenstand 02.12.2026): Der einzige 2026 lokal erworbene Chikungunya-Fall in Italien betraf Rom; der Cluster ist geschlossen. ISS bestätigt mit Stand 01.12.2026 einen autochthonen Fall. Aktuelle Meldungen vor Abreise erneut prüfen; die saisonale ECDC-Wochenberichterstattung endet 2026.",
+      "medicalReview": {
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-07",
+        "nextReviewDate": "2027-01-15",
+        "approvalScope": "existing_summary_including_source_conflicts_and_route_constraints"
+      }
     },
     {
       "id": "IT-OTHER",
       "country": "IT",
       "status": "route_required",
       "scope": "Italien – weitere Orte / Reiseroute",
-      "checkedAt": "2026-11-15",
-      "nextSourceCheckDate": "2026-11-20",
+      "checkedAt": "2026-12-07",
+      "nextSourceCheckDate": "2027-01-15",
       "sourceUrls": [
         "https://www.auswaertiges-amt.de/de/reiseundsicherheit/italiensicherheit-211322",
         "https://www.cdc.gov/malaria/travelers/country_table/i.html",
         "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
         "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-11-13",
-        "https://www.epicentro.iss.it/arbovirosi/js/arbo.html"
+        "https://www.epicentro.iss.it/arbovirosi/js/arbo.html",
+        "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04"
       ],
       "reuseRightsChecked": true,
       "summary": "Weitere Orte: konkrete Route angeben und aktuelle örtliche Ausbruchsmeldungen vor Abreise prüfen.",
-      "detailedEvidence": "Weitere italienische Reiseziele: Genaue Orte und Reisezeitraum angeben. Aus der fehlenden eigenen Ortskachel folgt keine Risikofreiheit. Aktuelle Chikungunya- und andere Arbovirusmeldungen vor Abreise prüfen. Bei einem aktuell bestätigten Chikungunya-Ausbruch im bereisten Gebiet empfiehlt die STIKO die Impfung ab 12 Jahren; Alter, Impfstoff und Kontraindikationen ärztlich prüfen. Vor Abreise ECDC/ISS erneut prüfen. Quellenstand 15.11.2026; nächste Quellenprüfung spätestens 20.11.2026. Keine automatische Aussage über spätere Reisen. Italien hat keine routinemäßige Malariaprophylaxe-Indikation; die obigen Hinweise betreffen andere Erkrankungen."
+      "detailedEvidence": "Weitere italienische Reiseziele: Genaue Orte und Reisezeitraum angeben. Aus der fehlenden eigenen Ortskachel folgt keine Risikofreiheit. Aktuelle Chikungunya- und andere Arbovirusmeldungen vor Abreise prüfen. Bei einem aktuell bestätigten Chikungunya-Ausbruch im bereisten Gebiet empfiehlt die STIKO die Impfung ab 12 Jahren; Alter, Impfstoff und Kontraindikationen ärztlich prüfen. Vor Abreise ECDC/ISS erneut prüfen. Quellenstand 07.12.2026; nächste Quellenprüfung spätestens 15.01.2027. Keine automatische Aussage über spätere Reisen. Italien hat keine routinemäßige Malariaprophylaxe-Indikation; die obigen Hinweise betreffen andere Erkrankungen. ECDC-Bericht vom 04.12.2026 (Datenstand 02.12.2026): Der einzige 2026 lokal erworbene Chikungunya-Fall in Italien betraf Rom; der Cluster ist geschlossen. ISS bestätigt mit Stand 01.12.2026 einen autochthonen Fall. Aktuelle Meldungen vor Abreise erneut prüfen; die saisonale ECDC-Wochenberichterstattung endet 2026.",
+      "medicalReview": {
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-07",
+        "nextReviewDate": "2027-01-15",
+        "approvalScope": "existing_summary_including_source_conflicts_and_route_constraints"
+      }
     },
     {
       "id": "LK-COLOMBO",
@@ -1975,28 +2059,48 @@
       "country": "CR",
       "status": "route_required",
       "scope": "Costa Rica – Nordwesten",
-      "checkedAt": "2026-11-15",
-      "nextSourceCheckDate": "2026-11-20",
+      "checkedAt": "2026-12-07",
+      "nextSourceCheckDate": "2026-12-14",
       "sourceUrls": [
         "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816",
-        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/costa-rica/"
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/costa-rica/",
+        "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11307-boletin-epidemiologico-n-41-5/file#page=6",
+        "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html"
       ],
       "reuseRightsChecked": true,
-      "summary": "Nordwesten: AA meldet Chikungunya-Ausbruch seit Juli 2026. Vor Abreise örtliche Lage prüfen; bei aktivem Ausbruch Impfung ab 12 Jahren beraten."
+      "summary": "Nordwesten: AA meldet Chikungunya-Ausbruch seit Juli 2026. Vor Abreise örtliche Lage prüfen; bei aktivem Ausbruch Impfung ab 12 Jahren beraten. Auch außerhalb des Nordwestens wurden 2026 Fälle gemeldet; aktuelle örtliche Lage prüfen.",
+      "medicalReview": {
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-07",
+        "nextReviewDate": "2027-01-15",
+        "approvalScope": "existing_summary_including_source_conflicts_and_route_constraints"
+      },
+      "detailedEvidence": "Das Gesundheitsministerium dokumentiert bis KW 42/2026 bestätigte Chikungunya-Fälle auch außerhalb des Nordwestens. AA und CDC führen weiterhin den Ausbruch im Nordwesten. Neuere lokale Meldungen und exakten Reiseort vor Abreise prüfen; keine pauschale landesweite Impfempfehlung."
     },
     {
       "id": "CR-OTHER",
       "country": "CR",
       "status": "route_required",
       "scope": "Costa Rica – weitere Provinzen",
-      "checkedAt": "2026-11-15",
-      "nextSourceCheckDate": "2027-01-15",
+      "checkedAt": "2026-12-07",
+      "nextSourceCheckDate": "2026-12-14",
       "sourceUrls": [
         "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816",
-        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/costa-rica/"
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/costa-rica/",
+        "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11307-boletin-epidemiologico-n-41-5/file#page=6",
+        "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html"
       ],
       "reuseRightsChecked": true,
-      "summary": "Weitere Provinzen: genaue Orte und aktuelle Meldungen prüfen; in Teilen von Puntarenas beschreibt AA Malariaexposition."
+      "summary": "Weitere Provinzen: genaue Orte und aktuelle Meldungen prüfen; in Teilen von Puntarenas beschreibt AA Malariaexposition. Auch außerhalb des Nordwestens wurden 2026 Fälle gemeldet; aktuelle örtliche Lage prüfen.",
+      "medicalReview": {
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-07",
+        "nextReviewDate": "2027-01-15",
+        "approvalScope": "existing_summary_including_source_conflicts_and_route_constraints"
+      },
+      "detailedEvidence": "Das Gesundheitsministerium dokumentiert bis KW 42/2026 bestätigte Chikungunya-Fälle auch außerhalb des Nordwestens. AA und CDC führen weiterhin den Ausbruch im Nordwesten. Neuere lokale Meldungen und exakten Reiseort vor Abreise prüfen; keine pauschale landesweite Impfempfehlung."
     },
     {
       "id": "DO-PUNTACANA",
@@ -2411,14 +2515,22 @@
       "country": "TN",
       "status": "route_required",
       "scope": "Nordtunesien (einschließlich Tunis)",
-      "checkedAt": "2026-11-18",
-      "nextSourceCheckDate": "2026-12-18",
+      "checkedAt": "2026-12-07",
+      "nextSourceCheckDate": "2027-01-15",
       "sourceUrls": [
         "https://www.auswaertiges-amt.de/de/reiseundsicherheit/tunesiensicherheit-219024",
         "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tunisia"
       ],
       "reuseRightsChecked": true,
-      "summary": "Das Auswärtige Amt meldet vermehrte Tollwutfälle bei Tieren insbesondere im Norden. Bei absehbarem Tierkontakt oder erschwerter Versorgung Impfung individuell prüfen."
+      "summary": "Das Auswärtige Amt meldet vermehrte Tollwutfälle bei Tieren insbesondere im Norden. Bei absehbarem Tierkontakt oder erschwerter Versorgung Impfung individuell prüfen. Das AA weist auf eingeschränkte Verfügbarkeit von Tollwutimpfstoff und Immunglobulin hin; die CDC beurteilen die Impfstoffverfügbarkeit günstiger. Bei Tierbiss oder Kratzer unverzüglich medizinische Hilfe suchen.",
+      "medicalReview": {
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-07",
+        "nextReviewDate": "2027-01-15",
+        "approvalScope": "existing_summary_including_source_conflicts_and_route_constraints"
+      },
+      "detailedEvidence": "AA-Seitenstand 07.12.2026: Nordtunesien bleibt Schwerpunkt der gemeldeten tierischen Tollwutfälle. Vorsichtige Empfehlung bleibt bestehen; CDC bewertet die Impfstoffverfügbarkeit günstiger. Keine Lockerung."
     },
     {
       "id": "TN-OTHER",
@@ -2668,15 +2780,26 @@
       "country": "CH",
       "status": "route_required",
       "scope": "Tessin",
-      "checkedAt": "2026-11-18",
-      "nextSourceCheckDate": "2027-01-15",
+      "checkedAt": "2026-12-07",
+      "nextSourceCheckDate": "2026-12-14",
       "sourceUrls": [
         "https://www.auswaertiges-amt.de/de/reiseundsicherheit/schweizsicherheit-206208",
         "https://www.cdc.gov/tick-borne-encephalitis/data-maps/",
-        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4"
+        "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
+        "https://www.bag.admin.ch/de/chikungunya-fieber",
+        "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04",
+        "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html"
       ],
       "reuseRightsChecked": true,
-      "summary": "Das Tessin ist nach BAG nicht als FSME-Risikogebiet eingestuft. Zeckenschutz bleibt sinnvoll. Weiterreisen in andere Kantone oder Länder gesondert bewerten."
+      "summary": "Das Tessin ist nach BAG nicht als FSME-Risikogebiet eingestuft. Zeckenschutz bleibt sinnvoll. Weiterreisen in andere Kantone oder Länder gesondert bewerten. Im Tessin wurden 2026 erstmals lokale Chikungunya-Übertragungen bestätigt (BAG; ECDC nennt vier Fälle in der Magadino-Ebene, Meldung vom 04.11.2026). Mückenschutz auch tagsüber; vor Abreise aktuellen lokalen Ausbruchsstatus prüfen. Keine pauschale Impfempfehlung.",
+      "medicalReview": {
+        "status": "approved",
+        "reviewer": "Dr. med. Sebastian Münster",
+        "reviewedAt": "2026-12-07",
+        "nextReviewDate": "2027-01-15",
+        "approvalScope": "existing_summary_including_source_conflicts_and_route_constraints"
+      },
+      "detailedEvidence": "Im Tessin wurden 2026 erstmals lokale Chikungunya-Übertragungen bestätigt (BAG; ECDC nennt vier Fälle in der Magadino-Ebene, Meldung vom 04.11.2026). Mückenschutz auch tagsüber; vor Abreise aktuellen lokalen Ausbruchsstatus prüfen. Keine pauschale Impfempfehlung."
     },
     {
       "id": "CH-TG",
