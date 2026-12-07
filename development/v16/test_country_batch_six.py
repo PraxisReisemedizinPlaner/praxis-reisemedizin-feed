@@ -1,5 +1,6 @@
 import copy
 from datetime import date
+from test_fixture_dates import catalogue_date
 import json
 from pathlib import Path
 import unittest
@@ -16,7 +17,7 @@ class SixthCountryBatchTests(unittest.TestCase):
         self.g=read("region_profiles_draft_v1.json")
         self.s=read("region_source_packages_v2.json")
     def test_approved_batch_and_review_preview(self):
-        out=build_public(self.c,date(2026,12,2))
+        out=build_public(self.c,catalogue_date())
         self.assertEqual(out["coverageCount"],250)
         self.assertEqual(out["approvedCount"],250)
         for code in CODES:
@@ -196,7 +197,7 @@ class SixthCountryBatchTests(unittest.TestCase):
         for code in CODES:self.assertIn(self.c["countries"][code]["name"],html)
         self.assertIn("2026-11-18",html)
     def test_release_keeps_seasonal_conflicts_unclassified(self):
-        self.assertEqual(build_public(self.c,date(2026,12,2))["approvedCount"],250)
+        self.assertEqual(build_public(self.c,catalogue_date())["approvedCount"],250)
         rows={r["id"]:r for r in build_public_regions(self.g,self.c,self.s,date(2026,11,21))["regions"]}
         for rid in ("NA-ETOSHA","NA-KUNENE","BW-OKAVANGO","BW-GABORONE"):
             self.assertEqual(rows[rid]["clinicalStatus"],"source_conflict")
