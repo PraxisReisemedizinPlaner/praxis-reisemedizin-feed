@@ -571,6 +571,18 @@
             "checkedAt": "2026-11-15",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ]
       },
@@ -669,12 +681,15 @@
           "https://www.auswaertiges-amt.de/de/reiseundsicherheit/keniasicherheit-208058",
           "https://wwwnc.cdc.gov/travel/destinations/traveler/none/kenya",
           "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Staendige-Impfkommission/Reiseimpfungen/reiseimpfung_inhalt.html",
-          "https://nairobi.diplo.de/ke-de/ueber-uns/adressenairobi-1510552"
+          "https://nairobi.diplo.de/ke-de/ueber-uns/adressenairobi-1510552",
+          "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+          "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee"
         ],
         "researchNotes": [
           "Gelbfieber nicht pauschal für alle Küsten- oder Städtereisen empfehlen.",
           "Nairobi-Zentrum nicht mit dem Umland oder dem ganzen Land gleichsetzen.",
-          "Poliomyelitis-Reiseindikation berücksichtigen; aktuelle Lage und Reisedauer prüfen."
+          "Poliomyelitis-Reiseindikation berücksichtigen; aktuelle Lage und Reisedauer prüfen.",
+          "2026-12-14 · CDC-Stand 09.12.2026: Land in die Reiseliste aufgenommen. Die Nachweispflicht für die konkrete Reise separat anhand amtlicher Vorgaben prüfen."
         ],
         "proposedSources": [
           {
@@ -700,6 +715,18 @@
             "checkedAt": "2026-11-15",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "warning": "Am 15.11.2026 ausdrücklich durch Dr. med. Sebastian Münster als Länderpaket medizinisch freigegeben; einschließlich dokumentierter Quellenabweichungen und Routenhinweise.",
@@ -708,6 +735,16 @@
           "Bei Einreise aus einem Gelbfiebergebiet ist für Personen ab zwölf Monaten ein Gelbfieberimpfnachweis erforderlich; die gesamte Anreise einschließlich Zwischenstopps prüfen.",
           "Gelbfieberimpfung ist nach AA für weite Teile Kenias empfohlen. Für ausschließlich Nairobi, Mombasa und bestimmte nordöstliche beziehungsweise Küstengebiete besteht keine allgemeine Empfehlung. Die genaue Route entscheidet; die Impfempfehlung ist von der Einreisepflicht zu unterscheiden.",
           "Polioimpfschutz und bei längeren Aufenthalten aktuelle WHO-Vorgaben zur Ausreiseimpfung prüfen."
+        ],
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "CDC-Polioliste"
+            ]
+          }
         ]
       },
       "publicationAllowed": true,
@@ -1310,6 +1347,12 @@
             "checkedAt": "2026-11-11",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ]
       },
@@ -1341,7 +1384,8 @@
           "Bei direkter Einreise aus Deutschland sind aktuell keine Pflichtimpfungen vorgeschrieben."
         ],
         "routeDependent": [
-          "Einreise aus Poliovirus-Risikogebiet: aktuellen Impfnachweis prüfen."
+          "Einreise aus Poliovirus-Risikogebiet: aktuellen Impfnachweis prüfen.",
+          "Die CDC melden einen Diphtherie-Ausbruch. Vor der Reise den Diphtherie-Impfschutz anhand der STIKO-Standardempfehlung prüfen."
         ]
       },
       "malariaAssessment": {
@@ -1394,6 +1438,30 @@
         "reviewedAt": "2026-11-11",
         "detailedRouteEvidence": [
           "Bei Einreise aus Ländern mit lokaler Poliovirus-Übertragung kann ein Poliomyelitis-Impfnachweis erforderlich sein; Reiseroute und aktuelle Einreisebestimmungen prüfen."
+        ],
+        "researchNotes": [
+          "2026-12-14 · CDC-Reisehinweis 08.12.2026 führt das Land in der Diphtherie-Ausbruchsmeldung."
+        ],
+        "proposedSources": [
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          }
+        ],
+        "evidenceLinks": [
+          "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
+        ],
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "Diphtherie-Reisehinweis"
+            ]
+          }
         ]
       },
       "publicationAllowed": true,
@@ -4185,6 +4253,12 @@
             "checkedAt": "2026-11-15",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/rmsf-mexico",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ]
       },
@@ -4209,7 +4283,8 @@
         ],
         "routeDependent": [
           "Chiapas, Campeche und südliches Chihuahua gesondert erfassen.",
-          "Ländliche Etappen: Ort und Bundesstaat für die Malariaberatung angeben."
+          "Ländliche Etappen: Ort und Bundesstaat für die Malariaberatung angeben.",
+          "Im Norden Mexikos vor Zecken schützen. Bei Fieber während der Reise oder binnen zwei Wochen nach Rückkehr rasch ärztlich abklären lassen und den Aufenthalt in Nordmexiko nennen."
         ]
       },
       "malariaAssessment": {
@@ -4263,7 +4338,8 @@
           "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
           "https://www.auswaertiges-amt.de/de/reiseundsicherheit/deutsche-auslandsvertretungen/mexiko-213652",
-          "https://www.gob.mx/salud/articulos/secretaria-de-salud-mantiene-acciones-para-eliminar-la-transmision-de-paludismo?idiom=es"
+          "https://www.gob.mx/salud/articulos/secretaria-de-salud-mantiene-acciones-para-eliminar-la-transmision-de-paludismo?idiom=es",
+          "https://wwwnc.cdc.gov/travel/notices/level1/rmsf-mexico"
         ],
         "proposedSources": [
           {
@@ -4301,12 +4377,19 @@
             "checkedAt": "2026-11-15",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/rmsf-mexico",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "researchNotes": [
           "CDC empfiehlt Prophylaxe in Campeche, Chiapas und südlichem Chihuahua; AA beschreibt geringes Risiko. Unterschiedliche Präventionsansätze bleiben sichtbar.",
           "Eine mexikanische Gesundheitsmeldung vom 05.11.2026 nennt vorwiegend Chiapas und 31 Staaten ohne Übertragung. Diese jüngere lokale Lageinformation ersetzt nicht automatisch internationale Reiseprophylaxeempfehlungen.",
-          "STIKO-Impfzuordnung; AA nennt zusätzlich Tollwut bei besonderer Exposition, STIKO keine routinemäßige Reiseimpfung gegen Hunde-Tollwut."
+          "STIKO-Impfzuordnung; AA nennt zusätzlich Tollwut bei besonderer Exposition, STIKO keine routinemäßige Reiseimpfung gegen Hunde-Tollwut.",
+          "2026-12-14 · CDC-Reisehinweis 10.12.2026: Rocky-Mountain-Fleckfieber im Norden, insbesondere Chihuahua, Baja California, Sonora, Coahuila und Nuevo León."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket einschließlich regionaler Quellenabweichungen ärztlich freigegeben.",
@@ -4327,7 +4410,17 @@
           "recordedAt": "2026-11-18",
           "statement": "alle 4 Länder sind freigegeben. bitte die nächsten Länder vorbereiten",
           "scope": "Mexiko, Costa Rica, Dominikanische Republik und Peru einschließlich 19 regionaler Quellenpakete."
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "Nordmexiko: Zeckenschutz und Fleckfieber"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -4380,7 +4473,7 @@
           },
           {
             "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
-            "checkedAt": "2026-12-07",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -4393,6 +4486,18 @@
           {
             "url": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11307-boletin-epidemiologico-n-41-5/file#page=6",
             "checkedAt": "2026-12-07",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.paho.org/sites/default/files/2026/12/phsa-elnino-regional-update-8dec-2026.pdf#page=10",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.ministeriodesalud.go.cr/index.php/muestratitulocomunicado/2633-salud-refuerza-acciones-de-vigilancia-y-control-ante-brote-de-chikungunya-en-pavas",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           }
@@ -4421,7 +4526,8 @@
           "Alajuela und Limón: Prophylaxe für die genaue Route ärztlich prüfen.",
           "Nordwesten: aktuelle Chikungunya-Lage prüfen; bei aktivem Ausbruch Impfung ab 12 Jahren beraten.",
           "Voraufenthalt u. a. in Peru, Kolumbien, Ecuador, Tansania oder Sambia: Gelbfiebernachweis prüfen; reine Flughafentransits nach AA ausgenommen.",
-          "Chikungunya: auch bei Aufenthalten außerhalb des Nordwestens den konkreten Reiseort und die aktuelle Ausbruchslage prüfen; Impfentscheidung nach STIKO individuell treffen."
+          "Chikungunya: auch bei Aufenthalten außerhalb des Nordwestens den konkreten Reiseort und die aktuelle Ausbruchslage prüfen; Impfentscheidung nach STIKO individuell treffen.",
+          "Chikungunya wurde auch außerhalb des Nordwestens übertragen, unter anderem in San José. Konkreten Aufenthaltsort und aktuellen Ausbruchsstatus prüfen. Tagsüber vor Mückenstichen schützen. Bei Reisen in ein Gebiet mit aktuellem Ausbruch die STIKO-Impfempfehlung ab 12 Jahren berücksichtigen."
         ]
       },
       "malariaAssessment": {
@@ -4475,7 +4581,9 @@
           "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
           "https://san-jose.diplo.de/cr-de/botschaft/adresse-1512874",
-          "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11307-boletin-epidemiologico-n-41-5/file#page=6"
+          "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11307-boletin-epidemiologico-n-41-5/file#page=6",
+          "https://www.paho.org/sites/default/files/2026/12/phsa-elnino-regional-update-8dec-2026.pdf#page=10",
+          "https://www.ministeriodesalud.go.cr/index.php/muestratitulocomunicado/2633-salud-refuerza-acciones-de-vigilancia-y-control-ante-brote-de-chikungunya-en-pavas"
         ],
         "proposedSources": [
           {
@@ -4498,7 +4606,7 @@
           },
           {
             "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
-            "checkedAt": "2026-12-07",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -4513,6 +4621,18 @@
             "checkedAt": "2026-12-07",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://www.paho.org/sites/default/files/2026/12/phsa-elnino-regional-update-8dec-2026.pdf#page=10",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.ministeriodesalud.go.cr/index.php/muestratitulocomunicado/2633-salud-refuerza-acciones-de-vigilancia-y-control-ante-brote-de-chikungunya-en-pavas",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "researchNotes": [
@@ -4520,7 +4640,8 @@
           "AA meldet einen Chikungunya-Ausbruch seit Juli 2026 im Nordwesten. Fortbestehen und genaue Orte vor Abreise erneut prüfen; keine dauerhafte Ausbruchsindikation ableiten.",
           "Gelbfieber: AA und RKI/WHO nennen abweichende Herkunftsgebiets- und Transitregeln. Vollständige Route aktuell prüfen.",
           "STIKO: Hepatitis A allgemein, weitere genannte Impfungen expositionsabhängig. AA nennt zusätzlich Tollwut bei besonderer Exposition.",
-          "Gezielte regionale Nachprüfung 07.12.2026: Das Gesundheitsministerium dokumentiert bis KW 42/2026 bestätigte Chikungunya-Fälle auch außerhalb des Nordwestens. AA und CDC führen weiterhin den Ausbruch im Nordwesten. Neuere lokale Meldungen und exakten Reiseort vor Abreise prüfen; keine pauschale landesweite Impfempfehlung."
+          "Gezielte regionale Nachprüfung 07.12.2026: Das Gesundheitsministerium dokumentiert bis KW 42/2026 bestätigte Chikungunya-Fälle auch außerhalb des Nordwestens. AA und CDC führen weiterhin den Ausbruch im Nordwesten. Neuere lokale Meldungen und exakten Reiseort vor Abreise prüfen; keine pauschale landesweite Impfempfehlung.",
+          "2026-12-14 · PAHO-Analyse (08.12.2026), Meldedaten bis KW 46: lokale Übertragung in allen sieben Provinzen. Das Gesundheitsministerium dokumentierte im September einen Ausbruch in Pavas, San José. La Carpio: neuer lokaler Status amtlich noch nicht direkt verifiziert."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket einschließlich regionaler Quellenabweichungen ärztlich freigegeben.",
@@ -4529,9 +4650,9 @@
           "Alajuela (Provinz): Alajuela: CDC empfiehlt Prophylaxe, AA differenziert Norden und übrige Gebiete. Orte und Übernachtungen ärztlich abgleichen.",
           "Limón (Provinz): Limón: CDC empfiehlt Malariaprophylaxe; AA beschreibt überwiegend geringes Risiko. Konkrete Route ärztlich beraten.",
           "Costa Rica – Nordwesten: Nordwesten: AA meldet Chikungunya-Ausbruch seit Juli 2026. Vor Abreise örtliche Lage prüfen; bei aktivem Ausbruch Impfung ab 12 Jahren beraten. Auch außerhalb des Nordwestens wurden 2026 Fälle gemeldet; aktuelle örtliche Lage prüfen.",
-          "Costa Rica – weitere Provinzen: Weitere Provinzen: genaue Orte und aktuelle Meldungen prüfen; in Teilen von Puntarenas beschreibt AA Malariaexposition. Auch außerhalb des Nordwestens wurden 2026 Fälle gemeldet; aktuelle örtliche Lage prüfen."
+          "Costa Rica – weitere Provinzen: Weitere Provinzen: genaue Orte und aktuelle Meldungen prüfen; in Teilen von Puntarenas beschreibt AA Malariaexposition. Auch außerhalb des Nordwestens wurden 2026 Chikungunya-Fälle gemeldet; aktuelle örtliche Lage prüfen."
         ],
-        "regionalReviewUntil": "2026-12-14",
+        "regionalReviewUntil": "2026-12-21",
         "vaccinationBasis": {
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
@@ -4543,16 +4664,39 @@
           "scope": "Mexiko, Costa Rica, Dominikanische Republik und Peru einschließlich 19 regionaler Quellenpakete."
         },
         "regionalApprovalRecord": {
-          "recordedAt": "2026-12-07",
+          "recordedAt": "2026-12-14",
           "reviewer": "Dr. med. Sebastian Münster",
-          "statement": "Alle freizugebenden ärztlichen Freigaben sind hiermit erteilt",
-          "scope": "Gezielte regionale Nachprüfung und freigegebene Hinweise; keine vollständige erneute Länderprüfung.",
+          "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+          "scope": "Gezielte regionale Nachprüfung",
           "regionIds": [
             "CR-NORTHWEST",
             "CR-OTHER"
           ],
-          "nextSourceCheckDate": "2026-12-14"
-        }
+          "nextSourceCheckDate": "2026-12-21"
+        },
+        "regionalApprovalHistory": [
+          {
+            "recordedAt": "2026-12-07",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden ärztlichen Freigaben sind hiermit erteilt",
+            "scope": "Gezielte regionale Nachprüfung und freigegebene Hinweise; keine vollständige erneute Länderprüfung.",
+            "regionIds": [
+              "CR-NORTHWEST",
+              "CR-OTHER"
+            ],
+            "nextSourceCheckDate": "2026-12-14"
+          }
+        ],
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "Chikungunya"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -7378,6 +7522,18 @@
             "checkedAt": "2026-11-18",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ]
       },
@@ -7400,7 +7556,8 @@
         ],
         "routeDependent": [
           "Torres-Straße, Tiwi-Inseln und ländliches Murray-Tal: Impfentscheidung zur Japanischen Enzephalitis anhand von Saison, Reisezeit, Aufenthaltsdauer und Mückenexposition prüfen.",
-          "Bei Einreise nach relevantem Gelbfieber-Voraufenthalt oder längerem Transit Nachweis und australische Vorgaben zur konkreten Route prüfen."
+          "Bei Einreise nach relevantem Gelbfieber-Voraufenthalt oder längerem Transit Nachweis und australische Vorgaben zur konkreten Route prüfen.",
+          "Die CDC führen Australien seit dem 09.12.2026 in ihrem Polio-Reisehinweis. Vor der Reise den Standardimpfschutz prüfen und die Indikation für eine Auffrischung individuell klären."
         ]
       },
       "malariaAssessment": {
@@ -7449,7 +7606,9 @@
           "https://australien.diplo.de/au-de/ueber-uns/botschaft",
           "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/japanese-encephalitis.html",
           "https://immunisationhandbook.health.gov.au/contents/vaccine-preventable-diseases/japanese-encephalitis",
-          "https://www.health.gov.au/sites/default/files/2026-11/national-guidelines-for-yellow-fever-vaccination-centres-and-providers.pdf"
+          "https://www.health.gov.au/sites/default/files/2026-11/national-guidelines-for-yellow-fever-vaccination-centres-and-providers.pdf",
+          "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+          "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee"
         ],
         "proposedSources": [
           {
@@ -7493,12 +7652,25 @@
             "checkedAt": "2026-11-18",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "researchNotes": [
           "Hepatitis A wird vom Auswärtigen Amt allgemein empfohlen, steht für Australien aber nicht als allgemeine Reiseimpfung in der STIKO-Ländertabelle.",
           "Australien bittet bei einschlägigem Aufenthalt in einem Risikogebiet innerhalb der letzten sechs Tage um einen Nachweis. Nach australischer Behördeninformation wird die Einreise bei fehlendem Nachweis nicht allein deswegen verweigert.",
-          "Für Japanische Enzephalitis aktuelle örtliche Gesundheitsinformationen heranziehen. Für eine kurze reine Städtereise besteht in der Regel keine Impfindikation."
+          "Für Japanische Enzephalitis aktuelle örtliche Gesundheitsinformationen heranziehen. Für eine kurze reine Städtereise besteht in der Regel keine Impfindikation.",
+          "2026-12-14 · CDC-Stand 09.12.2026: Land in die Reiseliste aufgenommen. Die Nachweispflicht für die konkrete Reise separat anhand amtlicher Vorgaben prüfen."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
@@ -7518,7 +7690,17 @@
           "recordedAt": "2026-11-18",
           "statement": "Alle vier Länder sind auch medizinisch freigegeben.",
           "scope": "Australien, Neuseeland, Kanada und USA einschließlich der regionalen Quellenpakete."
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "CDC-Polioliste"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -8472,7 +8654,7 @@
           },
           {
             "url": "https://www.bag.admin.ch/de/chikungunya-fieber",
-            "checkedAt": "2026-12-07",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -8485,6 +8667,12 @@
           {
             "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
             "checkedAt": "2026-12-07",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www4.ti.ch/dss/dsp/umc/cosa-facciamo/malattie-infettive/malattie-a-z/malattie-a-z-indice/febbre-chikungunya",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           }
@@ -8558,7 +8746,8 @@
           "https://bern.diplo.de/ch-de/service/01-hilfe-fuer-deutsche-1218354",
           "https://www.bag.admin.ch/de/chikungunya-fieber",
           "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04",
-          "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html"
+          "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
+          "https://www4.ti.ch/dss/dsp/umc/cosa-facciamo/malattie-infettive/malattie-a-z/malattie-a-z-indice/febbre-chikungunya"
         ],
         "proposedSources": [
           {
@@ -8599,7 +8788,7 @@
           },
           {
             "url": "https://www.bag.admin.ch/de/chikungunya-fieber",
-            "checkedAt": "2026-12-07",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -8614,11 +8803,18 @@
             "checkedAt": "2026-12-07",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://www4.ti.ch/dss/dsp/umc/cosa-facciamo/malattie-infettive/malattie-a-z/malattie-a-z-indice/febbre-chikungunya",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "researchNotes": [
           "BAG und STIKO-Ländertabelle führen das Tessin als Ausnahme der schweizerischen FSME-Risikoeinstufung. Genf gehört nach BAG zu den Risikogebieten.",
-          "Gezielte regionale Nachprüfung 07.12.2026: Im Tessin wurden 2026 erstmals lokale Chikungunya-Übertragungen bestätigt (BAG; ECDC nennt vier Fälle in der Magadino-Ebene, Meldung vom 04.11.2026). Mückenschutz auch tagsüber; vor Abreise aktuellen lokalen Ausbruchsstatus prüfen. Keine pauschale Impfempfehlung."
+          "Gezielte regionale Nachprüfung 07.12.2026: Im Tessin wurden 2026 erstmals lokale Chikungunya-Übertragungen bestätigt (BAG; ECDC nennt vier Fälle in der Magadino-Ebene, Meldung vom 04.11.2026). Mückenschutz auch tagsüber; vor Abreise aktuellen lokalen Ausbruchsstatus prüfen. Keine pauschale Impfempfehlung.",
+          "2026-12-14 · Tessin: kantonale Fachseite bestätigt vier lokale Fälle im Oktober 2026. Aktueller Ausbruchsstatus bleibt offen. Wiedervorlage 21.12.2026."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
@@ -8627,7 +8823,7 @@
           "Thurgau: Die STIKO-Ländertabelle führt Thurgau als hochendemisch auf. Bei Zeckenexposition FSME-Impfschutz prüfen.",
           "Weitere Schweizer Kantone: Nach BAG gelten außer dem Tessin alle Schweizer Kantone einschließlich Genf als Risikogebiete. Bei Zeckenexposition den Impfstatus prüfen."
         ],
-        "regionalReviewUntil": "2026-12-14",
+        "regionalReviewUntil": "2026-12-21",
         "vaccinationBasis": {
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
@@ -8639,15 +8835,37 @@
           "scope": "Kroatien, Slowenien, Schweiz und Tschechien einschließlich der regionalen Quellenpakete."
         },
         "regionalApprovalRecord": {
-          "recordedAt": "2026-12-07",
+          "recordedAt": "2026-12-14",
           "reviewer": "Dr. med. Sebastian Münster",
-          "statement": "Alle freizugebenden ärztlichen Freigaben sind hiermit erteilt",
-          "scope": "Gezielte regionale Nachprüfung und freigegebene Hinweise; keine vollständige erneute Länderprüfung.",
+          "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+          "scope": "Gezielte regionale Nachprüfung",
           "regionIds": [
             "CH-TI"
           ],
-          "nextSourceCheckDate": "2026-12-14"
-        }
+          "nextSourceCheckDate": "2026-12-21"
+        },
+        "regionalApprovalHistory": [
+          {
+            "recordedAt": "2026-12-07",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden ärztlichen Freigaben sind hiermit erteilt",
+            "scope": "Gezielte regionale Nachprüfung und freigegebene Hinweise; keine vollständige erneute Länderprüfung.",
+            "regionIds": [
+              "CH-TI"
+            ],
+            "nextSourceCheckDate": "2026-12-14"
+          }
+        ],
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "Tessin: Quellenwiedervorlage"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -16866,6 +17084,12 @@
             "checkedAt": "2026-11-20",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-venezuela",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ]
       },
@@ -16893,7 +17117,8 @@
         ],
         "routeDependent": [
           "Gelbfieberimpfung anhand der konkreten Etappen, des Alters und möglicher Kontraindikationen prüfen. Den Gelbfiebernachweis für Vorreise, Transit und Weiterreise gesondert berücksichtigen.",
-          "Dengue-Impfung gemäß STIKO bei entsprechender Exposition und labordiagnostisch gesicherter früherer Dengue-Infektion ab vier Jahren prüfen. Chikungunya-Impfung nach aktueller STIKO-Indikation und persönlichem Risiko beurteilen."
+          "Dengue-Impfung gemäß STIKO bei entsprechender Exposition und labordiagnostisch gesicherter früherer Dengue-Infektion ab vier Jahren prüfen. Chikungunya-Impfung nach aktueller STIKO-Indikation und persönlichem Risiko beurteilen.",
+          "Für Reisen nach La Guaira empfehlen die CDC eine Gelbfieberimpfung. Aufenthalte an der Küste bei einer Route über Caracas gesondert erfassen und die Impfindikation individuell klären."
         ]
       },
       "malariaAssessment": {
@@ -16944,7 +17169,8 @@
           "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "https://wwwnc.cdc.gov/travel/destinations/traveler/none/venezuela",
           "https://caracas.diplo.de/ve-de/botschaft/1219510-1219510",
-          "https://caracas.diplo.de/ve-de/2405752-2405752"
+          "https://caracas.diplo.de/ve-de/2405752-2405752",
+          "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-venezuela"
         ],
         "proposedSources": [
           {
@@ -16976,11 +17202,18 @@
             "checkedAt": "2026-11-20",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-venezuela",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "researchNotes": [
           "Das Auswärtige Amt weist seit 2026 auf eine höhere Gelbfieber-Risikoeinschätzung für mehrere zuvor niedriger bewertete Bundesstaaten hin. Die ältere Gebietseinstufung aus der WHO-Basis nicht pauschal auf die aktuelle Route übertragen.",
-          "Auswärtiges Amt und CDC bewerten die Malaria-Prophylaxe für nördliche Stationen unterschiedlich."
+          "Auswärtiges Amt und CDC bewerten die Malaria-Prophylaxe für nördliche Stationen unterschiedlich.",
+          "2026-12-14 · CDC-Reisehinweis 02.12.2026: Impfempfehlung für La Guaira nach dort gemeldeten Gelbfieberfällen."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
@@ -16994,7 +17227,17 @@
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-11-20"
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "Gelbfieber La Guaira"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -18158,7 +18401,7 @@
         "approvedSources": [
           {
             "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kubasicherheit-212208",
-            "checkedAt": "2026-11-21",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -18177,6 +18420,18 @@
           {
             "url": "https://www.auswaertiges-amt.de/de/service/laender/kuba-node/kuba-212212",
             "checkedAt": "2026-11-21",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-cuba",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           }
@@ -18206,7 +18461,8 @@
         "routeDependent": [
           "Eine Dengue-Impfung nach STIKO bei entsprechender Exposition ab vier Jahren prüfen, wenn eine frühere Dengue-Infektion labordiagnostisch gesichert ist.",
           "Eine Chikungunya-Impfung nach aktueller STIKO-Indikation, persönlicher Exposition und Impfstoff-Fachinformation beurteilen.",
-          "Mückenschutz tagsüber wegen Dengue und Chikungunya sowie abends und nachts wegen Oropouche. In der Schwangerschaft frühzeitig reisemedizinisch beraten lassen."
+          "Mückenschutz tagsüber wegen Dengue und Chikungunya sowie abends und nachts wegen Oropouche. In der Schwangerschaft frühzeitig reisemedizinisch beraten lassen.",
+          "Wegen der aktuellen Chikungunya- und Dengueausbrüche tagsüber konsequent vor Mückenstichen schützen. Bei Reisen in ein aktuelles Chikungunya-Ausbruchsgebiet empfiehlt die STIKO die Impfung ab 12 Jahren. Individuelle Exposition und Impfstoffwahl ärztlich beurteilen."
         ]
       },
       "malariaAssessment": {
@@ -18252,12 +18508,14 @@
           "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kubasicherheit-212208",
           "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "https://wwwnc.cdc.gov/travel/destinations/traveler/none/cuba",
-          "https://www.auswaertiges-amt.de/de/service/laender/kuba-node/kuba-212212"
+          "https://www.auswaertiges-amt.de/de/service/laender/kuba-node/kuba-212212",
+          "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-cuba",
+          "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html"
         ],
         "proposedSources": [
           {
             "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kubasicherheit-212208",
-            "checkedAt": "2026-11-21",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -18278,10 +18536,23 @@
             "checkedAt": "2026-11-21",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-cuba",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "researchNotes": [
-          "Das Auswärtige Amt rät zum Quellenstand vom 21.11.2026 dringend von Reisen nach Kuba ab. Die medizinische Notfallversorgung und mögliche Rücktransporte sind erheblich eingeschränkt. Aktuellen Stand vor Reiseentscheidung prüfen."
+          "Das Auswärtige Amt rät zum Quellenstand vom 21.11.2026 dringend von Reisen nach Kuba ab. Die medizinische Notfallversorgung und mögliche Rücktransporte sind erheblich eingeschränkt. Aktuellen Stand vor Reiseentscheidung prüfen.",
+          "2026-12-14 · CDC-Reisehinweis 10.12.2026: deutlicher Anstieg bei Kuba-Rückreisenden. Auswärtiges Amt nennt parallele Ausbrüche von Chikungunya und Dengue."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
@@ -18291,7 +18562,17 @@
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-11-21"
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "Chikungunya-Ausbruch"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -30611,7 +30892,7 @@
           },
           {
             "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
-            "checkedAt": "2026-11-25",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -30624,6 +30905,12 @@
           {
             "url": "https://www.cdc.gov/malaria/travelers/country_table/l.html",
             "checkedAt": "2026-11-25",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           }
@@ -30697,7 +30984,8 @@
           "https://tripolis.diplo.de/ly-de/ueber-uns/219628-219628",
           "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
           "https://www.auswaertiges-amt.de/de/reiseundsicherheit/reise-gesundheit/2517492-2517492",
-          "https://www.cdc.gov/malaria/travelers/country_table/l.html"
+          "https://www.cdc.gov/malaria/travelers/country_table/l.html",
+          "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
         ],
         "proposedSources": [
           {
@@ -30720,7 +31008,7 @@
           },
           {
             "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
-            "checkedAt": "2026-11-25",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -30735,11 +31023,18 @@
             "checkedAt": "2026-11-25",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "researchNotes": [
           "Die WHO führt Libyen im Bericht vom November 2026 unter Staaten mit cVDPV2-Nachweis. Die Maßnahmen zur Ausreiseimpfung hängen von der Einstufung der Übertragung ab.",
-          "Zu Meningokokken ACWY berichtet das Auswärtige Amt von abweichenden Angaben und keiner Kontrolle bei Einreise. Die aktuellen nationalen Anforderungen vorab klären."
+          "Zu Meningokokken ACWY berichtet das Auswärtige Amt von abweichenden Angaben und keiner Kontrolle bei Einreise. Die aktuellen nationalen Anforderungen vorab klären.",
+          "2026-12-14 · CDC-Stand 09.12.2026: Land in die Reiseliste aufgenommen. Die Nachweispflicht für die konkrete Reise separat anhand amtlicher Vorgaben prüfen."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
@@ -30749,7 +31044,17 @@
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-11-25"
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "CDC-Polioliste"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -30945,13 +31250,19 @@
           },
           {
             "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
-            "checkedAt": "2026-11-25",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
           {
             "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/reise-gesundheit/2517492-2517492",
             "checkedAt": "2026-11-25",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           }
@@ -31025,7 +31336,8 @@
           "https://www.auswaertiges-amt.de/de/reiseundsicherheit/israelsicherheit-203814",
           "https://tel-aviv.diplo.de/il-de/1444910-1444910",
           "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
-          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/reise-gesundheit/2517492-2517492"
+          "https://www.auswaertiges-amt.de/de/reiseundsicherheit/reise-gesundheit/2517492-2517492",
+          "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
         ],
         "proposedSources": [
           {
@@ -31048,7 +31360,7 @@
           },
           {
             "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
-            "checkedAt": "2026-11-25",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -31057,11 +31369,18 @@
             "checkedAt": "2026-11-25",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "researchNotes": [
           "Die jüngere WHO-Einstufung weicht von der STIKO-DTG-Ländertabelle und dem Auswärtigen Amt ab. Laut Auswärtigem Amt finden derzeit keine Kontrollen des Polio-Nachweises bei Ausreise statt.",
-          "Tollwut: Das Auswärtige Amt nennt eine individuelle Indikation. Die STIKO-DTG führt keine routinemäßige Reiseimpfung auf."
+          "Tollwut: Das Auswärtige Amt nennt eine individuelle Indikation. Die STIKO-DTG führt keine routinemäßige Reiseimpfung auf.",
+          "2026-12-14 · CDC-Stand 09.12.2026: Land aus der Reiseliste gestrichen. Die Nachweispflicht für die konkrete Reise separat anhand amtlicher Vorgaben prüfen."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
@@ -31071,7 +31390,17 @@
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-11-25"
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "CDC-Polioliste"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -32231,6 +32560,12 @@
             "checkedAt": "2026-11-25",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ]
       },
@@ -32259,7 +32594,8 @@
         ],
         "routeDependent": [
           "Für Flüge nach Conakry den Nachweis auch bei direkter Reise aus Deutschland einplanen und bei Ausnahmen oder Kontraindikationen vorab die zuständige Behörde kontaktieren.",
-          "Polio-Impfstatus prüfen und fehlende Impfungen ergänzen. Reisesaison und Exposition bei der ACWY-Indikation berücksichtigen."
+          "Polio-Impfstatus prüfen und fehlende Impfungen ergänzen. Reisesaison und Exposition bei der ACWY-Indikation berücksichtigen.",
+          "Die CDC melden einen Diphtherie-Ausbruch. Vor der Reise den Diphtherie-Impfschutz anhand der STIKO-Standardempfehlung prüfen."
         ]
       },
       "malariaAssessment": {
@@ -32309,7 +32645,8 @@
           "https://conakry.diplo.de/gn-de",
           "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Guinea",
           "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
-          "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee"
+          "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
+          "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
         ],
         "proposedSources": [
           {
@@ -32347,11 +32684,18 @@
             "checkedAt": "2026-11-25",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "researchNotes": [
           "Die STIKO-DTG-Tabelle führt für die direkte Anreise aus Deutschland keinen allgemeinen Gelbfieber-Nachweis auf. Die CDC-Angabe ist ausdrücklich auf den Flughafen Conakry bezogen.",
-          "Die WHO führt Guinea im November 2026 bei den Ländern mit früherem Poliovirus-Nachweis ohne aktuelle Einstufung als infiziert."
+          "Die WHO führt Guinea im November 2026 bei den Ländern mit früherem Poliovirus-Nachweis ohne aktuelle Einstufung als infiziert.",
+          "2026-12-14 · CDC-Reisehinweis 08.12.2026 führt das Land in der Diphtherie-Ausbruchsmeldung."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
@@ -32361,7 +32705,17 @@
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-11-25"
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "Diphtherie-Reisehinweis"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -33368,7 +33722,13 @@
           },
           {
             "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
-            "checkedAt": "2026-11-30",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           }
@@ -33448,7 +33808,8 @@
           "https://www.auswaertiges-amt.de/de/service/laender/cotedivoire-node/cotedivoiresicherheit/209460",
           "https://abidjan.diplo.de/ci-de/oeffnungszeit",
           "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
-          "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee"
+          "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
+          "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
         ],
         "proposedSources": [
           {
@@ -33477,13 +33838,20 @@
           },
           {
             "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
-            "checkedAt": "2026-11-30",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           }
         ],
         "researchNotes": [
-          "Gelbfieberimpfung zum Eigenschutz auch unabhängig von der Einreiseauflage beurteilen."
+          "Gelbfieberimpfung zum Eigenschutz auch unabhängig von der Einreiseauflage beurteilen.",
+          "2026-12-14 · CDC-Stand 09.12.2026: Land aus der Reiseliste gestrichen. Die Nachweispflicht für die konkrete Reise separat anhand amtlicher Vorgaben prüfen."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
@@ -33493,7 +33861,17 @@
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-11-30"
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "CDC-Polioliste"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -34273,6 +34651,12 @@
             "checkedAt": "2026-11-30",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ]
       },
@@ -34303,7 +34687,8 @@
         "routeDependent": [
           "Für Aufenthalte über vier Wochen nennt die STIKO-DTG eine dokumentierte Polio-Impfung vier Wochen bis zwölf Monate vor der Ausreise. Aktuelle Nachweisvorgaben prüfen und den Internationalen Impfausweis mitführen.",
           "Für Meningokokken ACWY Reisesaison, Aufenthaltsdauer und enge Kontakte bei der individuellen Impfindikation berücksichtigen.",
-          "Voraufenthalte und auch kurze Transits über Gelbfiebergebiete erfassen."
+          "Voraufenthalte und auch kurze Transits über Gelbfiebergebiete erfassen.",
+          "Die CDC melden einen Diphtherie-Ausbruch. Vor der Reise den Diphtherie-Impfschutz anhand der STIKO-Standardempfehlung prüfen."
         ]
       },
       "malariaAssessment": {
@@ -34353,7 +34738,8 @@
           "https://nigeria.diplo.de/ng-de/vertretungen/botschaft",
           "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
           "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
-          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/nigeria"
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/nigeria",
+          "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
         ],
         "proposedSources": [
           {
@@ -34391,11 +34777,18 @@
             "checkedAt": "2026-11-30",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "researchNotes": [
           "Die Gelbfieberimpfung zum Eigenschutz und die Nachweispflicht für die Reiseroute gesondert beurteilen.",
-          "Das Auswärtige Amt nennt für deutsche Staatsangehörige mit gültigem, außerhalb Nigerias ausgestelltem internationalem Impfnachweis keine zusätzliche e-Yellow Card."
+          "Das Auswärtige Amt nennt für deutsche Staatsangehörige mit gültigem, außerhalb Nigerias ausgestelltem internationalem Impfnachweis keine zusätzliche e-Yellow Card.",
+          "2026-12-14 · CDC-Reisehinweis 08.12.2026 führt das Land in der Diphtherie-Ausbruchsmeldung."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
@@ -34405,7 +34798,17 @@
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-11-30"
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "Diphtherie-Reisehinweis"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -34465,7 +34868,13 @@
           },
           {
             "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
-            "checkedAt": "2026-11-30",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           }
@@ -34545,7 +34954,8 @@
           "https://www.auswaertiges-amt.de/de/reiseundsicherheit/kamerunsicherheit-208874",
           "https://www.auswaertiges-amt.de/de/reiseundsicherheit/deutsche-auslandsvertretungen/kamerun-208878",
           "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
-          "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee"
+          "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
+          "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
         ],
         "proposedSources": [
           {
@@ -34574,14 +34984,21 @@
           },
           {
             "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
-            "checkedAt": "2026-11-30",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           }
         ],
         "researchNotes": [
           "Die Gelbfieberimpfung zum Eigenschutz und die Nachweispflicht für die Reiseroute gesondert beurteilen.",
-          "Die STIKO-DTG-Ländertabelle bezieht sich bei Polio auf die WHO-Einstufung vom August 2026."
+          "Die STIKO-DTG-Ländertabelle bezieht sich bei Polio auf die WHO-Einstufung vom August 2026.",
+          "2026-12-14 · CDC-Stand 09.12.2026: Land aus der Reiseliste gestrichen. Die Nachweispflicht für die konkrete Reise separat anhand amtlicher Vorgaben prüfen."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
@@ -34591,7 +35008,17 @@
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-11-30"
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "CDC-Polioliste"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -36495,7 +36922,13 @@
           },
           {
             "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
-            "checkedAt": "2026-11-30",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           }
@@ -36572,7 +37005,8 @@
           "https://www.auswaertiges-amt.de/de/reiseundsicherheit/dschibutisicherheit-212168",
           "https://www.auswaertiges-amt.de/de/service/laender/dschibuti-node/dschibuti-212172",
           "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
-          "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee"
+          "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
+          "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
         ],
         "proposedSources": [
           {
@@ -36601,13 +37035,20 @@
           },
           {
             "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
-            "checkedAt": "2026-11-30",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+            "checkedAt": "2026-12-14",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           }
         ],
         "researchNotes": [
-          "Das Auswärtige Amt nennt ACWY und Tollwut bei individueller Indikation. Die STIKO-DTG-Ländertabelle führt diese für Dschibuti nicht als routinemäßige Reiseimpfungen auf."
+          "Das Auswärtige Amt nennt ACWY und Tollwut bei individueller Indikation. Die STIKO-DTG-Ländertabelle führt diese für Dschibuti nicht als routinemäßige Reiseimpfungen auf.",
+          "2026-12-14 · CDC-Stand 09.12.2026: Land aus der Reiseliste gestrichen. Die Nachweispflicht für die konkrete Reise separat anhand amtlicher Vorgaben prüfen."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
@@ -36617,7 +37058,17 @@
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-11-30"
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "CDC-Polioliste"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -36677,6 +37128,12 @@
             "checkedAt": "2026-11-30",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ]
       },
@@ -36704,7 +37161,8 @@
         "routeDependent": [
           "Für Aufenthalte über vier Wochen nennt die STIKO-DTG eine dokumentierte Polio-Impfung vier Wochen bis zwölf Monate vor der Ausreise. Aktuelle Vorgaben für die konkrete Reiseroute prüfen.",
           "Das Auswärtige Amt warnt vor Reisen nach Somalia und in die Gewässer vor Somalia.",
-          "Bei Aufenthalten in Banaadir, Bakool, Bay, Gado, Galgadud, Hiran oder in den zentralen und südlichen Juba- und Shabelle-Gebieten die Gelbfieber-Impfung in der reisemedizinischen Beratung individuell prüfen."
+          "Bei Aufenthalten in Banaadir, Bakool, Bay, Gado, Galgadud, Hiran oder in den zentralen und südlichen Juba- und Shabelle-Gebieten die Gelbfieber-Impfung in der reisemedizinischen Beratung individuell prüfen.",
+          "Die CDC melden einen Diphtherie-Ausbruch. Vor der Reise den Diphtherie-Impfschutz anhand der STIKO-Standardempfehlung prüfen."
         ]
       },
       "malariaAssessment": {
@@ -36753,7 +37211,8 @@
           "https://www.auswaertiges-amt.de/de/service/laender/somalia-node/somaliasicherheit-203132",
           "https://www.auswaertiges-amt.de/de/service/laender/somalia-node/somalia-203136",
           "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
-          "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee"
+          "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
+          "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
         ],
         "proposedSources": [
           {
@@ -36785,10 +37244,17 @@
             "checkedAt": "2026-11-30",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "researchNotes": [
-          "Das Auswärtige Amt empfiehlt die Gelbfieberimpfung nur für ausgewählte Reisende in den genannten Gebieten mit geringem Risiko. Für Weiterreisen die Nachweispflicht des nächsten Landes separat prüfen."
+          "Das Auswärtige Amt empfiehlt die Gelbfieberimpfung nur für ausgewählte Reisende in den genannten Gebieten mit geringem Risiko. Für Weiterreisen die Nachweispflicht des nächsten Landes separat prüfen.",
+          "2026-12-14 · CDC-Reisehinweis 08.12.2026 führt das Land in der Diphtherie-Ausbruchsmeldung."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
@@ -36798,7 +37264,17 @@
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-11-30"
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "Diphtherie-Reisehinweis"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -42020,6 +42496,12 @@
             "checkedAt": "2026-12-02",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ]
       },
@@ -42047,7 +42529,8 @@
           "Bei Aufenthalt über vier Wochen den Polio-Impfnachweis für die Ausreise prüfen. Nach WHO-Angabe in der STIKO-Ländertabelle soll die dokumentierte Impfung vier Wochen bis zwölf Monate vor der Ausreise erfolgt sein."
         ],
         "routeDependent": [
-          "Die STIKO empfiehlt den Gelbfieberschutz für die ausgewiesenen südlichen Risikogebiete einschließlich N’Djamena. Bei einer Reise ausschließlich in die nördliche Sahara ist die Schutzimpfung nach STIKO nicht angezeigt. Eine Einreisevorgabe kann trotzdem greifen."
+          "Die STIKO empfiehlt den Gelbfieberschutz für die ausgewiesenen südlichen Risikogebiete einschließlich N’Djamena. Bei einer Reise ausschließlich in die nördliche Sahara ist die Schutzimpfung nach STIKO nicht angezeigt. Eine Einreisevorgabe kann trotzdem greifen.",
+          "Die CDC melden einen Diphtherie-Ausbruch. Vor der Reise den Diphtherie-Impfschutz anhand der STIKO-Standardempfehlung prüfen."
         ]
       },
       "malariaAssessment": {
@@ -42108,7 +42591,8 @@
           "https://www.auswaertiges-amt.de/de/reiseundsicherheit/tschadsicherheit-225774",
           "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
           "https://wwwnc.cdc.gov/travel/destinations/traveler/none/chad/",
-          "https://ndjamena.diplo.de/td-de"
+          "https://ndjamena.diplo.de/td-de",
+          "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
         ],
         "proposedSources": [
           {
@@ -42140,12 +42624,19 @@
             "checkedAt": "2026-12-02",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "researchNotes": [
           "Die nationale Gelbfieber-Nachweispflicht und die Schutzimpfindikation sind getrennt zu prüfen.",
           "Die CDC empfehlen eine landesweite Malariaprophylaxe. Für die Übergangszone unterscheidet das Auswärtige Amt nach Reisemonat.",
-          "Aktuelle Teilreisewarnung und Hinweise des Auswärtigen Amtes berücksichtigen."
+          "Aktuelle Teilreisewarnung und Hinweise des Auswärtigen Amtes berücksichtigen.",
+          "2026-12-14 · CDC-Reisehinweis 08.12.2026 führt das Land in der Diphtherie-Ausbruchsmeldung."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
@@ -42158,7 +42649,17 @@
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-12-02"
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "Diphtherie-Reisehinweis"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -42223,6 +42724,12 @@
             "checkedAt": "2026-12-02",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ]
       },
@@ -42251,7 +42758,8 @@
         ],
         "routeDependent": [
           "Medizinisch empfiehlt die STIKO die Gelbfieberimpfung für den Süden außerhalb der Sahara. Bei einer reinen Reise in die nördliche Sahara besteht laut STIKO keine Schutzimpfindikation. Die Nachweispflicht gilt weiterhin.",
-          "Bei Aufenthalten über vier Wochen Polio-Impfung und Dokumentation im internationalen Impfausweis prüfen. Die WHO nennt ein Zeitfenster von vier Wochen bis zwölf Monaten vor Ausreise."
+          "Bei Aufenthalten über vier Wochen Polio-Impfung und Dokumentation im internationalen Impfausweis prüfen. Die WHO nennt ein Zeitfenster von vier Wochen bis zwölf Monaten vor Ausreise.",
+          "Die CDC melden einen Diphtherie-Ausbruch. Vor der Reise den Diphtherie-Impfschutz anhand der STIKO-Standardempfehlung prüfen."
         ]
       },
       "malariaAssessment": {
@@ -42312,7 +42820,8 @@
           "https://www.auswaertiges-amt.de/de/service/laender/mali-node/malisicherheit-208258",
           "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
           "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mali",
-          "https://bamako.diplo.de/ml-de/ueber-uns/akklf-uebersicht-botschaft-1505614"
+          "https://bamako.diplo.de/ml-de/ueber-uns/akklf-uebersicht-botschaft-1505614",
+          "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
         ],
         "proposedSources": [
           {
@@ -42344,10 +42853,17 @@
             "checkedAt": "2026-12-02",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "researchNotes": [
-          "Das Auswärtige Amt staffelt das Malariarisiko nach Region und Saison. Die CDC empfehlen für das gesamte Land eine medikamentöse Vorsorge."
+          "Das Auswärtige Amt staffelt das Malariarisiko nach Region und Saison. Die CDC empfehlen für das gesamte Land eine medikamentöse Vorsorge.",
+          "2026-12-14 · CDC-Reisehinweis 08.12.2026 führt das Land in der Diphtherie-Ausbruchsmeldung."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
@@ -42360,7 +42876,17 @@
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-12-02"
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "Diphtherie-Reisehinweis"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -42426,6 +42952,12 @@
             "checkedAt": "2026-12-02",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ]
       },
@@ -42452,7 +42984,8 @@
         ],
         "routeDependent": [
           "Die STIKO empfiehlt Gelbfieberschutz in den ausgewiesenen südlichen Regionen einschließlich Nouakchott. Bei ausschließlicher Reise in die nördlichen Sahararegionen ist diese Schutzimpfung laut STIKO nicht angezeigt. Die Herkunft der Reise separat prüfen.",
-          "Die STIKO empfiehlt, fehlenden oder unvollständigen Polioimpfschutz zu ergänzen. Das Auswärtige Amt empfiehlt zusätzlich eine Auffrischung, wenn die letzte Dosis mehr als zehn Jahre zurückliegt."
+          "Die STIKO empfiehlt, fehlenden oder unvollständigen Polioimpfschutz zu ergänzen. Das Auswärtige Amt empfiehlt zusätzlich eine Auffrischung, wenn die letzte Dosis mehr als zehn Jahre zurückliegt.",
+          "Die CDC melden einen Diphtherie-Ausbruch. Vor der Reise den Diphtherie-Impfschutz anhand der STIKO-Standardempfehlung prüfen."
         ]
       },
       "malariaAssessment": {
@@ -42514,7 +43047,8 @@
           "https://www.auswaertiges-amt.de/de/reiseundsicherheit/mauretaniensicherheit-219190",
           "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
           "https://wwwnc.cdc.gov/travel/destinations/traveler/vfr/mauritania",
-          "https://nouakchott.diplo.de/mr-de/botschaft/1213950-1213950"
+          "https://nouakchott.diplo.de/mr-de/botschaft/1213950-1213950",
+          "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
         ],
         "proposedSources": [
           {
@@ -42546,11 +43080,18 @@
             "checkedAt": "2026-12-02",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "researchNotes": [
           "Nouadhibou und Tiris Zemmour wegen abweichender Angaben der CDC und des Auswärtigen Amts individuell bewerten.",
-          "Teilreisewarnung des Auswärtigen Amts für die konkrete Route prüfen."
+          "Teilreisewarnung des Auswärtigen Amts für die konkrete Route prüfen.",
+          "2026-12-14 · CDC-Reisehinweis 08.12.2026 führt das Land in der Diphtherie-Ausbruchsmeldung."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
@@ -42564,7 +43105,17 @@
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-12-02"
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "Diphtherie-Reisehinweis"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -42637,6 +43188,12 @@
             "checkedAt": "2026-12-02",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ]
       },
@@ -42665,7 +43222,8 @@
         ],
         "routeDependent": [
           "Die STIKO empfiehlt die Gelbfieberimpfung als persönlichen Schutz für die südlichen Risikoregionen einschließlich Niamey. Bei Reisen, die auf die nördliche Sahara in der Region Agadez beschränkt bleiben, besteht laut STIKO keine Schutzimpfindikation. Die Einreisevorgabe gilt weiterhin.",
-          "Bei Aufenthalten über vier Wochen Polio-Impfung und internationalen Impfausweis prüfen. Die WHO nennt ein Zeitfenster von vier Wochen bis zwölf Monaten vor Ausreise."
+          "Bei Aufenthalten über vier Wochen Polio-Impfung und internationalen Impfausweis prüfen. Die WHO nennt ein Zeitfenster von vier Wochen bis zwölf Monaten vor Ausreise.",
+          "Die CDC melden einen Diphtherie-Ausbruch. Vor der Reise den Diphtherie-Impfschutz anhand der STIKO-Standardempfehlung prüfen."
         ]
       },
       "malariaAssessment": {
@@ -42727,7 +43285,8 @@
           "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
           "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Niger",
           "https://ouagadougou.diplo.de/bf-de",
-          "https://niamey.diplo.de/ne-de/1441926-1441926"
+          "https://niamey.diplo.de/ne-de/1441926-1441926",
+          "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
         ],
         "proposedSources": [
           {
@@ -42765,11 +43324,18 @@
             "checkedAt": "2026-12-02",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "researchNotes": [
           "Die Deutsche Botschaft Niamey kann laut Auswärtigem Amt derzeit vor Ort keine konsularische Hilfe leisten. Konsularische Anfragen übernimmt die Deutsche Botschaft Ouagadougou.",
-          "Die Stadt Agadez und eine reine Sahararoute fallen nach Auswärtigem Amt in unterschiedliche Malariagebiete."
+          "Die Stadt Agadez und eine reine Sahararoute fallen nach Auswärtigem Amt in unterschiedliche Malariagebiete.",
+          "2026-12-14 · CDC-Reisehinweis 08.12.2026 führt das Land in der Diphtherie-Ausbruchsmeldung."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
@@ -42782,7 +43348,17 @@
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-12-02"
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "Diphtherie-Reisehinweis"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -42848,6 +43424,12 @@
             "checkedAt": "2026-12-02",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ]
       },
@@ -42875,7 +43457,8 @@
           "Die WHO-Angabe in der STIKO-Ländertabelle erfasst auch Flughafentransit in einem Gelbfiebergebiet ohne Mindestdauer. Bei Umstieg die konkrete Route vor Abreise prüfen."
         ],
         "routeDependent": [
-          "Die STIKO empfiehlt Gelbfieberschutz wegen landesweiten Risikos, sofern keine Kontraindikation besteht. Bei Polio fehlenden oder unvollständigen Impfschutz vervollständigen. Das Auswärtige Amt empfiehlt eine Auffrischung, wenn die letzte Dosis mehr als zehn Jahre zurückliegt."
+          "Die STIKO empfiehlt Gelbfieberschutz wegen landesweiten Risikos, sofern keine Kontraindikation besteht. Bei Polio fehlenden oder unvollständigen Impfschutz vervollständigen. Das Auswärtige Amt empfiehlt eine Auffrischung, wenn die letzte Dosis mehr als zehn Jahre zurückliegt.",
+          "Die CDC melden einen Diphtherie-Ausbruch. Vor der Reise den Diphtherie-Impfschutz anhand der STIKO-Standardempfehlung prüfen."
         ]
       },
       "malariaAssessment": {
@@ -42936,7 +43519,8 @@
           "https://www.auswaertiges-amt.de/de/service/laender/senegal-node/senegalsicherheit-208190?isLocal=false&isPreview=false",
           "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
           "https://wwwnc.cdc.gov/travel/destinations/traveler/none/senegal",
-          "https://dakar.diplo.de/sn-en/botschaft/1802414-1802414"
+          "https://dakar.diplo.de/sn-en/botschaft/1802414-1802414",
+          "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
         ],
         "proposedSources": [
           {
@@ -42968,10 +43552,17 @@
             "checkedAt": "2026-12-02",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "researchNotes": [
-          "Für Dakar und die Nordwestküste variiert das Malariarisiko laut Auswärtigem Amt saisonal. Die CDC empfehlen medikamentöse Vorsorge landesweit."
+          "Für Dakar und die Nordwestküste variiert das Malariarisiko laut Auswärtigem Amt saisonal. Die CDC empfehlen medikamentöse Vorsorge landesweit.",
+          "2026-12-14 · CDC-Reisehinweis 08.12.2026 führt das Land in der Diphtherie-Ausbruchsmeldung."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
@@ -42984,7 +43575,17 @@
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-12-02"
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "Diphtherie-Reisehinweis"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -44226,6 +44827,18 @@
             "checkedAt": "2026-12-02",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ]
       },
@@ -44310,7 +44923,9 @@
           "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/madagaskarsicherheit/207960",
           "https://dtg.org/empfehlungen-und-leitlinien/empfehlungen/malaria/laenderinformationen.html",
           "https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar",
-          "https://antananarivo.diplo.de/mg-de/1342978-1342978"
+          "https://antananarivo.diplo.de/mg-de/1342978-1342978",
+          "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+          "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee"
         ],
         "proposedSources": [
           {
@@ -44342,10 +44957,23 @@
             "checkedAt": "2026-12-02",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
+            "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ],
         "researchNotes": [
-          "Die STIKO-Ländertabelle listet keine zusätzliche allgemeine Polio-Reiseimpfung. Den länderspezifischen Hinweis des Auswärtigen Amts bei der Beratung berücksichtigen."
+          "Die STIKO-Ländertabelle listet keine zusätzliche allgemeine Polio-Reiseimpfung. Den länderspezifischen Hinweis des Auswärtigen Amts bei der Beratung berücksichtigen.",
+          "2026-12-14 · CDC-Stand 09.12.2026: Land in die Reiseliste aufgenommen. Die Nachweispflicht für die konkrete Reise separat anhand amtlicher Vorgaben prüfen."
         ],
         "proposedNextReviewDate": "2027-01-15",
         "warning": "Länderpaket ärztlich freigegeben.",
@@ -44357,7 +44985,17 @@
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-12-02"
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-14",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
+            "topics": [
+              "CDC-Polioliste"
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
