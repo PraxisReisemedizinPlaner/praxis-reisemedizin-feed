@@ -35,25 +35,38 @@
       "scope": "Approval of existing source summaries and their uncertainty/route notices. No unsupported risk category or medication instruction is inferred."
     },
     "latestRegionalApproval": {
-      "recordedAt": "2026-12-07",
+      "recordedAt": "2026-12-14",
       "authorizedBy": "Dr. med. Sebastian Münster",
-      "statement": "Alle freizugebenden ärztlichen Freigaben sind hiermit erteilt",
+      "statement": "Alle freizugebenden Punkte sind ärztlich freigegeben.",
       "regionIds": [
-        "IT-ROME",
-        "IT-LAZIO",
-        "IT-EMILIA",
-        "IT-VENETO",
-        "IT-TOSCANA",
-        "IT-FVG",
-        "IT-TRENTINO",
-        "IT-OTHER",
         "CR-NORTHWEST",
         "CR-OTHER",
-        "TN-NORTH",
         "CH-TI"
       ],
-      "scope": "Gezielte Quellenprüfung und Hinweise gemäß ärztlicher Freigabe; offene lokale Lage bleibt ausdrücklich markiert."
-    }
+      "scope": "Gezielte Quellenprüfung mit Wiedervorlage am 21.12.2026."
+    },
+    "regionalApprovalHistory": [
+      {
+        "recordedAt": "2026-12-07",
+        "authorizedBy": "Dr. med. Sebastian Münster",
+        "statement": "Alle freizugebenden ärztlichen Freigaben sind hiermit erteilt",
+        "regionIds": [
+          "IT-ROME",
+          "IT-LAZIO",
+          "IT-EMILIA",
+          "IT-VENETO",
+          "IT-TOSCANA",
+          "IT-FVG",
+          "IT-TRENTINO",
+          "IT-OTHER",
+          "CR-NORTHWEST",
+          "CR-OTHER",
+          "TN-NORTH",
+          "CH-TI"
+        ],
+        "scope": "Gezielte Quellenprüfung und Hinweise gemäß ärztlicher Freigabe; offene lokale Lage bleibt ausdrücklich markiert."
+      }
+    ]
   },
   "rules": {
     "noDTGStructuredReuse": true,
@@ -2059,8 +2072,8 @@
       "country": "CR",
       "status": "route_required",
       "scope": "Costa Rica – Nordwesten",
-      "checkedAt": "2026-12-07",
-      "nextSourceCheckDate": "2026-12-14",
+      "checkedAt": "2026-12-14",
+      "nextSourceCheckDate": "2026-12-21",
       "sourceUrls": [
         "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816",
         "https://wwwnc.cdc.gov/travel/destinations/traveler/none/costa-rica/",
@@ -2072,19 +2085,19 @@
       "medicalReview": {
         "status": "approved",
         "reviewer": "Dr. med. Sebastian Münster",
-        "reviewedAt": "2026-12-07",
+        "reviewedAt": "2026-12-14",
         "nextReviewDate": "2027-01-15",
         "approvalScope": "existing_summary_including_source_conflicts_and_route_constraints"
       },
-      "detailedEvidence": "Das Gesundheitsministerium dokumentiert bis KW 42/2026 bestätigte Chikungunya-Fälle auch außerhalb des Nordwestens. AA und CDC führen weiterhin den Ausbruch im Nordwesten. Neuere lokale Meldungen und exakten Reiseort vor Abreise prüfen; keine pauschale landesweite Impfempfehlung."
+      "detailedEvidence": "Das Gesundheitsministerium dokumentiert bis KW 42/2026 bestätigte Chikungunya-Fälle auch außerhalb des Nordwestens. AA und CDC führen weiterhin den Ausbruch im Nordwesten. Neuere lokale Meldungen und exakten Reiseort vor Abreise prüfen; keine pauschale landesweite Impfempfehlung. Auswärtiges Amt und CDC führten den Nordwesten bei der Nachprüfung weiter als Ausbruchsgebiet."
     },
     {
       "id": "CR-OTHER",
       "country": "CR",
       "status": "route_required",
       "scope": "Costa Rica – weitere Provinzen",
-      "checkedAt": "2026-12-07",
-      "nextSourceCheckDate": "2026-12-14",
+      "checkedAt": "2026-12-14",
+      "nextSourceCheckDate": "2026-12-21",
       "sourceUrls": [
         "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816",
         "https://wwwnc.cdc.gov/travel/destinations/traveler/none/costa-rica/",
@@ -2092,15 +2105,15 @@
         "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html"
       ],
       "reuseRightsChecked": true,
-      "summary": "Weitere Provinzen: genaue Orte und aktuelle Meldungen prüfen; in Teilen von Puntarenas beschreibt AA Malariaexposition. Auch außerhalb des Nordwestens wurden 2026 Fälle gemeldet; aktuelle örtliche Lage prüfen.",
+      "summary": "Weitere Provinzen: genaue Orte und aktuelle Meldungen prüfen; in Teilen von Puntarenas beschreibt AA Malariaexposition. Auch außerhalb des Nordwestens wurden 2026 Chikungunya-Fälle gemeldet; aktuelle örtliche Lage prüfen.",
       "medicalReview": {
         "status": "approved",
         "reviewer": "Dr. med. Sebastian Münster",
-        "reviewedAt": "2026-12-07",
+        "reviewedAt": "2026-12-14",
         "nextReviewDate": "2027-01-15",
         "approvalScope": "existing_summary_including_source_conflicts_and_route_constraints"
       },
-      "detailedEvidence": "Das Gesundheitsministerium dokumentiert bis KW 42/2026 bestätigte Chikungunya-Fälle auch außerhalb des Nordwestens. AA und CDC führen weiterhin den Ausbruch im Nordwesten. Neuere lokale Meldungen und exakten Reiseort vor Abreise prüfen; keine pauschale landesweite Impfempfehlung."
+      "detailedEvidence": "Das Gesundheitsministerium dokumentiert bis KW 42/2026 bestätigte Chikungunya-Fälle auch außerhalb des Nordwestens. AA und CDC führen weiterhin den Ausbruch im Nordwesten. Neuere lokale Meldungen und exakten Reiseort vor Abreise prüfen; keine pauschale landesweite Impfempfehlung. Die PAHO-Analyse vom 08.12.2026 dokumentiert Übertragungen in allen sieben Provinzen bis zum erfassten Meldestand; aktuelle lokale Situation je Route prüfen."
     },
     {
       "id": "DO-PUNTACANA",
@@ -2780,8 +2793,8 @@
       "country": "CH",
       "status": "route_required",
       "scope": "Tessin",
-      "checkedAt": "2026-12-07",
-      "nextSourceCheckDate": "2026-12-14",
+      "checkedAt": "2026-12-14",
+      "nextSourceCheckDate": "2026-12-21",
       "sourceUrls": [
         "https://www.auswaertiges-amt.de/de/reiseundsicherheit/schweizsicherheit-206208",
         "https://www.cdc.gov/tick-borne-encephalitis/data-maps/",
@@ -2795,11 +2808,11 @@
       "medicalReview": {
         "status": "approved",
         "reviewer": "Dr. med. Sebastian Münster",
-        "reviewedAt": "2026-12-07",
+        "reviewedAt": "2026-12-14",
         "nextReviewDate": "2027-01-15",
         "approvalScope": "existing_summary_including_source_conflicts_and_route_constraints"
       },
-      "detailedEvidence": "Im Tessin wurden 2026 erstmals lokale Chikungunya-Übertragungen bestätigt (BAG; ECDC nennt vier Fälle in der Magadino-Ebene, Meldung vom 04.11.2026). Mückenschutz auch tagsüber; vor Abreise aktuellen lokalen Ausbruchsstatus prüfen. Keine pauschale Impfempfehlung."
+      "detailedEvidence": "Im Tessin wurden 2026 erstmals lokale Chikungunya-Übertragungen bestätigt (BAG; ECDC nennt vier Fälle in der Magadino-Ebene, Meldung vom 04.11.2026). Mückenschutz auch tagsüber; vor Abreise aktuellen lokalen Ausbruchsstatus prüfen. Keine pauschale Impfempfehlung. Die kantonale Fachseite bestätigt vier Fälle im Oktober 2026. Eine aktuelle amtliche Bestätigung zur Dauer der lokalen Übertragung steht aus."
     },
     {
       "id": "CH-TG",
