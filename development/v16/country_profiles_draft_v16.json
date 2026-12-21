@@ -966,7 +966,7 @@
         "approvedSources": [
           {
             "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/indiensicherheit-205998",
-            "checkedAt": "2026-11-15",
+            "checkedAt": "2026-12-21",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -985,6 +985,24 @@
           {
             "url": "https://india.diplo.de/in-de/ueber-uns/neudelhi/1803534-1803534",
             "checkedAt": "2026-11-15",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+            "checkedAt": "2026-12-21",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level1/nipah-india",
+            "checkedAt": "2026-12-21",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html",
+            "checkedAt": "2026-12-21",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           }
@@ -1026,7 +1044,7 @@
         "routeDependent": [
           "Einreise aus Gelbfiebergebiet: Impfnachweis ab 9 Monaten prüfen.",
           "Ländliche oder längere Reisen: Japanische Enzephalitis und Tollwut prüfen.",
-          "Tierkontakt: sofort verlässliche Versorgung aufsuchen; Warnung vor gefälschtem ABHAYRAB beachten."
+          "Bei einem Tierbiss, Kratzer oder möglichem Tollwutkontakt sofort ärztliche Hilfe suchen. Bei in Indien begonnener Tollwutbehandlung Impfstoffname, Chargennummer, Termine, Verabreichungsweg und gegebenenfalls Immunglobulin dokumentieren und die Behandlung zeitnah ärztlich überprüfen lassen. Es gab eine Warnung vor gefälschtem ABHAYRAB."
         ]
       },
       "malariaAssessment": {
@@ -1121,6 +1139,17 @@
           "Bei Einreise aus einem Gelbfiebergebiet ist ab neun Monaten ein Gelbfieberimpfnachweis erforderlich. Vollständige Anreise und aktuelle Einreisevorschriften vor Abflug prüfen.",
           "Für lange Aufenthalte und ländliche Exposition insbesondere die Indikation für Japanische Enzephalitis und Tollwut prüfen.",
           "CDC weist aktuell auf gefälschten ABHAYRAB-Tollwutimpfstoff in Indien hin. Nach Tierkontakt unverzüglich eine verlässliche medizinische Einrichtung aufsuchen; eine Impfung vor der Reise ersetzt die Behandlung nach Kontakt nicht."
+        ],
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-21",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Die Freigabepunkte werden ärztlich freigegeben.",
+            "topics": [
+              "Nipah: Telangana, Distrikte Jagtial und Karimnagar, mit Verhaltenshinweisen und WHO-Meldung vom 19.12.2026",
+              "Tollwut: vor Ort begonnene Postexpositionsprophylaxe dokumentieren und zeitnah ärztlich überprüfen lassen."
+            ]
+          }
         ]
       },
       "publicationAllowed": true,
@@ -15485,7 +15514,7 @@
         "approvedSources": [
           {
             "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bhutansicherheit-226702",
-            "checkedAt": "2026-11-20",
+            "checkedAt": "2026-12-21",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -15536,6 +15565,18 @@
             "checkedAt": "2026-11-20",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+            "checkedAt": "2026-12-21",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://travelhealthpro.org.uk/news/malaria-free-certification-bhutan",
+            "checkedAt": "2026-12-21",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ]
       },
@@ -15560,7 +15601,7 @@
           "Bei direkter Einreise aus Deutschland sind keine Pflichtimpfungen vorgesehen."
         ],
         "routeDependent": [
-          "Tiefer gelegene Etappen im Süden mit genauer Höhe, Saison und Übernachtungsorten erfassen. Empfehlungen zur medikamentösen Malariaprophylaxe unterscheiden sich.",
+          "Bhutan ist seit 16.12.2026 von der WHO als malariafrei zertifiziert. Das Auswärtige Amt nennt für den Süden an Indiens Grenze bis 2.500 m weiterhin ein geringes Risiko. Lass solche Etappen mit Ort, Höhe und Übernachtungen ärztlich einordnen. Für Stopps in Indien gilt eine eigene Malariaeinschätzung.",
           "Bei längeren ländlichen Aufenthalten im Tiefland die Impfindikation für Japanische Enzephalitis prüfen. Für Dengue gelten die STIKO-Kriterien.",
           "Bei Etappen über 2.300 m Aufstieg, Schlafhöhen und Rettungsmöglichkeiten vor der Reise besprechen."
         ]
@@ -15570,11 +15611,11 @@
         "riskLevel": "regional",
         "preventionType": "regional_assessment_required",
         "regions": [
-          "Paro und Thimphu: Stadtaufenthalte laut Auswärtigem Amt malariafrei.",
-          "Tiefer gelegener Süden: geringes Risiko. Konkrete Route und Prophylaxe bei Quellenabweichung ärztlich prüfen."
+          "Paro, Thimphu und Höhenlagen über 2.500 m gelten auch laut Auswärtigem Amt als malariafrei.",
+          "Tiefer gelegener Süden bis 2.500 m: Das Auswärtige Amt nennt weiterhin ein geringes Risiko. NaTHNaC führt seit der WHO-Zertifizierung für Bhutan kein Malariarisiko mehr."
         ],
         "medicationName": null,
-        "clinicalRecommendation": "Im tiefer gelegenen Süden an der Grenze zu Indien besteht ein geringes Malariarisiko. Die Quellen unterscheiden sich bei Risikogrenzen und medikamentöser Prophylaxe. Bei Süd- oder unklaren Etappen Mückenschutz beachten und die konkrete Route ärztlich prüfen lassen.",
+        "clinicalRecommendation": "Bhutan ist seit 16.12.2026 von der WHO als malariafrei zertifiziert. Das Auswärtige Amt nennt für den Süden an Indiens Grenze bis 2.500 m weiterhin ein geringes Risiko. Lass solche Etappen mit Ort, Höhe und Übernachtungen ärztlich einordnen. Für Stopps in Indien gilt eine eigene Malariaeinschätzung. Mückenschutz bleibt sinnvoll.",
         "sourceLinks": [
           {
             "label": "Auswärtiges Amt",
@@ -15599,6 +15640,16 @@
           {
             "label": "Gesundheitsministerium Bhutan",
             "url": "https://moh.gov.bt/wp-content/uploads/2025/01/Revised-National-Guideline-on-Diagnosis-and-Treatment-on-Malaria-.pdf",
+            "use": "external_link_only"
+          },
+          {
+            "label": "WHO: Malariafrei-Zertifizierung",
+            "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+            "use": "external_link_only"
+          },
+          {
+            "label": "NaTHNaC: Malaria in Bhutan",
+            "url": "https://travelhealthpro.org.uk/news/malaria-free-certification-bhutan",
             "use": "external_link_only"
           }
         ]
@@ -15718,7 +15769,18 @@
           "recordedAt": "2026-11-20",
           "statement": "Freigabe und weiter.",
           "scope": "Kirgisistan, Tadschikistan, Mongolei und Bhutan einschließlich der regionalen Quellenpakete."
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-21",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Die Freigabepunkte werden ärztlich freigegeben.",
+            "topics": [
+              "Malaria: WHO-Zertifizierung am 16.12.2026 und aktualisierte NaTHNaC-Einschätzung",
+              "Abweichende Einschätzung des Auswärtigen Amts im tief gelegenen Süden. Indien-Etappen separat beraten."
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -15735,14 +15797,16 @@
           "BT-HIGHLAND",
           "BT-OTHER"
         ],
-        "reason": "Malariarisiko und weitere Mückenexposition hängen von Region und Höhe ab. Für Trekking unterscheiden sich das Höhenprofil und die Erreichbarkeit von Hilfe.",
+        "reason": "WHO und NaTHNaC bewerten Bhutan als malariafrei. Für tief gelegene Etappen im Süden besteht weiterhin eine Abweichung zum Auswärtigen Amt. Höhenprofil, Notfallversorgung und Etappen in Indien getrennt einordnen.",
         "sourceUrls": [
           "https://www.auswaertiges-amt.de/de/reiseundsicherheit/bhutansicherheit-226702",
           "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
-          "https://www.cdc.gov/malaria/travelers/country_table/b.html"
+          "https://www.cdc.gov/malaria/travelers/country_table/b.html",
+          "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+          "https://travelhealthpro.org.uk/news/malaria-free-certification-bhutan"
         ],
         "otherRegionalFactors": [
-          "Tiefer gelegene Etappen im Süden mit genauer Höhe, Saison und Übernachtungsorten erfassen. Empfehlungen zur medikamentösen Malariaprophylaxe unterscheiden sich.",
+          "Bhutan ist seit 16.12.2026 von der WHO als malariafrei zertifiziert. Das Auswärtige Amt nennt für den Süden an Indiens Grenze bis 2.500 m weiterhin ein geringes Risiko. Lass solche Etappen mit Ort, Höhe und Übernachtungen ärztlich einordnen. Für Stopps in Indien gilt eine eigene Malariaeinschätzung.",
           "Bei längeren ländlichen Aufenthalten im Tiefland die Impfindikation für Japanische Enzephalitis prüfen. Für Dengue gelten die STIKO-Kriterien.",
           "Bei Etappen über 2.300 m Aufstieg, Schlafhöhen und Rettungsmöglichkeiten vor der Reise besprechen."
         ]
@@ -17661,7 +17725,7 @@
         "approvedSources": [
           {
             "url": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/hondurassicherheit/221078",
-            "checkedAt": "2026-11-20",
+            "checkedAt": "2026-12-21",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -17680,6 +17744,18 @@
           {
             "url": "https://tegucigalpa.diplo.de/hn-de/ueber-uns/1905758-1905758",
             "checkedAt": "2026-11-20",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-honduras",
+            "checkedAt": "2026-12-21",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
+            "checkedAt": "2026-12-21",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           }
@@ -17708,7 +17784,7 @@
         ],
         "routeDependent": [
           "Eine Dengue-Impfung nach STIKO nur bei entsprechender Exposition und labordiagnostisch gesicherter früherer Dengue-Infektion ab vier Jahren prüfen.",
-          "Eine Chikungunya-Impfung nach aktueller STIKO-Indikation und persönlichem Expositionsrisiko beurteilen.",
+          "El Paraíso an der Grenze zu Nicaragua: Bei Reisen in das aktuelle Chikungunya-Ausbruchsgebiet empfiehlt die STIKO ab 12 Jahren eine Impfung. Lass dich vor der Reise dazu beraten und schütze dich auch tagsüber vor Mückenstichen.",
           "Tollwutimpfung bei absehbarem Tierkontakt oder erschwertem Zugang zur Versorgung nach einem Biss prüfen."
         ]
       },
@@ -17805,7 +17881,17 @@
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-11-20"
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-21",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Die Freigabepunkte werden ärztlich freigegeben.",
+            "topics": [
+              "Chikungunya: bestätigter Ausbruch in El Paraíso. STIKO-Impfempfehlung für Reisende dorthin ab 12 Jahren bei aktivem Ausbruch."
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -17826,11 +17912,13 @@
         "sourceUrls": [
           "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/hondurassicherheit/221078",
           "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
-          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/honduras"
+          "https://wwwnc.cdc.gov/travel/destinations/traveler/none/honduras",
+          "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-honduras",
+          "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html"
         ],
         "otherRegionalFactors": [
           "Eine Dengue-Impfung nach STIKO nur bei entsprechender Exposition und labordiagnostisch gesicherter früherer Dengue-Infektion ab vier Jahren prüfen.",
-          "Eine Chikungunya-Impfung nach aktueller STIKO-Indikation und persönlichem Expositionsrisiko beurteilen.",
+          "El Paraíso an der Grenze zu Nicaragua: Bei Reisen in das aktuelle Chikungunya-Ausbruchsgebiet empfiehlt die STIKO ab 12 Jahren eine Impfung. Lass dich vor der Reise dazu beraten und schütze dich auch tagsüber vor Mückenstichen.",
           "Tollwutimpfung bei absehbarem Tierkontakt oder erschwertem Zugang zur Versorgung nach einem Biss prüfen."
         ]
       }
