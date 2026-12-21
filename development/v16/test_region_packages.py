@@ -22,7 +22,7 @@ class CountryPackageTests(unittest.TestCase):
             r["publicationAllowed"]=False
             r["clinicalReview"]["status"]="pending"
         out = self.out()
-        self.assertEqual(out["sourceBasedCount"],64)
+        self.assertEqual(out["sourceBasedCount"],63)
         released = self.out(date(2026,11,25))
         sa = {r["id"]: r for r in released["regions"] if r["country"] == "SA"}
         self.assertEqual(sa["SA-MAIN-CITIES"]["clinicalStatus"], "source_based")
@@ -40,6 +40,15 @@ class CountryPackageTests(unittest.TestCase):
         for code in ("KM-MOHELI", "KM-ANJOUAN"):
             self.assertEqual(komoren[code]["clinicalStatus"], "source_conflict")
             self.assertNotIn("malaria", komoren[code])
+    def test_bhutan_source_update_preserves_southern_uncertainty(self):
+        rows = {r["id"]: r for r in self.out(date(2026, 12, 21))["regions"]}
+        self.assertEqual(rows["BT-PARO-THIMPHU"]["malaria"]["riskLevel"], "none")
+        south = rows["BT-SOUTH"]
+        self.assertEqual(south["clinicalStatus"], "source_conflict")
+        self.assertIn("WHO", south["sourceNotice"])
+        self.assertIn("Auswärtige Amt", south["sourceNotice"])
+        self.assertNotIn("malaria", south)
+
     def test_conflict_never_becomes_low_risk(self):
         r=self.row("TH-BKK")
         self.assertEqual(r["clinicalStatus"],"source_conflict")
@@ -49,7 +58,7 @@ class CountryPackageTests(unittest.TestCase):
         r=self.row("ID-FLORES")
         self.assertEqual(r["clinicalStatus"],"route_required")
         self.assertNotIn("malaria",r)
-        self.assertEqual(self.out()["exceptionCount"],310)
+        self.assertEqual(self.out()["exceptionCount"],311)
     def test_december_package_retains_regional_conflicts_and_haiti_prophylaxis(self):
         rows = {r["id"]: r for r in self.out(date(2026, 12, 2))["regions"]}
         for rid in ("IR-PAKISTAN-BORDER", "SY-NORTH", "HT-OTHER"):
