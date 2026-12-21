@@ -1,10 +1,8 @@
 #!/usr/bin/env python3
 """Fetch current CDC Travelers' Health RSS headlines to a dated Jimdo-compatible feed.
 
-No clinical decision is computed: no vaccination recommendation, prophylaxis, drug or
-individual disease-risk level is inferred. PAHO, WHO and ECDC are in the UI as
-redactional source links and date-stamped manually checked examples; these sources
-are NOT advertised as automatically integrated.
+The RSS source carries headlines. It does not infer a clinical recommendation.
+Individually reviewed notices below retain their original source dates.
 
 Deploy public_international_alerts.json via HTTPS hosting with permissive CORS,
 then set INTERNATIONAL_ALERT_FEED_URL in the Jimdo HTML widget.
@@ -35,8 +33,41 @@ COUNTRIES={
     'Peru':'PE','Ecuador':'EC','Bolivia':'BO','Venezuela':'VE',
     'Nigeria':'NG','France':'FR','Italy':'IT','Cambodia':'KH',
     'Turkey':'TR','Türkiye':'TR','Bangladesh':'BD','Pakistan':'PK',
-    'Iran':'IR','Egypt':'EG','China':'CN',
+    'Iran':'IR','Egypt':'EG','China':'CN','Honduras':'HN',
 }
+
+# Individually reviewed travel notices. The date is the original source date.
+# A routine RSS refresh does not extend the 28-day display window.
+REVIEWED_NOTICES = [
+    {
+        "id": "who-nipah-telangana-2026-12",
+        "source": "WHO",
+        "date": "2026-12-19",
+        "countries": [
+            "IN"
+        ],
+        "title": "Nipah-Virus in Indien: Jagtial und Karimnagar (Telangana)",
+        "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+        "scope": "country",
+        "reviewed": True,
+        "summary": "Die WHO meldet einen örtlich begrenzten Ausbruch in Jagtial und Karimnagar im Bundesstaat Telangana. Meide dort rohen Dattelpalmensaft, Palmwein (Toddy) und angebissenes Obst. Wasche und schäle Obst, halte Abstand zu Fledermäusen und Schweinen sowie zu Erkrankten. Bei Fieber, starken Kopfschmerzen, Atemnot oder Verwirrtheit während der Reise oder bis 14 Tage danach lass dich sofort medizinisch abklären. Ruf vor dem Besuch an und nenne deinen Aufenthalt im betroffenen Gebiet."
+    },
+    {
+        "id": "cdc-chikungunya-el-paraiso-2026-11",
+        "source": "CDC",
+        "date": "2026-11-25",
+        "countries": [
+            "HN"
+        ],
+        "title": "Chikungunya-Ausbruch in El Paraíso (Honduras)",
+        "url": "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-honduras",
+        "scope": "country",
+        "reviewed": True,
+        "summary": "Der Ausbruch betrifft El Paraíso an der Grenze zu Nicaragua. Die STIKO empfiehlt ab 12 Jahren eine Impfung bei Reisen in ein Gebiet mit aktuellem Ausbruchsgeschehen. Lass dich vor der Reise dazu beraten und schütze dich auch tagsüber vor Mückenstichen."
+    }
+]
+
+NIPAH_CDC_NOTICE = 'https://wwwnc.cdc.gov/travel/notices/level1/nipah-india'
 
 def get_text(e:ET.Element, tag:str)->str:
     v=e.findtext(tag)
@@ -58,12 +89,16 @@ def build(feed_bytes:bytes, checked_at:dt.date)->dict:
     root=ET.fromstring(feed_bytes)
     items=root.findall('.//channel/item')
     if not items:raise ValueError('CDC RSS contains no items; refusing to overwrite feed')
-    alerts=[]
+    alerts = [notice for notice in REVIEWED_NOTICES
+              if 0 <= (checked_at - dt.date.fromisoformat(notice['date'])).days <= MAX_NOTICE_AGE_DAYS]
+    reviewed_urls = {notice['url'] for notice in alerts}
+    if any(notice['id'] == 'who-nipah-telangana-2026-12' for notice in alerts):
+        reviewed_urls.add(NIPAH_CDC_NOTICE)
     for item in items:
         title=get_text(item,'title')
         url=get_text(item,'link')
         d=get_text(item,'pubDate')
-        if not (title and d and url):continue
+        if not (title and d and url) or url in reviewed_urls:continue
         p=urlsplit(url)
         if p.scheme!='https' or p.hostname!='wwwnc.cdc.gov' or not p.path.startswith('/travel/notices/'):
             continue
@@ -88,9 +123,9 @@ def build(feed_bytes:bytes, checked_at:dt.date)->dict:
             'scope':'country',
             'reviewed':False
         })
-    # Eine leere Liste ist möglich und wird als solche ausgegeben: keine erfundenen Meldungen.
+    # Eine leere Liste ist möglich, wenn keine Meldung im Zeitfenster liegt.
     return {'schemaVersion':1,'fetchedAt':checked_at.isoformat(),
-            'notes':'CDC RSS headlines published within the past 28 calendar days only. Retrieval is not medical review; follow STIKO/DTG and AA guidance.',
+            'notes':'CDC RSS headlines and individually reviewed notices from the past 28 calendar days. RSS retrieval is not medical review.',
             'alerts':alerts}
 
 if __name__=='__main__':
