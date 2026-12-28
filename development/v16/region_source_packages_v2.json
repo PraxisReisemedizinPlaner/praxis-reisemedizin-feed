@@ -35,16 +35,15 @@
       "scope": "Approval of existing source summaries and their uncertainty/route notices. No unsupported risk category or medication instruction is inferred."
     },
     "latestRegionalApproval": {
-      "recordedAt": "2026-12-21",
+      "recordedAt": "2026-12-28",
       "authorizedBy": "Dr. med. Sebastian Münster",
-      "statement": "Die Freigabepunkte werden ärztlich freigegeben.",
+      "statement": "Alle angegebenen Punkte und Vorschläge bitte freigeben und durchführen.",
       "regionIds": [
-        "BT-PARO-THIMPHU",
-        "BT-SOUTH",
-        "BT-HIGHLAND",
-        "BT-OTHER"
+        "CR-NORTHWEST",
+        "CR-OTHER",
+        "CH-TI"
       ],
-      "scope": "Gezielter Quellenabgleich der Malariahinweise zu Bhutan. Wiedervorlage am 15.01.2027."
+      "scope": "Aktualisierte, routenbezogene Hinweise zu Chikungunya und FSME. Verbleibende lokale Prüflücken mit Wiedervorlage am 04.01.2027."
     },
     "regionalApprovalHistory": [
       {
@@ -77,6 +76,18 @@
           "CH-TI"
         ],
         "scope": "Gezielte Quellenprüfung mit Wiedervorlage am 21.12.2026."
+      },
+      {
+        "recordedAt": "2026-12-21",
+        "authorizedBy": "Dr. med. Sebastian Münster",
+        "statement": "Die Freigabepunkte werden ärztlich freigegeben.",
+        "regionIds": [
+          "BT-PARO-THIMPHU",
+          "BT-SOUTH",
+          "BT-HIGHLAND",
+          "BT-OTHER"
+        ],
+        "scope": "Gezielter Quellenabgleich der Malariahinweise zu Bhutan. Wiedervorlage am 15.01.2027."
       }
     ]
   },
@@ -2084,48 +2095,53 @@
       "country": "CR",
       "status": "route_required",
       "scope": "Costa Rica – Nordwesten",
-      "checkedAt": "2026-12-14",
-      "nextSourceCheckDate": "2026-12-21",
+      "checkedAt": "2026-12-28",
+      "nextSourceCheckDate": "2027-01-04",
       "sourceUrls": [
         "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816",
         "https://wwwnc.cdc.gov/travel/destinations/traveler/none/costa-rica/",
         "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11307-boletin-epidemiologico-n-41-5/file#page=6",
-        "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html"
+        "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
+        "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-costa-rica",
+        "https://www.cdc.gov/chikungunya/data-maps/"
       ],
       "reuseRightsChecked": true,
-      "summary": "Nordwesten: AA meldet Chikungunya-Ausbruch seit Juli 2026. Vor Abreise örtliche Lage prüfen; bei aktivem Ausbruch Impfung ab 12 Jahren beraten. Auch außerhalb des Nordwestens wurden 2026 Fälle gemeldet; aktuelle örtliche Lage prüfen.",
+      "summary": "Nordwesten: Die CDC führen den Chikungunya-Ausbruch weiterhin. Bei Reisen in ein Gebiet mit aktuellem Ausbruchsgeschehen empfiehlt die STIKO ab 12 Jahren eine Impfung. Lass dich vor der Reise beraten und schütze dich auch tagsüber vor Mückenstichen.",
       "medicalReview": {
         "status": "approved",
         "reviewer": "Dr. med. Sebastian Münster",
-        "reviewedAt": "2026-12-14",
+        "reviewedAt": "2026-12-28",
         "nextReviewDate": "2027-01-15",
         "approvalScope": "existing_summary_including_source_conflicts_and_route_constraints"
       },
-      "detailedEvidence": "Das Gesundheitsministerium dokumentiert bis KW 42/2026 bestätigte Chikungunya-Fälle auch außerhalb des Nordwestens. AA und CDC führen weiterhin den Ausbruch im Nordwesten. Neuere lokale Meldungen und exakten Reiseort vor Abreise prüfen; keine pauschale landesweite Impfempfehlung. Auswärtiges Amt und CDC führten den Nordwesten bei der Nachprüfung weiter als Ausbruchsgebiet."
+      "detailedEvidence": "CDC-Reisemeldung vom 30.07.2026 und CDC-Übersicht mit Stand 10.12.2026 beim Abgleich am 28.12.2026 weiterhin verfügbar. Impfhinweis nach STIKO auf aktuelle Ausbruchsgebiete bezogen."
     },
     {
       "id": "CR-OTHER",
       "country": "CR",
       "status": "route_required",
       "scope": "Costa Rica – weitere Provinzen",
-      "checkedAt": "2026-12-14",
-      "nextSourceCheckDate": "2026-12-21",
+      "checkedAt": "2026-12-28",
+      "nextSourceCheckDate": "2027-01-04",
       "sourceUrls": [
         "https://www.auswaertiges-amt.de/de/service/laender/costarica-node/costaricasicherheit/224816",
         "https://wwwnc.cdc.gov/travel/destinations/traveler/none/costa-rica/",
         "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11307-boletin-epidemiologico-n-41-5/file#page=6",
-        "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html"
+        "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
+        "https://www.paho.org/sites/default/files/2026/12/phsa-elnino-regional-20262027-19dec.pdf#page=7",
+        "https://www.ministeriodesalud.go.cr/index.php/muestratitulocomunicado/2633-salud-refuerza-acciones-de-vigilancia-y-control-ante-brote-de-chikungunya-en-pavas",
+        "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-costa-rica"
       ],
       "reuseRightsChecked": true,
-      "summary": "Weitere Provinzen: genaue Orte und aktuelle Meldungen prüfen; in Teilen von Puntarenas beschreibt AA Malariaexposition. Auch außerhalb des Nordwestens wurden 2026 Chikungunya-Fälle gemeldet; aktuelle örtliche Lage prüfen.",
+      "summary": "Auch außerhalb des Nordwestens gab es Übertragungen. PAHO dokumentiert sie bis KW 46/2026 in allen sieben Provinzen. Neuere amtliche Provinzdaten konnten beim Abgleich am 28.12.2026 nicht verifiziert werden. Prüfe den konkreten Aufenthaltsort vor der Reise. Bei einem dort bestätigten aktuellen Ausbruch gilt die STIKO-Impfempfehlung ab 12 Jahren. In Teilen von Puntarenas beschreibt das Auswärtige Amt Malariaexposition. Lass deine Route gesondert beurteilen.",
       "medicalReview": {
         "status": "approved",
         "reviewer": "Dr. med. Sebastian Münster",
-        "reviewedAt": "2026-12-14",
+        "reviewedAt": "2026-12-28",
         "nextReviewDate": "2027-01-15",
         "approvalScope": "existing_summary_including_source_conflicts_and_route_constraints"
       },
-      "detailedEvidence": "Das Gesundheitsministerium dokumentiert bis KW 42/2026 bestätigte Chikungunya-Fälle auch außerhalb des Nordwestens. AA und CDC führen weiterhin den Ausbruch im Nordwesten. Neuere lokale Meldungen und exakten Reiseort vor Abreise prüfen; keine pauschale landesweite Impfempfehlung. Die PAHO-Analyse vom 08.12.2026 dokumentiert Übertragungen in allen sieben Provinzen bis zum erfassten Meldestand; aktuelle lokale Situation je Route prüfen."
+      "detailedEvidence": "PAHO-Kurzupdate vom 19.12.2026 (Berichtsstand KW 46). Das Gesundheitsministerium dokumentiert zudem den lokalen Ausbruch in Pavas (San José). Ein neuerer offizieller Provinzbericht konnte beim Abgleich nicht verifiziert werden."
     },
     {
       "id": "DO-PUNTACANA",
@@ -2805,26 +2821,29 @@
       "country": "CH",
       "status": "route_required",
       "scope": "Tessin",
-      "checkedAt": "2026-12-14",
-      "nextSourceCheckDate": "2026-12-21",
+      "checkedAt": "2026-12-28",
+      "nextSourceCheckDate": "2027-01-04",
       "sourceUrls": [
         "https://www.auswaertiges-amt.de/de/reiseundsicherheit/schweizsicherheit-206208",
         "https://www.cdc.gov/tick-borne-encephalitis/data-maps/",
         "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
         "https://www.bag.admin.ch/de/chikungunya-fieber",
         "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04",
-        "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html"
+        "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
+        "https://www4.ti.ch/tich/area-media/comunicati/dettaglio-comunicato?NEWS_ID=261508&cHash=e51a19616b794a18582fd1af6ba53b78",
+        "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON627",
+        "https://www.bag.admin.ch/de/fruehsommer-meningoenzephalitis-fsme"
       ],
       "reuseRightsChecked": true,
-      "summary": "Das Tessin ist nach BAG nicht als FSME-Risikogebiet eingestuft. Zeckenschutz bleibt sinnvoll. Weiterreisen in andere Kantone oder Länder gesondert bewerten. Im Tessin wurden 2026 erstmals lokale Chikungunya-Übertragungen bestätigt (BAG; ECDC nennt vier Fälle in der Magadino-Ebene, Meldung vom 04.11.2026). Mückenschutz auch tagsüber; vor Abreise aktuellen lokalen Ausbruchsstatus prüfen. Keine pauschale Impfempfehlung.",
+      "summary": "Das Tessin gilt laut BAG als Gebiet außerhalb der Schweizer FSME-Risikogebiete. Schütze dich trotzdem vor Zecken und prüfe weitere Reiseetappen separat. Tessin / Magadino-Ebene: Der Kanton meldete am 04.11.2026 vier lokal erworbene Chikungunya-Fälle und bewertete das damalige Risiko als sehr gering. Ob die lokale Übertragung beendet ist, ließ sich beim Abgleich am 28.12.2026 nicht amtlich bestätigen. Prüfe vor Abreise die örtliche Lage und plane Mückenschutz auch tagsüber ein.",
       "medicalReview": {
         "status": "approved",
         "reviewer": "Dr. med. Sebastian Münster",
-        "reviewedAt": "2026-12-14",
+        "reviewedAt": "2026-12-28",
         "nextReviewDate": "2027-01-15",
         "approvalScope": "existing_summary_including_source_conflicts_and_route_constraints"
       },
-      "detailedEvidence": "Im Tessin wurden 2026 erstmals lokale Chikungunya-Übertragungen bestätigt (BAG; ECDC nennt vier Fälle in der Magadino-Ebene, Meldung vom 04.11.2026). Mückenschutz auch tagsüber; vor Abreise aktuellen lokalen Ausbruchsstatus prüfen. Keine pauschale Impfempfehlung. Die kantonale Fachseite bestätigt vier Fälle im Oktober 2026. Eine aktuelle amtliche Bestätigung zur Dauer der lokalen Übertragung steht aus."
+      "detailedEvidence": "Kantonale Meldung vom 04.11.2026 und WHO-Meldung vom 17.11.2026. BAG bestätigt die FSME-Einstufung. Eine aktuelle kantonale Entwarnung konnte beim Abgleich nicht verifiziert werden."
     },
     {
       "id": "CH-TG",
