@@ -64,6 +64,33 @@ REVIEWED_NOTICES = [
         "scope": "country",
         "reviewed": True,
         "summary": "Der Ausbruch betrifft El Paraíso an der Grenze zu Nicaragua. Die STIKO empfiehlt ab 12 Jahren eine Impfung bei Reisen in ein Gebiet mit aktuellem Ausbruchsgeschehen. Lass dich vor der Reise dazu beraten und schütze dich auch tagsüber vor Mückenstichen."
+    },
+    {
+        "id": "cdc-mpox-us-pr-2026-12",
+        "source": "CDC",
+        "date": "2026-12-21",
+        "countries": [
+            "US",
+            "PR"
+        ],
+        "title": "Mpox in den USA und Puerto Rico",
+        "url": "https://www.cdc.gov/han/php/notices/han00535.html",
+        "scope": "country",
+        "reviewed": True,
+        "summary": "Die CDC berichten über anhaltende lokale Übertragung von Mpox (Klade Ib) in den USA. Fälle wurden auch in Puerto Rico gemeldet. Für die Allgemeinbevölkerung ist das Risiko niedrig. Mpox kann sich bei engem Hautkontakt übertragen, auch beim Sex. Lass vor der Reise prüfen, ob die STIKO dir wegen eines erhöhten Expositionsrisikos zur Impfung rät, etwa bei Sex mit Männern und häufig wechselnden Partnern oder bei Sexarbeit."
+    },
+    {
+        "id": "who-mers-urumqi-2026-12",
+        "source": "WHO",
+        "date": "2026-12-20",
+        "countries": [
+            "CN"
+        ],
+        "title": "MERS in Ürümqi (Xinjiang, China)",
+        "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+        "scope": "country",
+        "reviewed": True,
+        "summary": "Die WHO meldet drei bestätigte Fälle in Ürümqi. Die Infektionsquelle bleibt offen. Die WHO empfiehlt keine Reisebeschränkungen. Bei Immunschwäche oder chronischen Erkrankungen lass dich vor einer Reise in die Region beraten. Meide dort engen Kontakt zu Kamelen, rohe Kamelmilch und andere rohe Kamelprodukte. Lass Fieber mit Atemwegsbeschwerden nach einem Aufenthalt in Ürümqi zeitnah ärztlich abklären. Nenne dabei dein Reiseziel."
     }
 ]
 
