@@ -4502,7 +4502,7 @@
           },
           {
             "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
-            "checkedAt": "2026-12-14",
+            "checkedAt": "2026-12-28",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -4526,7 +4526,25 @@
           },
           {
             "url": "https://www.ministeriodesalud.go.cr/index.php/muestratitulocomunicado/2633-salud-refuerza-acciones-de-vigilancia-y-control-ante-brote-de-chikungunya-en-pavas",
-            "checkedAt": "2026-12-14",
+            "checkedAt": "2026-12-28",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-costa-rica",
+            "checkedAt": "2026-12-28",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.cdc.gov/chikungunya/data-maps/",
+            "checkedAt": "2026-12-28",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.paho.org/sites/default/files/2026/12/phsa-elnino-regional-20262027-19dec.pdf#page=7",
+            "checkedAt": "2026-12-28",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           }
@@ -4553,10 +4571,9 @@
         ],
         "routeDependent": [
           "Alajuela und Limón: Prophylaxe für die genaue Route ärztlich prüfen.",
-          "Nordwesten: aktuelle Chikungunya-Lage prüfen; bei aktivem Ausbruch Impfung ab 12 Jahren beraten.",
+          "Nordwesten: Die CDC führen den Chikungunya-Ausbruch weiterhin. Bei Reisen in ein Gebiet mit aktuellem Ausbruchsgeschehen empfiehlt die STIKO ab 12 Jahren eine Impfung. Lass dich vor der Reise beraten und schütze dich auch tagsüber vor Mückenstichen.",
           "Voraufenthalt u. a. in Peru, Kolumbien, Ecuador, Tansania oder Sambia: Gelbfiebernachweis prüfen; reine Flughafentransits nach AA ausgenommen.",
-          "Chikungunya: auch bei Aufenthalten außerhalb des Nordwestens den konkreten Reiseort und die aktuelle Ausbruchslage prüfen; Impfentscheidung nach STIKO individuell treffen.",
-          "Chikungunya wurde auch außerhalb des Nordwestens übertragen, unter anderem in San José. Konkreten Aufenthaltsort und aktuellen Ausbruchsstatus prüfen. Tagsüber vor Mückenstichen schützen. Bei Reisen in ein Gebiet mit aktuellem Ausbruch die STIKO-Impfempfehlung ab 12 Jahren berücksichtigen."
+          "Auch außerhalb des Nordwestens gab es Übertragungen. PAHO dokumentiert sie bis KW 46/2026 in allen sieben Provinzen. Neuere amtliche Provinzdaten konnten beim Abgleich am 28.12.2026 nicht verifiziert werden. Prüfe den konkreten Aufenthaltsort vor der Reise. Bei einem dort bestätigten aktuellen Ausbruch gilt die STIKO-Impfempfehlung ab 12 Jahren."
         ]
       },
       "malariaAssessment": {
@@ -4724,6 +4741,16 @@
             "topics": [
               "Chikungunya"
             ]
+          },
+          {
+            "recordedAt": "2026-12-28",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle angegebenen Punkte und Vorschläge bitte freigeben und durchführen.",
+            "topics": [
+              "Chikungunya im Nordwesten: aktuelle CDC-Einstufung und STIKO-Indikation ab 12 Jahren.",
+              "Übertragungen bis KW 46 in allen sieben Provinzen. Aktueller Ausbruchsstatus außerhalb des Nordwestens bleibt ortsabhängig und kurzfristig zu prüfen."
+            ],
+            "nextSourceCheckDate": "2027-01-04"
           }
         ]
       },
@@ -4748,10 +4775,13 @@
           "https://wwwnc.cdc.gov/travel/destinations/traveler/none/costa-rica/",
           "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11307-boletin-epidemiologico-n-41-5/file#page=6",
-          "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html"
+          "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
+          "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-costa-rica",
+          "https://www.paho.org/sites/default/files/2026/12/phsa-elnino-regional-20262027-19dec.pdf#page=7"
         ],
         "otherRegionalFactors": [
-          "Das Gesundheitsministerium dokumentiert bis KW 42/2026 bestätigte Chikungunya-Fälle auch außerhalb des Nordwestens. AA und CDC führen weiterhin den Ausbruch im Nordwesten. Neuere lokale Meldungen und exakten Reiseort vor Abreise prüfen; keine pauschale landesweite Impfempfehlung."
+          "Nordwesten: Die CDC führen den Chikungunya-Ausbruch weiterhin. Bei Reisen in ein Gebiet mit aktuellem Ausbruchsgeschehen empfiehlt die STIKO ab 12 Jahren eine Impfung. Lass dich vor der Reise beraten und schütze dich auch tagsüber vor Mückenstichen.",
+          "Auch außerhalb des Nordwestens gab es Übertragungen. PAHO dokumentiert sie bis KW 46/2026 in allen sieben Provinzen. Neuere amtliche Provinzdaten konnten beim Abgleich am 28.12.2026 nicht verifiziert werden. Prüfe den konkreten Aufenthaltsort vor der Reise. Bei einem dort bestätigten aktuellen Ausbruch gilt die STIKO-Impfempfehlung ab 12 Jahren."
         ]
       }
     },
@@ -8142,6 +8172,18 @@
             "checkedAt": "2026-11-18",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://www.cdc.gov/han/php/notices/han00535.html",
+            "checkedAt": "2026-12-28",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Mpox/FAQ-Liste_Impfempfehlung.html",
+            "checkedAt": "2026-12-28",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ]
       },
@@ -8270,7 +8312,17 @@
           "recordedAt": "2026-11-18",
           "statement": "Alle vier Länder sind auch medizinisch freigegeben.",
           "scope": "Australien, Neuseeland, Kanada und USA einschließlich der regionalen Quellenpakete."
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-28",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle angegebenen Punkte und Vorschläge bitte freigeben und durchführen.",
+            "topics": [
+              "Mpox: gemeinsamer, zeitlich begrenzter CDC-Hinweis für USA und Puerto Rico. STIKO-Impfberatung bei erhöhtem Expositionsrisiko."
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -8671,7 +8723,7 @@
           },
           {
             "url": "https://www.bag.admin.ch/de/fruehsommer-meningoenzephalitis-fsme",
-            "checkedAt": "2026-11-18",
+            "checkedAt": "2026-12-28",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -8683,7 +8735,7 @@
           },
           {
             "url": "https://www.bag.admin.ch/de/chikungunya-fieber",
-            "checkedAt": "2026-12-14",
+            "checkedAt": "2026-12-28",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
@@ -8695,13 +8747,25 @@
           },
           {
             "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
-            "checkedAt": "2026-12-07",
+            "checkedAt": "2026-12-28",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           },
           {
             "url": "https://www4.ti.ch/dss/dsp/umc/cosa-facciamo/malattie-infettive/malattie-a-z/malattie-a-z-indice/febbre-chikungunya",
             "checkedAt": "2026-12-14",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www4.ti.ch/tich/area-media/comunicati/dettaglio-comunicato?NEWS_ID=261508&cHash=e51a19616b794a18582fd1af6ba53b78",
+            "checkedAt": "2026-12-28",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON627",
+            "checkedAt": "2026-12-28",
             "reuseRightsChecked": true,
             "use": "external_link_only"
           }
@@ -8724,7 +8788,7 @@
         ],
         "routeDependent": [
           "Bei Aufenthalten mit Zeckenexposition die kantonale FSME-Einstufung prüfen. Bei alpinen Touren alle Etappen einschließlich Talaufenthalten berücksichtigen.",
-          "Tessin / Magadino-Ebene: lokale Chikungunya-Übertragungen 2026 dokumentiert; aktuellen Ausbruchsstatus vor Abreise und gegebenenfalls STIKO-Indikation prüfen, Mückenschutz einplanen."
+          "Tessin / Magadino-Ebene: Der Kanton meldete am 04.11.2026 vier lokal erworbene Chikungunya-Fälle und bewertete das damalige Risiko als sehr gering. Ob die lokale Übertragung beendet ist, ließ sich beim Abgleich am 28.12.2026 nicht amtlich bestätigen. Prüfe vor Abreise die örtliche Lage und plane Mückenschutz auch tagsüber ein."
         ]
       },
       "malariaAssessment": {
@@ -8893,6 +8957,16 @@
             "topics": [
               "Tessin: Quellenwiedervorlage"
             ]
+          },
+          {
+            "recordedAt": "2026-12-28",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle angegebenen Punkte und Vorschläge bitte freigeben und durchführen.",
+            "topics": [
+              "Tessin: historischer Chikungunya-Cluster in der Magadino-Ebene, Ende der Übertragung amtlich nicht verifiziert.",
+              "FSME: Tessin laut BAG weiterhin außerhalb der Schweizer Risikogebiete."
+            ],
+            "nextSourceCheckDate": "2027-01-04"
           }
         ]
       },
@@ -8917,11 +8991,14 @@
           "https://www.bag.admin.ch/de/fruehsommer-meningoenzephalitis-fsme",
           "https://www.bag.admin.ch/de/chikungunya-fieber",
           "https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-12-04",
-          "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html"
+          "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Chikungunya/FAQ-Liste_Impfempfehlung.html",
+          "https://www4.ti.ch/tich/area-media/comunicati/dettaglio-comunicato?NEWS_ID=261508&cHash=e51a19616b794a18582fd1af6ba53b78",
+          "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON627",
+          "https://www.bag.admin.ch/de/fruehsommer-meningoenzephalitis-fsme"
         ],
         "otherRegionalFactors": [
           "Bei Aufenthalten mit Zeckenexposition die kantonale FSME-Einstufung prüfen. Bei alpinen Touren alle Etappen einschließlich Talaufenthalten berücksichtigen.",
-          "Im Tessin wurden 2026 erstmals lokale Chikungunya-Übertragungen bestätigt (BAG; ECDC nennt vier Fälle in der Magadino-Ebene, Meldung vom 04.11.2026). Mückenschutz auch tagsüber; vor Abreise aktuellen lokalen Ausbruchsstatus prüfen. Keine pauschale Impfempfehlung."
+          "Tessin / Magadino-Ebene: Der Kanton meldete am 04.11.2026 vier lokal erworbene Chikungunya-Fälle und bewertete das damalige Risiko als sehr gering. Ob die lokale Übertragung beendet ist, ließ sich beim Abgleich am 28.12.2026 nicht amtlich bestätigen. Prüfe vor Abreise die örtliche Lage und plane Mückenschutz auch tagsüber ein."
         ]
       }
     },
@@ -26906,6 +26983,18 @@
             "checkedAt": "2026-11-25",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://www.cdc.gov/han/php/notices/han00535.html",
+            "checkedAt": "2026-12-28",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Mpox/FAQ-Liste_Impfempfehlung.html",
+            "checkedAt": "2026-12-28",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ]
       },
@@ -27021,7 +27110,17 @@
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-11-25"
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-28",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle angegebenen Punkte und Vorschläge bitte freigeben und durchführen.",
+            "topics": [
+              "Mpox: gemeinsamer, zeitlich begrenzter CDC-Hinweis für USA und Puerto Rico. STIKO-Impfberatung bei erhöhtem Expositionsrisiko."
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
@@ -38840,6 +38939,18 @@
             "checkedAt": "2026-12-02",
             "reuseRightsChecked": true,
             "use": "external_link_only"
+          },
+          {
+            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+            "checkedAt": "2026-12-28",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
+          },
+          {
+            "url": "https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus",
+            "checkedAt": "2026-12-28",
+            "reuseRightsChecked": true,
+            "use": "external_link_only"
           }
         ]
       },
@@ -38957,7 +39068,17 @@
           "authority": "STIKO",
           "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/27_26_Anhang.pdf?__blob=publicationFile&v=4",
           "checkedAt": "2026-12-02"
-        }
+        },
+        "targetedApprovalRecords": [
+          {
+            "recordedAt": "2026-12-28",
+            "reviewer": "Dr. med. Sebastian Münster",
+            "statement": "Alle angegebenen Punkte und Vorschläge bitte freigeben und durchführen.",
+            "topics": [
+              "MERS: zeitlich begrenzter WHO-Hinweis für Ürümqi, Xinjiang. Drei bestätigte Fälle, Infektionsquelle offen. Hinweise für Reisende mit erhöhtem Risiko für einen schweren Verlauf."
+            ]
+          }
+        ]
       },
       "publicationAllowed": true,
       "routeAssessment": {
